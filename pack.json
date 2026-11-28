@@ -1,127 +1,127 @@
 {
- "asOf": "2026-11-20",
- "id": "2026-W47",
- "label": "Week of Nov 16, 2026",
+ "asOf": "2026-11-27",
+ "id": "2026-W48",
+ "label": "Week of Nov 23, 2026",
  "questions": [
   {
    "a": [
-    "Anthropic",
-    "OpenAI",
-    "Stripe",
-    "Databricks"
+    "Stocks traded in a shortened session that ended at 1 p.m. ET",
+    "Markets stayed closed for a four-day weekend",
+    "Trading ran two extra hours for Black Friday",
+    "Only bond markets opened"
    ],
    "d": 1,
-   "e": "Anthropic priced its Nasdaq IPO at $83 a share, above its planned range, and raised about $81 billion, passing SpaceX's roughly $75 billion IPO as the biggest ever.",
-   "h": "An AI lab that began trading on Nasdaq on Thursday.",
-   "q": "Which company completed the largest IPO on record this week, topping SpaceX's June offering?"
+   "e": "U.S. exchanges close for Thanksgiving and close early the day after. Short sessions often have lighter trading volume.",
+   "h": "It was a half day.",
+   "q": "U.S. stock markets were closed on Thursday, Nov 26. What happened on Friday, Nov 27?"
   },
   {
    "a": [
-    "A correction",
-    "A bear market",
-    "A circuit breaker",
-    "A crash"
+    "About 5.6%",
+    "About 0.5%",
+    "About 12%",
+    "It fell about 3%"
    ],
    "d": 1,
-   "e": "A drop of 10% from a recent high is a correction, while 20% is the usual bear-market line. The S&P 500's record high was set on Oct 6.",
-   "h": "Less severe than a bear market.",
-   "q": "On Friday, Nov 20, the S&P 500 closed more than 10% below its record high. What is that called?"
+   "e": "It was the index's best week since April 2025, a rebound after the previous week's steep sell-off pushed it into a correction.",
+   "h": "Its best week in about 19 months.",
+   "q": "About how much did the S&P 500 gain over the holiday-shortened week?"
   },
   {
    "a": [
-    "Nasdaq Composite",
     "Dow Jones Industrial Average",
-    "Russell 2000",
-    "S&P MidCap 400"
+    "S&P 500",
+    "Nasdaq Composite",
+    "Russell 2000"
    ],
    "d": 1,
-   "e": "The tech-heavy Nasdaq is the most exposed to AI and chip stocks, which led the sell-off. It fell more than 10% for the week.",
-   "h": "The most tech-heavy of the big indexes.",
-   "q": "Which major U.S. index erased all of its 2026 gains on Friday after falling more than 5% in one day?"
+   "e": "The Dow rose about 592 points Friday to 50,774.94. Its level is much higher than the other indexes because it is price-weighted, not because it is bigger.",
+   "h": "The 30-stock index.",
+   "q": "Which index finished Friday above 50,000?"
   },
   {
    "a": [
-    "$116 billion",
-    "$35 billion",
-    "$60 billion",
-    "$210 billion"
+    "About 31%",
+    "About 3%",
+    "About 12%",
+    "About 60%"
    ],
    "d": 2,
-   "e": "Revenue more than doubled from a year earlier, led by about $108 billion from data centers. Even so, the stock fell sharply later in the week.",
-   "h": "Revenue more than doubled from a year ago.",
-   "q": "Nvidia reported third-quarter (fiscal 2027) revenue of about how much on Nov 17?"
+   "e": "Nvidia's surge led a broad rally that gave the major indexes their best day since April 2025. Leadership news can move even giant companies sharply.",
+   "h": "Unusually large for a company that size.",
+   "q": "Nvidia shares jumped about how much on Monday, Nov 23, after the company reinstated Jensen Huang as CEO?"
   },
   {
    "a": [
-    "Colette Kress",
-    "Lisa Su",
-    "Satya Nadella",
-    "Tim Cook"
+    "4.3%",
+    "1.3%",
+    "7.3%",
+    "-0.3%"
    ],
    "d": 2,
-   "e": "Kress, Nvidia's longtime CFO, became interim CEO while keeping her finance role. The board is searching for a permanent CEO.",
-   "h": "She was already Nvidia's chief financial officer.",
-   "q": "Who is serving as Nvidia's interim CEO after Jensen Huang resigned on Nov 12?"
+   "e": "The Bureau of Economic Analysis raised growth from its 3.4% first estimate, mainly on stronger investment, especially software.",
+   "h": "Up nearly a full point from 3.4%.",
+   "q": "The government's second estimate of Q3 2026 GDP, released Nov 25, revised annualized growth to about what?"
   },
   {
    "a": [
-    "3.75% to 4.00%",
-    "2.25% to 2.50%",
-    "4.75% to 5.00%",
-    "5.25% to 5.50%"
+    "3.8%",
+    "1.8%",
+    "5.8%",
+    "0.8%"
    ],
    "d": 2,
-   "e": "The vote was 10-2. The two dissenters, Lisa Cook and Beth Hammack, wanted a quarter-point increase.",
-   "h": "Just under 4%.",
-   "q": "The Fed held rates at its Oct 27-28 meeting. What target range for the federal funds rate did it keep?"
+   "e": "PCE is the Fed's preferred inflation gauge. Core PCE, which excludes food and energy, was 3.3%, above the Fed's 2% target.",
+   "h": "Well above the Fed's 2% target.",
+   "q": "The October PCE price index, released Nov 25, showed headline inflation of about what over the past year?"
   },
   {
    "a": [
-    "Further interest-rate increases",
-    "Immediate rate cuts",
-    "Restarting bond purchases",
-    "Ending interest on bank reserves"
+    "About 4.9%",
+    "About 2.9%",
+    "About 3.9%",
+    "About 5.9%"
    ],
    "d": 3,
-   "e": "Officials cited inflation running well above the 2% goal. Higher rates raise borrowing costs across the economy.",
-   "h": "Two officials had already voted for this in October.",
-   "q": "Minutes of the Fed's October meeting, released Nov 18, showed almost all officials saw what as likely appropriate?"
+   "e": "The 10-year yield rose to about 4.94% from 4.85% Wednesday. It helps set mortgage and other long-term borrowing costs.",
+   "h": "Just under 5%.",
+   "q": "Where was the 10-year Treasury yield on Friday, Nov 27?"
   },
   {
    "a": [
-    "203,000",
-    "120,000",
-    "290,000",
-    "375,000"
+    "About $91",
+    "About $61",
+    "About $121",
+    "About $46"
    ],
    "d": 3,
-   "e": "Claims rose by 1,000 from the prior week and stayed low by historical standards. Low claims suggest few layoffs.",
-   "h": "Just over 200,000.",
-   "q": "Initial jobless claims for the week ending Nov 14 came in at about what level?"
+   "e": "Brent slipped about 0.9% to $90.84. OPEC was set to meet Sunday, Nov 29.",
+   "h": "Just above $90.",
+   "q": "Brent crude, the global oil benchmark, ended Friday near what price per barrel?"
   },
   {
    "a": [
-    "Raised it",
-    "Cut it",
-    "Withdrew it",
-    "Left it unchanged"
+    "Bradesco",
+    "Itau Unibanco",
+    "Banco do Brasil",
+    "Santander Brasil"
    ],
-   "d": 1,
-   "e": "Walmart's revenue rose about 5% to $188.8 billion, and global e-commerce sales grew 17%. Raising guidance signals management expects a stronger year.",
-   "h": "It was good news for shareholders.",
-   "q": "What did Walmart do with its full-year outlook when it reported third-quarter results this week?"
+   "d": 3,
+   "e": "Lula chose Bradesco chairman Luiz Carlos Trabuco, which investors read as a market-friendly choice. The real rose about 4% Friday.",
+   "h": "Brazil's second-largest private lender.",
+   "q": "Brazil's real and bank stocks rallied this week after President Lula picked a finance minister from which bank?"
   },
   {
    "a": [
-    "Thursday, Nov 26 (Thanksgiving)",
-    "Monday, Nov 23",
-    "Wednesday, Nov 25",
-    "Friday, Nov 27"
+    "December 8-9",
+    "November 30-December 1",
+    "December 15-16",
+    "January 5-6"
    ],
    "d": 1,
-   "e": "Markets close for Thanksgiving and reopen Friday for a shortened session ending at 1 p.m. ET. Key inflation (PCE) and GDP data arrive Wednesday.",
-   "h": "Think turkey.",
-   "q": "U.S. stock markets will be closed on which day next week?"
+   "e": "After inflation data came in hot, futures markets priced a high chance of a quarter-point rate hike at that meeting. Before it, the November jobs report is due Friday, Dec 4.",
+   "h": "The second week of December.",
+   "q": "When is the Federal Reserve's next policy meeting?"
   }
  ]
 }

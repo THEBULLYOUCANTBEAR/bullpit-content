@@ -1,16 +1,16 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-28",
  "q": {
   "a": [
-   "It stays the same",
-   "It doubles",
-   "It's cut in half",
-   "It becomes zero"
+   "Vanguard",
+   "Fidelity",
+   "Charles Schwab",
+   "BlackRock"
   ],
-  "c": "M",
+  "c": "L",
   "d": 1,
-  "e": "You get twice the shares at half the price. The pie is cut into more slices, but it is the same pie.",
-  "h": "More slices, same pizza.",
-  "q": "After a 2-for-1 stock split, what happens to your position's total value?"
+  "e": "Bogle built Vanguard with a client-owned structure focused on low costs, then launched its pioneering index fund a year later.",
+  "h": "Its name comes from a famous British warship.",
+  "q": "John Bogle founded which investment company in 1975?"
  }
 }
