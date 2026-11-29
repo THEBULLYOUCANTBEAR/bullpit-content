@@ -1,16 +1,16 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "q": {
   "a": [
-   "Vanguard",
-   "Fidelity",
-   "Charles Schwab",
-   "BlackRock"
+   "Margot Robbie",
+   "Scarlett Johansson",
+   "Jennifer Lawrence",
+   "Emma Stone"
   ],
-  "c": "L",
-  "d": 1,
-  "e": "Bogle built Vanguard with a client-owned structure focused on low costs, then launched its pioneering index fund a year later.",
-  "h": "Its name comes from a famous British warship.",
-  "q": "John Bogle founded which investment company in 1975?"
+  "c": "V",
+  "d": 2,
+  "e": "The film used celebrity cameos, including chef Anthony Bourdain and singer Selena Gomez, to explain complex finance in plain terms.",
+  "h": "She played Harley Quinn and Barbie.",
+  "q": "In \"The Big Short,\" which actress breaks the fourth wall to explain subprime mortgages from a bubble bath?"
  }
 }

@@ -1,5 +1,111 @@
 [
  {
+  "id": "ep-tt19",
+  "series": "Taco Tuesday",
+  "ep": "EP19",
+  "title": "Convertible Bonds on the Menu: The Cranberry Crunch Turkey Taco",
+  "order": 432,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "Exchange the bond for a specified number of the issuer's common shares",
+     "Swap the bond for a different company's bond",
+     "Turn the bond into cash at any time at double face value",
+     "Convert the coupon into a dividend"
+    ],
+    "d": 1,
+    "e": "Donald explains the bond starts as a loan to the company, but its terms let the holder exchange it for a set number of the issuer's shares when the contract allows.",
+    "h": "Flip the ticket over",
+    "q": "In the episode, what does a convertible bond let the holder do?"
+   },
+   {
+    "a": [
+     "Ahead of common shareholders",
+     "Behind common shareholders",
+     "Exactly equal to common shareholders",
+     "Last, after all equity is repaid"
+    ],
+    "d": 2,
+    "e": "Bondholders generally rank ahead of common shareholders, though your place among creditors depends on the debt you own and there may still be too little left to recover what you're owed.",
+    "h": "Check the Taco Vulture's seating chart",
+    "q": "If the company runs into trouble, how do bondholders generally rank versus common shareholders in a liquidation?"
+   },
+   {
+    "a": [
+     "$50 per share",
+     "$20 per share",
+     "$40 per share",
+     "$60 per share"
+    ],
+    "d": 1,
+    "e": "Divide the $1,000 face value by 20 shares to get an implied conversion price of $50 a share.",
+    "h": "Divide face value by shares",
+    "q": "With $1,000 face value and 20 shares per bond, what is the implied conversion price?"
+   },
+   {
+    "a": [
+     "$1,300",
+     "$1,000",
+     "$1,200",
+     "$1,100"
+    ],
+    "d": 2,
+    "e": "$1,000 is face value, $1,200 is the conversion value (20 shares at $60), and $1,300 is what the bond itself trades for.",
+    "h": "Three numbers, one ticket",
+    "q": "In the opening example, which number is the bond's own market price?"
+   },
+   {
+    "a": [
+     "You'd give up something worth more in the market for something worth less",
+     "Shares can never be sold after conversion",
+     "Conversion always triggers a penalty fee",
+     "The stock price is below the conversion price"
+    ],
+    "d": 2,
+    "e": "Even with the stock above $50, swapping a bond trading at $1,300 for $1,200 of shares hands back more value than you get, and you lose the chance to return to the bond plate.",
+    "h": "Compare the two plates",
+    "q": "Why does Donald say converting the $1,300 bond into $1,200 of stock could be a mistake?"
+   },
+   {
+    "a": [
+     "Investors may accept a lower coupon for a chance to share in stock gains",
+     "It lets the company skip interest payments entirely",
+     "It guarantees the stock price will rise",
+     "It removes the need to repay principal ever"
+    ],
+    "d": 2,
+    "e": "Some investors accept less interest in exchange for upside if the stock rises, so the company may pay less than on comparable debt — though conversion into new shares can dilute existing holders.",
+    "h": "Lower coupon trade-off",
+    "q": "According to the episode, why might a company offer a conversion feature?"
+   },
+   {
+    "a": [
+     "It can redeem the bond early if the contract allows",
+     "It must convert the bond into shares immediately",
+     "It can raise the coupon rate at will",
+     "It can cancel the bond without paying anything"
+    ],
+    "d": 2,
+    "e": "A call lets the issuer redeem the bond early under the contract, which can shorten your time to decide whether to convert or take the redemption payment.",
+    "h": "Who can close the window?",
+    "q": "What does it mean when an issuer can 'call' a bond?"
+   },
+   {
+    "a": [
+     "$1,100",
+     "$1,000",
+     "$550",
+     "$1,300"
+    ],
+    "d": 1,
+    "e": "20 shares times $55 equals $1,100. To compare, you still need a separate market quote for the bond itself.",
+    "h": "20 × $55",
+    "q": "In the taco challenge, the stock is $55 with 20 shares per bond. What is the conversion value?"
+   }
+  ]
+ },
+ {
   "id": "ep-mm19",
   "series": "Motivation Monday",
   "ep": "EP19",
