@@ -1,43 +1,19 @@
 {
- "asOf": "2026-11-27",
- "id": "2026-11-27",
- "label": "Fri, Nov 27",
+ "asOf": "2026-11-30",
+ "id": "2026-11-30",
+ "label": "Mon, Nov 30",
  "questions": [
-  {
-   "a": [
-    "1:00 p.m. ET",
-    "4:00 p.m. ET",
-    "11:00 a.m. ET",
-    "Markets stayed closed all day"
-   ],
-   "d": 1,
-   "e": "The NYSE and Nasdaq held a shortened session on the day after Thanksgiving, closing at 1 p.m. ET instead of the usual 4 p.m.",
-   "h": "It's a half-day tradition.",
-   "q": "U.S. stock markets were closed Thursday, Nov 26, 2026, for Thanksgiving. What time did regular stock trading end on Black Friday, Nov 27?"
-  },
   {
    "a": [
     "Nasdaq Composite",
     "Dow Jones Industrial Average",
     "S&P 500",
-    "All three fell"
+    "Russell 2000"
    ],
    "d": 1,
-   "e": "The tech-heavy Nasdaq Composite rose about 2.3% to 24,129.50 as AI and chip stocks rebounded, ahead of the S&P 500 (+1.6%) and the Dow (+1.2%).",
-   "h": "Tech and chip stocks led the bounce.",
-   "q": "Which of the big three U.S. indexes posted the largest percentage gain on Friday, Nov 27, 2026?"
-  },
-  {
-   "a": [
-    "April 2025",
-    "January 2026",
-    "March 2020",
-    "November 2008"
-   ],
-   "d": 2,
-   "e": "AP reported the S&P 500's 5.6% weekly gain was its biggest since April 2025. It closed Friday up 1.6% at 7,297.49.",
-   "h": "About a year and a half earlier.",
-   "q": "The S&P 500 gained about 5.6% for the week ending Nov 27, 2026. According to AP, that was its best week since when?"
+   "e": "Tech stocks led the rebound: the Nasdaq Composite rose 1.45% to 24,479.21, ahead of the S&P 500 (+0.65%) and the Dow (+0.10%).",
+   "h": "Think tech-heavy.",
+   "q": "Which major U.S. index posted the biggest percentage gain on Monday, Nov 30, 2026, the last trading day of November?"
   },
   {
    "a": [
@@ -47,21 +23,45 @@
     "Below 30,000"
    ],
    "d": 1,
-   "e": "The Dow rose 591.99 points, or 1.2%, to 50,774.94, staying above the 50,000 mark.",
+   "e": "The Dow Jones Industrial Average rose 48.79 points to 50,823.73, holding above the 50,000 milestone.",
    "h": "A big round-number milestone.",
-   "q": "Where did the Dow Jones Industrial Average close on Friday, Nov 27, 2026, after rising about 592 points?"
+   "q": "The Dow edged up just 0.10% on Nov 30, 2026. Where did it close?"
   },
   {
    "a": [
-    "About $83 a barrel",
-    "About $63 a barrel",
-    "About $103 a barrel",
-    "About $123 a barrel"
+    "Fell about 3%",
+    "Rose about 3%",
+    "Fell about 15%",
+    "Finished exactly flat"
    ],
    "d": 2,
-   "e": "WTI settled at $83.08 a barrel, down $0.60 (about 0.7%), even as Middle East supply worries kept international Brent near $95.",
-   "h": "Somewhere in the low $80s.",
-   "q": "U.S. crude oil (WTI, January contract) slipped on Friday, Nov 27, 2026. Roughly where did it settle?"
+   "e": "The S&P 500 lost roughly 3.1% in November, and reports noted it was the S&P 500 and Nasdaq's worst November since the 2008 financial crisis.",
+   "h": "A late-month bounce didn't erase earlier losses.",
+   "q": "Despite Monday's rally, how did the S&P 500 do for the full month of November 2026?"
+  },
+  {
+   "a": [
+    "About 4.9%",
+    "About 2.9%",
+    "About 6.9%",
+    "About 1.9%"
+   ],
+   "d": 2,
+   "e": "The 10-year yield ended near 4.93%-4.94%, just under 5%. It's a key benchmark for mortgage and other long-term borrowing rates.",
+   "h": "Just under 5%.",
+   "q": "Roughly where was the 10-year U.S. Treasury yield at the close of trading on Nov 30, 2026?"
+  },
+  {
+   "a": [
+    "ISM manufacturing index",
+    "November jobs report",
+    "Fed interest rate decision",
+    "Q3 GDP first estimate"
+   ],
+   "d": 2,
+   "e": "The ISM manufacturing index for November and October job openings data were due Tuesday morning. The November jobs report was set for Friday, Dec 4, and the Fed meets Dec 8-9.",
+   "h": "It measures factory activity.",
+   "q": "Which U.S. economic report was scheduled for 10 a.m. ET on Tuesday, Dec 1, 2026, the day after this session?"
   }
  ]
 }
