@@ -1,67 +1,67 @@
 {
- "asOf": "2026-11-30",
- "id": "2026-11-30",
- "label": "Mon, Nov 30",
+ "asOf": "2026-12-01",
+ "id": "2026-12-01",
+ "label": "Tue, Dec 1",
  "questions": [
   {
    "a": [
-    "Nasdaq Composite",
-    "Dow Jones Industrial Average",
-    "S&P 500",
-    "Russell 2000"
+    "Above 7,400",
+    "Below 7,000",
+    "Above 8,000",
+    "Below 6,500"
    ],
    "d": 1,
-   "e": "Tech stocks led the rebound: the Nasdaq Composite rose 1.45% to 24,479.21, ahead of the S&P 500 (+0.65%) and the Dow (+0.10%).",
-   "h": "Think tech-heavy.",
-   "q": "Which major U.S. index posted the biggest percentage gain on Monday, Nov 30, 2026, the last trading day of November?"
+   "e": "The S&P 500 rose about 0.8% to roughly 7,404, led by a rebound in AI and chip stocks. The Nasdaq gained about 1.3% and the Dow about 0.2%.",
+   "h": "It gained a bit under 1% from about 7,345.",
+   "q": "On Tuesday, Dec 1, 2026, the first trading day of December, where did the S&P 500 close?"
   },
   {
    "a": [
-    "Above 50,000",
-    "Below 40,000",
-    "Above 60,000",
-    "Below 30,000"
+    "Manufacturing activity is expanding",
+    "Manufacturing activity is shrinking",
+    "Factory prices are falling",
+    "The economy is in recession"
+   ],
+   "d": 2,
+   "e": "ISM's PMI uses 50 as the dividing line: above 50 means expansion. November's 55.4 marked the 11th straight month of factory growth, just below October's 55.5.",
+   "h": "50 is the dividing line.",
+   "q": "The ISM Manufacturing PMI released Dec 1, 2026 came in at 55.4 for November. What does a reading above 50 signal?"
+  },
+  {
+   "a": [
+    "5%",
+    "3%",
+    "7%",
+    "1%"
+   ],
+   "d": 2,
+   "e": "The 10-year yield rose roughly 10-13 basis points to about 5.05%, helped by strong job openings and factory data plus higher oil prices. Higher yields can lift borrowing costs such as mortgage rates.",
+   "h": "A big round number it had dipped just under.",
+   "q": "What notable level did the 10-year U.S. Treasury yield climb back above on Dec 1, 2026?"
+  },
+  {
+   "a": [
+    "Tankers struck mines near the Strait of Hormuz",
+    "OPEC announced a surprise production increase",
+    "A hurricane shut Gulf of Mexico refineries",
+    "The U.S. released oil from its reserve"
    ],
    "d": 1,
-   "e": "The Dow Jones Industrial Average rose 48.79 points to 50,823.73, holding above the 50,000 milestone.",
-   "h": "A big round-number milestone.",
-   "q": "The Dow edged up just 0.10% on Nov 30, 2026. Where did it close?"
+   "e": "U.S. WTI crude settled up about 4.9% at $86.41 and Brent rose about 4.8% to $94.79 after reports that tankers hit mines near the Strait of Hormuz, a key route for global oil shipments.",
+   "h": "A key Middle East shipping chokepoint.",
+   "q": "Crude oil jumped nearly 5% on Dec 1, 2026. What event drove the spike?"
   },
   {
    "a": [
-    "Fell about 3%",
-    "Rose about 3%",
-    "Fell about 15%",
-    "Finished exactly flat"
+    "Weekend trading of stocks and ETFs",
+    "A new bank charter",
+    "A crypto exchange closure",
+    "A stock split"
    ],
-   "d": 2,
-   "e": "The S&P 500 lost roughly 3.1% in November, and reports noted it was the S&P 500 and Nasdaq's worst November since the 2008 financial crisis.",
-   "h": "A late-month bounce didn't erase earlier losses.",
-   "q": "Despite Monday's rally, how did the S&P 500 do for the full month of November 2026?"
-  },
-  {
-   "a": [
-    "About 4.9%",
-    "About 2.9%",
-    "About 6.9%",
-    "About 1.9%"
-   ],
-   "d": 2,
-   "e": "The 10-year yield ended near 4.93%-4.94%, just under 5%. It's a key benchmark for mortgage and other long-term borrowing rates.",
-   "h": "Just under 5%.",
-   "q": "Roughly where was the 10-year U.S. Treasury yield at the close of trading on Nov 30, 2026?"
-  },
-  {
-   "a": [
-    "ISM manufacturing index",
-    "November jobs report",
-    "Fed interest rate decision",
-    "Q3 GDP first estimate"
-   ],
-   "d": 2,
-   "e": "The ISM manufacturing index for November and October job openings data were due Tuesday morning. The November jobs report was set for Friday, Dec 4, and the Fed meets Dec 8-9.",
-   "h": "It measures factory activity.",
-   "q": "Which U.S. economic report was scheduled for 10 a.m. ET on Tuesday, Dec 1, 2026, the day after this session?"
+   "d": 1,
+   "e": "The WSJ reported Robinhood plans to offer weekend trading in some stocks and ETFs starting in January, initially with limited securities and limit orders only.",
+   "h": "Think Saturdays and Sundays.",
+   "q": "Robinhood (HOOD) shares rose about 6.5% on Dec 1, 2026 after a Wall Street Journal report about what new feature?"
   }
  ]
 }

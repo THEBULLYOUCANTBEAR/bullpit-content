@@ -1,11 +1,330 @@
 [
  {
+  "id": "ep-tt-dec1",
+  "series": "Taco Tuesday",
+  "ep": "Dec 1",
+  "title": "Dollar-Cost Averaging on the Menu",
+  "order": 435,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "Investing the same dollar amount on a regular schedule",
+     "Buying the same number of shares every time",
+     "Investing all your money at once",
+     "Only buying after the price drops"
+    ],
+    "d": 1,
+    "e": "Dollar-cost averaging means investing a fixed dollar amount on a regular schedule, so the share count changes with the price.",
+    "h": "Same dollars, set schedule.",
+    "q": "According to the episode, what is dollar-cost averaging?"
+   },
+   {
+    "a": [
+     "Six",
+     "Three",
+     "Ten",
+     "Sixty"
+    ],
+    "d": 1,
+    "e": "$60 divided by $10 a share buys six shares.",
+    "h": "Divide 60 by 10.",
+    "q": "In Donald's example, how many shares does $60 buy at $10 a share?"
+   },
+   {
+    "a": [
+     "Three",
+     "Six",
+     "Two",
+     "Four"
+    ],
+    "d": 1,
+    "e": "At $20 a share, $60 buys three shares.",
+    "h": "Divide 60 by 20.",
+    "q": "The next Tuesday the price is $20. How many shares does that $60 buy?"
+   },
+   {
+    "a": [
+     "$120 for nine shares",
+     "$120 for twelve shares",
+     "$60 for nine shares",
+     "$120 for six shares"
+    ],
+    "d": 2,
+    "e": "Two $60 purchases total $120, buying six plus three, or nine shares.",
+    "h": "Add up both orders.",
+    "q": "After both purchases, what did the investor spend and own?"
+   },
+   {
+    "a": [
+     "About $13.33",
+     "$15.00",
+     "$12.00",
+     "$20.00"
+    ],
+    "d": 2,
+    "e": "$120 divided by nine shares is about $13.33 per share.",
+    "h": "120 ÷ 9.",
+    "q": "What is the average cost per share in the example, before fees?"
+   },
+   {
+    "a": [
+     "Six of the nine shares came from the cheaper order",
+     "Fees pull the average down",
+     "The broker gives a discount on the second order",
+     "The two prices are simply averaged"
+    ],
+    "d": 2,
+    "e": "More shares were bought at the lower price, so the cheaper order carries more weight in the average.",
+    "h": "Count where most shares came from.",
+    "q": "Why does the average cost land closer to $10 than to $15?"
+   },
+   {
+    "a": [
+     "$90",
+     "$120",
+     "$133.33",
+     "$60"
+    ],
+    "d": 2,
+    "e": "Nine shares at $10 are worth $90, which is $30 less than the $120 invested.",
+    "h": "9 times 10.",
+    "q": "If the price drops back to $10, what are the nine shares worth?"
+   },
+   {
+    "a": [
+     "Buying on a schedule doesn't protect you from a loss",
+     "It guarantees a profit over time",
+     "It removes all trading fees",
+     "It only works when prices rise"
+    ],
+    "d": 1,
+    "e": "Donald shows the investor down $30, so a regular schedule doesn't protect against losses.",
+    "h": "Check the $90 vs. $120.",
+    "q": "What's the episode's 'hot sauce' takeaway about dollar-cost averaging?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec1",
+  "series": "Special",
+  "ep": "Dec 1",
+  "title": "Red Screen, Green Screen: Finish the Sentence",
+  "order": 435,
+  "cat": "L",
+  "questions": [
+   {
+    "a": [
+     "Telling you to pay attention",
+     "Making the final decision",
+     "Predicting tomorrow's prices",
+     "Picking which stock to buy"
+    ],
+    "d": 1,
+    "e": "Fear can tell you to pay attention, but Donald says not to let it make the decision.",
+    "h": "A signal, not the decider.",
+    "q": "According to the episode, what is fear useful for?"
+   },
+   {
+    "a": [
+     "Three",
+     "One",
+     "Five",
+     "Ten"
+    ],
+    "d": 1,
+    "e": "He offers three questions: about the investment, your life, and how fast the price moved.",
+    "h": "Investment, life, price.",
+    "q": "How many questions does Donald suggest asking before letting fear decide?"
+   },
+   {
+    "a": [
+     "Did something change about the investment?",
+     "What is everyone else buying?",
+     "What did a TV pundit say?",
+     "What was yesterday's closing price?"
+    ],
+    "d": 1,
+    "e": "The first question checks whether something actually changed about the investment itself.",
+    "h": "Look at the thing you own.",
+    "q": "Which is one of the questions Donald suggests asking?"
+   },
+   {
+    "a": [
+     "A change in the investment",
+     "A change in your life",
+     "The price moving too fast",
+     "A change in tax rules"
+    ],
+    "d": 2,
+    "e": "More company debt is a change about the investment itself.",
+    "h": "It's about the company.",
+    "q": "In the episode, 'the company took on more debt' is an example of which kind of change?"
+   },
+   {
+    "a": [
+     "Did something change in my life?",
+     "Did something change about the investment?",
+     "Did the price move too fast?",
+     "Did the market close early?"
+    ],
+    "d": 2,
+    "e": "Needing the money sooner is a change in your life, not in the investment.",
+    "h": "It's about you.",
+    "q": "'You need the money sooner than you thought' answers which of Donald's questions?"
+   },
+   {
+    "a": [
+     "Did the price move faster than I was comfortable with?",
+     "Did the company take on debt?",
+     "Did my job change?",
+     "Did the dividend get cut?"
+    ],
+    "d": 2,
+    "e": "That's the comfort question: the price moved faster than you could stomach.",
+    "h": "Speed versus comfort.",
+    "q": "A drop showing risk 'felt different on paper than in real life' points to which question?"
+   },
+   {
+    "a": [
+     "That you must move before someone else gets there",
+     "Calm and patient",
+     "Bored with the market",
+     "Certain you should sell"
+    ],
+    "d": 1,
+    "e": "Excitement creates urgency, the feeling you have to act before others do.",
+    "h": "Fear of missing out.",
+    "q": "According to Donald, what can excitement on a green screen make you feel?"
+   },
+   {
+    "a": [
+     "Put your reason in one sentence: 'I'm reconsidering this because…'",
+     "Delete your brokerage app",
+     "Double your position immediately",
+     "Let a friend decide for you"
+    ],
+    "d": 1,
+    "e": "Finish the sentence and look at what comes after 'because' to see what's really driving you.",
+    "h": "Finish the sentence.",
+    "q": "When a ticker gets your heart rate up, what does Donald suggest doing?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-nov30",
+  "series": "Special",
+  "ep": "Nov 30",
+  "title": "Market Breadth: Green Index, Red Majority",
+  "order": 434,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "Higher, by about two-thirds of a percent",
+     "Lower, by about 2%",
+     "Exactly flat",
+     "Higher, by about 5%"
+    ],
+    "d": 1,
+    "e": "Donald notes the S&P 500 gained about two-thirds of a percent that Monday (closing near 7,345).",
+    "h": "A small green day.",
+    "q": "According to the episode, how did the S&P 500 finish on Monday, November 30?"
+   },
+   {
+    "a": [
+     "More of them fell than rose",
+     "Every single one rose",
+     "Trading was halted all day",
+     "Exactly half rose and half fell"
+    ],
+    "d": 1,
+    "e": "Even though the index closed higher, decliners outnumbered advancers inside it.",
+    "h": "Green index, mostly red members.",
+    "q": "What was surprising about the stocks inside the S&P 500 that same day?"
+   },
+   {
+    "a": [
+     "The index gives bigger companies more weight",
+     "Every stock gets exactly equal weight",
+     "The index only holds ten stocks",
+     "Only the highest-priced share counts"
+    ],
+    "d": 1,
+    "e": "The S&P 500 weights companies by size, so a handful of heavyweights can move the index on their own.",
+    "h": "Size matters in this index.",
+    "q": "According to the episode, why can a few stocks lift the whole S&P 500?"
+   },
+   {
+    "a": [
+     "How widely a market move is shared across stocks",
+     "How much a single stock's price changed",
+     "How many shares the Fed owns",
+     "How long the market was open"
+    ],
+    "d": 1,
+    "e": "Breadth measures participation: how many stocks are joining the move.",
+    "h": "Think wide, not far.",
+    "q": "What does market breadth tell you?"
+   },
+   {
+    "a": [
+     "How far the weighted average moved",
+     "How many stocks went up",
+     "Which sector will lead tomorrow",
+     "How many investors bought that day"
+    ],
+    "d": 2,
+    "e": "The index shows how far the weighted average moved; breadth shows how widely the move was shared.",
+    "h": "It's an average, with weights.",
+    "q": "According to Donald, what does the index level itself tell you?"
+   },
+   {
+    "a": [
+     "A few heavyweights rise while most members fall",
+     "Nearly every stock rises together",
+     "The index falls while most stocks rise",
+     "All sectors move by the same amount"
+    ],
+    "d": 2,
+    "e": "In a narrow rally, a handful of large stocks carry the index while most members lag or decline.",
+    "h": "Few carrying many.",
+    "q": "Which situation best describes a narrow rally?"
+   },
+   {
+    "a": [
+     "A heat map",
+     "An options chain",
+     "The bond yield curve",
+     "An earnings calendar"
+    ],
+    "d": 1,
+    "e": "He suggests pulling up the heat map to see how many stocks actually joined the move.",
+    "h": "Colorful squares.",
+    "q": "What does Donald suggest pulling up the next time you see a green headline?"
+   },
+   {
+    "a": [
+     "How many stocks came along for the ride?",
+     "Which stock has the highest share price?",
+     "Which CEO spoke on TV today?",
+     "When does the market close for the holidays?"
+    ],
+    "d": 2,
+    "e": "Donald's check is simple: how many stocks came along for the ride?",
+    "h": "Who joined the trip?",
+    "q": "What question should you ask when looking at that heat map?"
+   }
+  ]
+ },
+ {
   "id": "ep-tt19",
   "series": "Taco Tuesday",
   "ep": "EP19",
   "title": "Convertible Bonds on the Menu: The Cranberry Crunch Turkey Taco",
   "order": 432,
   "cat": "M",
+  "yt": "SOdmVhe8ZgM",
   "questions": [
    {
     "a": [
@@ -112,6 +431,7 @@
   "title": "When the Chips Are Down",
   "order": 427,
   "cat": "L",
+  "yt": "SGQYqD_J6IU",
   "questions": [
    {
     "a": [
