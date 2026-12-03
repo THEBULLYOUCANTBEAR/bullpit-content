@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-01",
- "id": "2026-12-01",
- "label": "Tue, Dec 1",
+ "asOf": "2026-12-02",
+ "id": "2026-12-02",
+ "label": "Wed, Dec 2",
  "questions": [
   {
    "a": [
-    "Above 7,400",
-    "Below 7,000",
-    "Above 8,000",
-    "Below 6,500"
+    "Seven",
+    "Two",
+    "Twelve",
+    "Four"
    ],
    "d": 1,
-   "e": "The S&P 500 rose about 0.8% to roughly 7,404, led by a rebound in AI and chip stocks. The Nasdaq gained about 1.3% and the Dow about 0.2%.",
-   "h": "It gained a bit under 1% from about 7,345.",
-   "q": "On Tuesday, Dec 1, 2026, the first trading day of December, where did the S&P 500 close?"
+   "e": "The Dow's gain on Dec 2 was its seventh straight, its longest winning streak since May 2025, even as the Nasdaq slipped and the S&P 500 finished about flat.",
+   "h": "A full week plus two days of trading.",
+   "q": "On Wednesday, Dec 2, 2026, the Dow Jones Industrial Average rose about 0.6% to close above 51,000. How many straight sessions had the Dow gained by that close?"
   },
   {
    "a": [
-    "Manufacturing activity is expanding",
-    "Manufacturing activity is shrinking",
-    "Factory prices are falling",
-    "The economy is in recession"
+    "About 76,000",
+    "About 760,000",
+    "About 7,600",
+    "About 250,000"
+   ],
+   "d": 1,
+   "e": "ADP said private employers added 76,000 jobs in November, close to the roughly 75,000-80,000 economists expected, with October revised down to 67,000. The government's official jobs report follows on Friday.",
+   "h": "Under 100,000.",
+   "q": "ADP's private payrolls report released Dec 2, 2026 showed roughly how many private-sector jobs were added in November?"
+  },
+  {
+   "a": [
+    "Health care",
+    "Technology",
+    "Real estate",
+    "Communication services"
+   ],
+   "d": 1,
+   "e": "Health care was the best-performing S&P 500 sector, with names like Amgen and Eli Lilly rising, while technology was the weakest as chip stocks fell.",
+   "h": "Think drugmakers and biotech.",
+   "q": "Which S&P 500 sector led the market on Dec 2, 2026 as investors rotated away from tech?"
+  },
+  {
+   "a": [
+    "Its fourth-quarter forecast fell short of analyst estimates",
+    "It announced a CEO resignation",
+    "It cut its dividend",
+    "It missed revenue estimates by a wide margin"
    ],
    "d": 2,
-   "e": "ISM's PMI uses 50 as the dividing line: above 50 means expansion. November's 55.4 marked the 11th straight month of factory growth, just below October's 55.5.",
-   "h": "50 is the dividing line.",
-   "q": "The ISM Manufacturing PMI released Dec 1, 2026 came in at 55.4 for November. What does a reading above 50 signal?"
+   "e": "Salesforce reported adjusted EPS of $4.14 on about $11.6 billion in revenue, both above estimates, but its fourth-quarter profit and revenue guidance came in below what analysts expected. Markets often react more to the outlook than to the quarter just reported.",
+   "h": "Look forward, not back.",
+   "q": "Salesforce (CRM) beat third-quarter profit and revenue estimates after the bell on Dec 2, 2026. Why did its shares still drop about 10% in after-hours trading?"
   },
   {
    "a": [
-    "5%",
-    "3%",
-    "7%",
-    "1%"
+    "Rocket Companies",
+    "Robinhood",
+    "Bio-Techne",
+    "Affirm"
    ],
    "d": 2,
-   "e": "The 10-year yield rose roughly 10-13 basis points to about 5.05%, helped by strong job openings and factory data plus higher oil prices. Higher yields can lift borrowing costs such as mortgage rates.",
-   "h": "A big round number it had dipped just under.",
-   "q": "What notable level did the 10-year U.S. Treasury yield climb back above on Dec 1, 2026?"
-  },
-  {
-   "a": [
-    "Tankers struck mines near the Strait of Hormuz",
-    "OPEC announced a surprise production increase",
-    "A hurricane shut Gulf of Mexico refineries",
-    "The U.S. released oil from its reserve"
-   ],
-   "d": 1,
-   "e": "U.S. WTI crude settled up about 4.9% at $86.41 and Brent rose about 4.8% to $94.79 after reports that tankers hit mines near the Strait of Hormuz, a key route for global oil shipments.",
-   "h": "A key Middle East shipping chokepoint.",
-   "q": "Crude oil jumped nearly 5% on Dec 1, 2026. What event drove the spike?"
-  },
-  {
-   "a": [
-    "Weekend trading of stocks and ETFs",
-    "A new bank charter",
-    "A crypto exchange closure",
-    "A stock split"
-   ],
-   "d": 1,
-   "e": "The WSJ reported Robinhood plans to offer weekend trading in some stocks and ETFs starting in January, initially with limited securities and limit orders only.",
-   "h": "Think Saturdays and Sundays.",
-   "q": "Robinhood (HOOD) shares rose about 6.5% on Dec 1, 2026 after a Wall Street Journal report about what new feature?"
+   "e": "Rocket Companies (RKT) replaces Bio-Techne, which is being acquired by Merck KGaA. Index additions can draw buying from funds that track the S&P 500.",
+   "h": "A mortgage lender with a space-flight name.",
+   "q": "S&P Dow Jones Indices announced that which company joins the S&P 500 before the open on Friday, Dec 4, 2026, lifting its shares on Dec 2?"
   }
  ]
 }

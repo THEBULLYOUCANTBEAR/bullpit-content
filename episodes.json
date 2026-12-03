@@ -1,5 +1,111 @@
 [
  {
+  "id": "ep-wsw19",
+  "series": "Wall Street Wednesday",
+  "ep": "EP19",
+  "title": "Where Does the Dollar Go? Capital Allocation Lessons from Buffett's Berkshire",
+  "order": 436,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "Capital allocation",
+     "Asset rotation",
+     "Market timing",
+     "Dollar-cost averaging"
+    ],
+    "d": 1,
+    "e": "Capital allocation is how leaders decide where a business's limited money goes. Donald notes even a profitable company can allocate poorly.",
+    "h": "Deciding where capital goes.",
+    "q": "What term does the episode use for how a company's leaders decide which uses of limited money deserve funding?"
+   },
+   {
+    "a": [
+     "Reinvest, acquire, buy back shares, hold cash",
+     "Save, spend, borrow, lend",
+     "Stocks, bonds, gold, real estate",
+     "Hire, fire, expand, shrink"
+    ],
+    "d": 1,
+    "e": "The four cards are reinvesting in the business, buying another business, repurchasing shares, or keeping the cash and waiting.",
+    "h": "One of them is 'wait'.",
+    "q": "Which four 'cards' does Donald lay out for where the leftover dollar can go?"
+   },
+   {
+    "a": [
+     "1/8 of the company",
+     "1/12 of the company",
+     "1/5 of the company",
+     "Still 1/10 of the company"
+    ],
+    "d": 1,
+    "e": "With 8 shares left, one share equals one-eighth. Donald stresses the price paid for those shares matters just as much.",
+    "h": "10 minus 2.",
+    "q": "In the buyback example, a company with 10 shares retires 2. A holder of one share goes from 1/10 to what?"
+   },
+   {
+    "a": [
+     "The price the company paid",
+     "The CEO's salary",
+     "The dividend yield",
+     "The stock's 52-week high"
+    ],
+    "d": 2,
+    "e": "Overpay for shares and remaining owners can be worse off even with a bigger percentage, so price sits next to share count.",
+    "h": "Great deal — at what price?",
+    "q": "Per the episode, what belongs right beside the share count when judging a buyback?"
+   },
+   {
+    "a": [
+     "About 3.3 years",
+     "About 1.5 years",
+     "About 5 years",
+     "About 6.7 years"
+    ],
+    "d": 1,
+    "e": "$5M divided by $1.5M is about 3.3 years. Simple payback ignores the time value of money and ramp-up time.",
+    "h": "Divide cost by annual cash flow.",
+    "q": "A $5 million line projected to add $1.5 million a year in cash flow has a simple payback of roughly how long?"
+   },
+   {
+    "a": [
+     "It roughly doubles to about 6.7 years",
+     "It stays about 3.3 years",
+     "It shrinks to about 1.5 years",
+     "It becomes impossible to calculate"
+    ],
+    "d": 2,
+    "e": "$10M divided by $1.5M is about 6.7 years, and the project would use all the available capital.",
+    "h": "Same cash flow, double the cost.",
+    "q": "When the installation quote rises to $10 million with the same $1.5 million projection, what happens to payback?"
+   },
+   {
+    "a": [
+     "Giving up the next best use of the same dollar",
+     "The fee a bank charges for a loan",
+     "The cost of missing a stock rally",
+     "Money lost to inflation each year"
+    ],
+    "d": 1,
+    "e": "Choosing one use for a dollar means giving up the next best use of it, like having no cash when a better opportunity appears.",
+    "h": "What you gave up.",
+    "q": "How does the episode define opportunity cost?"
+   },
+   {
+    "a": [
+     "Did the decision deliver what management expected?",
+     "Did the stock rise the next day?",
+     "Did analysts upgrade the shares?",
+     "Was the CEO on TV about it?"
+    ],
+    "d": 2,
+    "e": "His three questions: who makes the decision, what is paid and expected in return, and did it deliver.",
+    "h": "Look back at what was promised.",
+    "q": "Which is one of Donald's three 'bull board' questions for judging a major spending decision?"
+   }
+  ]
+ },
+ {
   "id": "ep-tt-dec1",
   "series": "Taco Tuesday",
   "ep": "Dec 1",

@@ -1,16 +1,16 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "q": {
   "a": [
-   "Marriott International",
-   "Hilton",
-   "Hyatt Hotels",
-   "IHG Hotels & Resorts"
+   "Cornelius Vanderbilt",
+   "J.P. Morgan",
+   "John D. Rockefeller",
+   "Andrew Carnegie"
   ],
-  "c": "O",
+  "c": "W",
   "d": 2,
-  "e": "Marriott bought a stake in Ritz-Carlton in 1995 and took full control in 1998. It later added Sheraton by buying Starwood in 2016.",
-  "h": "Its parent has the most hotel rooms of any U.S. chain.",
-  "q": "The Ritz-Carlton hotel brand is owned by which company?"
+  "e": "Victoria Woodhull and her sister Tennessee Claflin opened the firm on February 5, 1870, with help from the railroad and shipping magnate.",
+  "h": "He built a fortune in steamships and railroads.",
+  "q": "Which tycoon helped back Woodhull, Claflin & Co., the first women-run brokerage on Wall Street, in 1870?"
  }
 }
