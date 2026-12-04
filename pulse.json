@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-02",
- "id": "2026-12-02",
- "label": "Wed, Dec 2",
+ "asOf": "2026-12-04",
+ "id": "2026-12-03",
+ "label": "Thu, Dec 3",
  "questions": [
   {
    "a": [
-    "Seven",
-    "Two",
-    "Twelve",
-    "Four"
+    "Just above 7,400",
+    "Around 6,100",
+    "Around 8,600",
+    "Around 5,200"
    ],
    "d": 1,
-   "e": "The Dow's gain on Dec 2 was its seventh straight, its longest winning streak since May 2025, even as the Nasdaq slipped and the S&P 500 finished about flat.",
-   "h": "A full week plus two days of trading.",
-   "q": "On Wednesday, Dec 2, 2026, the Dow Jones Industrial Average rose about 0.6% to close above 51,000. How many straight sessions had the Dow gained by that close?"
+   "e": "The S&P 500 edged up about 0.06% to close near 7,406 after erasing an early loss of roughly 0.8%.",
+   "h": "It barely moved from the prior day's level in the low 7,400s.",
+   "q": "Where did the S&P 500 finish on Thursday, Dec. 3, 2026?"
   },
   {
    "a": [
-    "About 76,000",
-    "About 760,000",
-    "About 7,600",
-    "About 250,000"
+    "Dow Jones Industrial Average",
+    "Nasdaq Composite",
+    "S&P 500",
+    "Nasdaq 100"
    ],
    "d": 1,
-   "e": "ADP said private employers added 76,000 jobs in November, close to the roughly 75,000-80,000 economists expected, with October revised down to 67,000. The government's official jobs report follows on Friday.",
-   "h": "Under 100,000.",
-   "q": "ADP's private payrolls report released Dec 2, 2026 showed roughly how many private-sector jobs were added in November?"
+   "e": "The Dow fell about 100 points (0.2%) to roughly 51,157, ending a seven-session run of gains, while the Nasdaq Composite gained about 0.3%.",
+   "h": "Think of the 30-stock blue-chip index.",
+   "q": "Which major U.S. index snapped a seven-day winning streak on Dec. 3 even as the Nasdaq rose?"
   },
   {
    "a": [
-    "Health care",
-    "Technology",
-    "Real estate",
-    "Communication services"
+    "Cybersecurity stocks",
+    "Homebuilders",
+    "Airlines",
+    "Utilities"
    ],
    "d": 1,
-   "e": "Health care was the best-performing S&P 500 sector, with names like Amgen and Eli Lilly rising, while technology was the weakest as chip stocks fell.",
-   "h": "Think drugmakers and biotech.",
-   "q": "Which S&P 500 sector led the market on Dec 2, 2026 as investors rotated away from tech?"
+   "e": "Shares of companies like Palo Alto Networks and CrowdStrike jumped as the warning boosted interest in stronger, post-quantum encryption tools.",
+   "h": "Companies that sell digital defense.",
+   "q": "Which group of stocks surged on Dec. 3 after U.S. security agencies warned that AI advances could threaten today's encryption?"
   },
   {
    "a": [
-    "Its fourth-quarter forecast fell short of analyst estimates",
-    "It announced a CEO resignation",
-    "It cut its dividend",
-    "It missed revenue estimates by a wide margin"
+    "PHLX Semiconductor Index",
+    "Dow Jones Transportation Average",
+    "Russell 2000",
+    "S&P 500 Utilities Index"
    ],
    "d": 2,
-   "e": "Salesforce reported adjusted EPS of $4.14 on about $11.6 billion in revenue, both above estimates, but its fourth-quarter profit and revenue guidance came in below what analysts expected. Markets often react more to the outlook than to the quarter just reported.",
-   "h": "Look forward, not back.",
-   "q": "Salesforce (CRM) beat third-quarter profit and revenue estimates after the bell on Dec 2, 2026. Why did its shares still drop about 10% in after-hours trading?"
+   "e": "Chip stocks such as AMD and Micron rallied, lifting the Philadelphia semiconductor index above 10,000 and helping the Nasdaq finish higher.",
+   "h": "Often called the SOX; it tracks chipmakers.",
+   "q": "Which index jumped about 3.9% on Dec. 3, closing back above the 10,000 mark?"
   },
   {
    "a": [
-    "Rocket Companies",
-    "Robinhood",
-    "Bio-Techne",
-    "Affirm"
+    "Salesforce",
+    "Coca-Cola",
+    "Walmart",
+    "Home Depot"
    ],
    "d": 2,
-   "e": "Rocket Companies (RKT) replaces Bio-Techne, which is being acquired by Merck KGaA. Index additions can draw buying from funds that track the S&P 500.",
-   "h": "A mortgage lender with a space-flight name.",
-   "q": "S&P Dow Jones Indices announced that which company joins the S&P 500 before the open on Friday, Dec 4, 2026, lifting its shares on Dec 2?"
+   "e": "Salesforce slid roughly 5% a day after issuing weaker-than-expected guidance, one of the biggest weights on the Dow.",
+   "h": "A cloud software company known for its CRM platform.",
+   "q": "Which Dow component fell about 5% on Dec. 3 after its fourth-quarter outlook disappointed investors?"
   }
  ]
 }

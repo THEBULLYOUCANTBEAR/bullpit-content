@@ -1,11 +1,118 @@
 [
  {
+  "id": "ep-sp-dec3",
+  "series": "Special",
+  "ep": "Dec 3",
+  "title": "Two Doors: What Jobless Claims Can't Tell You",
+  "order": 437,
+  "cat": "E",
+  "questions": [
+   {
+    "a": [
+     "New filings for unemployment benefits",
+     "People starting new jobs",
+     "Total open job positions",
+     "Workers who got raises"
+    ],
+    "d": 1,
+    "e": "Initial claims count new filings for unemployment benefits from people leaving jobs at the first door.",
+    "h": "The exit door.",
+    "q": "In Donald's two-doors picture, what do initial jobless claims count?"
+   },
+   {
+    "a": [
+     "How busy hiring is",
+     "How many people filed new claims",
+     "Which week the data covers",
+     "That it comes from the Labor Department"
+    ],
+    "d": 1,
+    "e": "The claims report can't tell you how busy the other door is, the one where people start jobs.",
+    "h": "The entrance door.",
+    "q": "What does the claims report NOT tell you, according to the episode?"
+   },
+   {
+    "a": [
+     "181,000",
+     "118,000",
+     "1.81 million",
+     "281,000"
+    ],
+    "d": 1,
+    "e": "The advance figure for initial claims was 181,000 for the week ending November 28.",
+    "h": "Under 200,000.",
+    "q": "What advance figure did the Labor Department report for the week ending November 28?"
+   },
+   {
+    "a": [
+     "1969",
+     "2009",
+     "1989",
+     "2019"
+    ],
+    "d": 2,
+    "e": "Donald opens by noting new unemployment claims hit their lowest level since 1969.",
+    "h": "The year of the moon landing.",
+    "q": "New jobless claims hit their lowest level since what year?"
+   },
+   {
+    "a": [
+     "The Labor Department",
+     "The Federal Reserve",
+     "The Treasury Department",
+     "The SEC"
+    ],
+    "d": 1,
+    "e": "Donald cites the Labor Department as the source of the weekly claims figure.",
+    "h": "Think jobs and workers.",
+    "q": "Which agency reports weekly initial jobless claims?"
+   },
+   {
+    "a": [
+     "Companies keep current staff but leave openings unfilled",
+     "Unemployed workers stop looking for news",
+     "Claims only count new hires",
+     "Stock prices hide layoffs"
+    ],
+    "d": 2,
+    "e": "A company can hold on to its employees and leave open positions unfilled, so few people file while few are hired.",
+    "h": "Nobody leaves, nobody joins.",
+    "q": "How can claims stay low while hiring is slow?"
+   },
+   {
+    "a": [
+     "The four-week average and payroll growth",
+     "Yesterday's stock market close",
+     "Only the latest weekly number",
+     "Mortgage rates"
+    ],
+    "d": 2,
+    "e": "Weekly readings bounce around, so he suggests the four-week average and what payroll growth says.",
+    "h": "Smooth it out, then cross-check.",
+    "q": "Before calling one weekly reading a trend, what does Donald suggest checking?"
+   },
+   {
+    "a": [
+     "Which door are you looking at?",
+     "How much did stocks rise?",
+     "Who is the Fed chair?",
+     "What's the unemployment rate in 1969?"
+    ],
+    "d": 1,
+    "e": "Donald's takeaway: ask which door they're watching, people leaving jobs or people starting them.",
+    "h": "Two doors.",
+    "q": "When someone says the labor market is strong, what should you ask them?"
+   }
+  ]
+ },
+ {
   "id": "ep-wsw19",
   "series": "Wall Street Wednesday",
   "ep": "EP19",
   "title": "Where Does the Dollar Go? Capital Allocation Lessons from Buffett's Berkshire",
   "order": 436,
   "cat": "M",
+  "yt": "fTvLdiIwAWo",
   "questions": [
    {
     "a": [

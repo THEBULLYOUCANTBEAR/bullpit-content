@@ -1,16 +1,16 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "q": {
   "a": [
-   "Cornelius Vanderbilt",
-   "J.P. Morgan",
-   "John D. Rockefeller",
-   "Andrew Carnegie"
+   "March 2009",
+   "October 2008",
+   "December 2008",
+   "June 2009"
   ],
-  "c": "W",
+  "c": "H",
   "d": 2,
-  "e": "Victoria Woodhull and her sister Tennessee Claflin opened the firm on February 5, 1870, with help from the railroad and shipping magnate.",
-  "h": "He built a fortune in steamships and railroads.",
-  "q": "Which tycoon helped back Woodhull, Claflin & Co., the first women-run brokerage on Wall Street, in 1870?"
+  "e": "The S&P 500 closed at 676.53 on March 9, 2009, down about 57% from its 2007 peak, then began a long bull market.",
+  "h": "Spring of the year after Lehman.",
+  "q": "The S&P 500 hit its financial-crisis bottom in which month?"
  }
 }
