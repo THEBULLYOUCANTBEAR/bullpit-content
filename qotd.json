@@ -1,16 +1,16 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "q": {
   "a": [
-   "March 2009",
-   "October 2008",
-   "December 2008",
-   "June 2009"
+   "Its mortgage securities could sink the firm",
+   "The CEO is running a Ponzi scheme",
+   "A rival is planning a hostile takeover",
+   "Traders are rigging interest rates"
   ],
-  "c": "H",
+  "c": "V",
   "d": 2,
-  "e": "The S&P 500 closed at 676.53 on March 9, 2009, down about 57% from its 2007 peak, then began a long bull market.",
-  "h": "Spring of the year after Lehman.",
-  "q": "The S&P 500 hit its financial-crisis bottom in which month?"
+  "e": "The firm decides to dump the toxic assets the next morning, a story loosely inspired by the early days of the 2008 crisis.",
+  "h": "It's set at the start of the 2008 meltdown.",
+  "q": "In \"Margin Call\" (2011), what does a junior analyst discover overnight at an investment bank?"
  }
 }
