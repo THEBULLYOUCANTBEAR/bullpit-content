@@ -1,5 +1,217 @@
 [
  {
+  "id": "ep-sp-dec6-fed",
+  "series": "Special",
+  "ep": "Dec 6",
+  "title": "Fed Day Tension: Stalled Hiring vs. Sticky Prices",
+  "order": 440,
+  "cat": "E",
+  "questions": [
+   {
+    "a": [
+     "Hiring is stalling while prices still rise faster than it wants",
+     "Hiring is booming while prices are falling",
+     "Stocks are falling while bonds are rising",
+     "Wages are rising while unemployment soars"
+    ],
+    "d": 1,
+    "e": "Donald frames the meeting around two problems at once: weak hiring and inflation that's still too high.",
+    "h": "Two problems, one decision.",
+    "q": "What tension does the episode say the Fed faces going into its December meeting?"
+   },
+   {
+    "a": [
+     "December 8–9",
+     "December 1–2",
+     "December 15–16",
+     "December 22–23"
+    ],
+    "d": 1,
+    "e": "The Fed's final meeting of 2026 runs December 8–9, with the decision on the 9th.",
+    "h": "The second week of December.",
+    "q": "When is the Fed meeting Donald discusses?"
+   },
+   {
+    "a": [
+     "They barely moved",
+     "They surged to a record",
+     "They doubled from October",
+     "They weren't reported"
+    ],
+    "d": 1,
+    "e": "Donald notes November payrolls barely moved, adding to the hiring-stall side of the debate.",
+    "h": "Flat-ish.",
+    "q": "According to the episode, how did November payrolls look?"
+   },
+   {
+    "a": [
+     "Shelve an expansion",
+     "Hire more workers",
+     "Raise your dividend",
+     "Open more locations"
+    ],
+    "d": 1,
+    "e": "Higher rates can make a business put an expansion on the shelf, meaning fewer equipment orders and fewer new jobs.",
+    "h": "Put plans on the shelf.",
+    "q": "In Donald's business-owner example, what might higher borrowing costs lead you to do?"
+   },
+   {
+    "a": [
+     "Cooling demand can help ease price pressure over time",
+     "It guarantees stocks will rise",
+     "It lowers the national debt immediately",
+     "It raises wages for everyone"
+    ],
+    "d": 2,
+    "e": "The same slowdown that hurts hiring can help bring inflation down by cooling demand.",
+    "h": "Cool demand, cool prices.",
+    "q": "Why might the Fed accept that kind of slowdown, per the episode?"
+   },
+   {
+    "a": [
+     "Squeezing demand further vs. letting price pressures linger",
+     "Stock prices vs. bond prices",
+     "Imports vs. exports",
+     "Tax cuts vs. spending cuts"
+    ],
+    "d": 2,
+    "e": "Donald says the Fed must weigh the cost of squeezing demand further against the risk of letting inflation linger.",
+    "h": "Cost vs. risk.",
+    "q": "When hiring weakens but inflation is still a concern, what must policymakers weigh?"
+   },
+   {
+    "a": [
+     "Listen to how the chair explains it",
+     "Sell everything immediately",
+     "Ignore it until next year",
+     "Check only the stock market close"
+    ],
+    "d": 1,
+    "e": "The explanation can reveal more than the headline decision itself.",
+    "h": "The press conference.",
+    "q": "On Fed Day, what does Donald say to do after you see the decision?"
+   },
+   {
+    "a": [
+     "What would the Fed need to see before it changed course?",
+     "Who will be the next Fed chair?",
+     "How much did stocks move on Fed Day?",
+     "How many people watched the press conference?"
+    ],
+    "d": 2,
+    "e": "Listening for what would change the Fed's course hints at the next meeting more than this meeting's headline.",
+    "h": "What would change their mind?",
+    "q": "Which question does Donald suggest can tell you more about the next meeting?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec6-jobs",
+  "series": "Special",
+  "ep": "Dec 6",
+  "title": "Claims Low, Payrolls Down: Ask What Each Headline Counts",
+  "order": 440,
+  "cat": "E",
+  "questions": [
+   {
+    "a": [
+     "A single week",
+     "A full month",
+     "A full quarter",
+     "A full year"
+    ],
+    "d": 1,
+    "e": "Donald says to start with the dates: the claims figure was for one week, while payrolls measured a monthly change.",
+    "h": "Start with the dates.",
+    "q": "According to the episode, what time period did the record-low jobless claims number cover?"
+   },
+   {
+    "a": [
+     "The change in jobs from October to November",
+     "New unemployment filings in one week",
+     "The number of open job listings",
+     "The total number of unemployed people"
+    ],
+    "d": 1,
+    "e": "The payroll report measured the month-over-month change in jobs, October to November.",
+    "h": "Month over month.",
+    "q": "What did the November payroll number measure, per the episode?"
+   },
+   {
+    "a": [
+     "New applications for unemployment benefits",
+     "Net jobs added by employers",
+     "Workers who received raises",
+     "People starting new jobs"
+    ],
+    "d": 1,
+    "e": "Initial claims count new applications for unemployment benefits.",
+    "h": "People filing for benefits.",
+    "q": "What do initial jobless claims track?"
+   },
+   {
+    "a": [
+     "Employers outside the farm sector",
+     "Only government agencies",
+     "Only companies in the S&P 500",
+     "Only farms and ranches"
+    ],
+    "d": 2,
+    "e": "Payrolls measure the net change in jobs at nonfarm employers.",
+    "h": "It's called the nonfarm report.",
+    "q": "Per the episode, payrolls track the net change in jobs at which employers?"
+   },
+   {
+    "a": [
+     "6,000",
+     "60,000",
+     "600",
+     "600,000"
+    ],
+    "d": 1,
+    "e": "The November report showed a loss of about 6,000 jobs, a small move for the whole economy.",
+    "h": "A small number for an economy this size.",
+    "q": "About how many payroll jobs did the economy shed in November, according to the report Donald cites?"
+   },
+   {
+    "a": [
+     "People leave on their own and the jobs sit empty",
+     "It lays off everyone at once",
+     "It moves workers to part-time",
+     "It hires temporary staff instead"
+    ],
+    "d": 2,
+    "e": "Departing workers who quit don't usually file claims, so unfilled jobs shrink payrolls without boosting claims.",
+    "h": "Nobody gets laid off.",
+    "q": "In Donald's hiring-freeze example, how can a company lose jobs without adding much to unemployment claims?"
+   },
+   {
+    "a": [
+     "It can be revised",
+     "It ignores large companies",
+     "It's only released once a year",
+     "It counts only government jobs"
+    ],
+    "d": 2,
+    "e": "Early payroll estimates can be revised, and 6,000 jobs is a small move for the whole economy.",
+    "h": "First drafts change.",
+    "q": "Why does Donald say not to over-read the early payroll estimate?"
+   },
+   {
+    "a": [
+     "What is each one counting?",
+     "Which one is more recent?",
+     "Which one moved the stock market?",
+     "Which one is bigger?"
+    ],
+    "d": 1,
+    "e": "Both reports can be true because they count different things over different periods.",
+    "h": "Count, not which.",
+    "q": "What question does Donald say to ask before deciding which jobs headline to believe?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec3",
   "series": "Special",
   "ep": "Dec 3",
