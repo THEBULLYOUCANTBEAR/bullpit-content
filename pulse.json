@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-07",
- "id": "2026-12-04",
- "label": "Fri, Dec 4",
+ "asOf": "2026-12-08",
+ "id": "2026-12-07",
+ "label": "Mon, Dec 7",
  "questions": [
   {
    "a": [
-    "Just under 7,300",
-    "Around 6,200",
-    "Around 8,400",
-    "Around 5,500"
+    "Just above 7,200",
+    "Around 6,100",
+    "Around 8,300",
+    "Around 5,400"
    ],
    "d": 1,
-   "e": "The S&P 500 fell 108.91 points, or 1.47%, to 7,297.07, wiping out its gain for the week as AI-related stocks slid.",
-   "h": "It slipped from the low 7,400s on Thursday.",
-   "q": "Where did the S&P 500 close on Friday, Dec. 4, 2026, after falling about 1.5%?"
+   "e": "The S&P 500 fell about 1% to roughly 7,222 as technology stocks led a broad retreat, following a 1.5% drop on Friday.",
+   "h": "It slipped from just under 7,300 on Friday.",
+   "q": "Where did the S&P 500 close on Monday, Dec. 7, 2026, after a second straight day of losses?"
   },
   {
    "a": [
-    "Nasdaq Composite",
-    "Dow Jones Industrial Average",
-    "S&P 500",
-    "Russell 2000"
+    "They ended talks on a potential merger",
+    "They agreed to merge in an all-stock deal",
+    "Elon Musk stepped down as Tesla CEO",
+    "Tesla announced a stock split"
    ],
    "d": 1,
-   "e": "The tech-heavy Nasdaq Composite sank about 2.4%, versus roughly 1.5% for the S&P 500, 0.8% for the Dow and 0.2% for the Russell 2000.",
-   "h": "The index packed with tech and chip stocks.",
-   "q": "Which major U.S. index had the biggest percentage drop on Dec. 4?"
+   "e": "In SEC filings, the companies said their special committees could not agree on terms, including valuation, so merger discussions were terminated. Tesla closed down about 10.4%.",
+   "h": "A much-discussed deal between two Musk companies fell apart.",
+   "q": "Tesla shares fell about 10% on Dec. 7 after Tesla and SpaceX announced what?"
   },
   {
    "a": [
-    "Falling by about 6,000 jobs",
-    "Rising by about 250,000 jobs",
-    "Rising by about 500,000 jobs",
-    "Falling by about 300,000 jobs"
-   ],
-   "d": 1,
-   "e": "The Bureau of Labor Statistics said payrolls were essentially unchanged at -6,000, well short of forecasts for a gain, while the unemployment rate was 4.0%.",
-   "h": "A small negative number that surprised forecasters.",
-   "q": "The November jobs report, released Dec. 4, showed nonfarm payrolls doing what?"
-  },
-  {
-   "a": [
-    "Nvidia",
-    "Walmart",
-    "Exxon Mobil",
-    "Coca-Cola"
+    "A delayed quarterly SEC filing and weaknesses in financial-reporting controls",
+    "A surprise dividend cut",
+    "A failed acquisition of Intel",
+    "A recall of its gaming graphics cards"
    ],
    "d": 2,
-   "e": "Nvidia fell roughly 8% after The Wall Street Journal reported OpenAI, a major buyer of AI computing power, was trailing its internal revenue outlook.",
-   "h": "The giant maker of AI chips.",
-   "q": "Which stock did the AP name as the heaviest weight on the market on Dec. 4, after a report that OpenAI was behind its revenue targets?"
+   "e": "Nvidia had told the SEC it could not file its quarterly report on time, citing control deficiencies and an ongoing board investigation, and its stock dropped about 5.7%.",
+   "h": "Think paperwork and accounting controls, not products.",
+   "q": "Nvidia fell nearly 6% on Dec. 7 amid investor concern over which issue?"
   },
   {
    "a": [
-    "Near 5.0%, slightly lower on the day",
-    "Near 3.0%, sharply lower",
-    "Near 6.5%, sharply higher",
-    "Near 1.5%, unchanged"
+    "About 1.4%",
+    "About 12%",
+    "About 6.5%",
+    "It shrank by about 8%"
    ],
    "d": 2,
-   "e": "Bond yields eased after the surprisingly weak jobs data, leaving the 10-year Treasury yield around 5.0%.",
-   "h": "It stayed close to a round-number level it had recently crossed.",
-   "q": "After the weak jobs report, where did the 10-year Treasury yield end on Dec. 4?"
+   "e": "The Fed's G.19 release showed total consumer credit up at a 1.4% annual rate in October: revolving credit (like credit cards) shrank at a 2.6% rate while nonrevolving credit grew at 2.8%.",
+   "h": "A small positive number, well below September's 6%.",
+   "q": "The Federal Reserve's consumer credit report, released Dec. 7, showed October consumer credit growing at what seasonally adjusted annual rate?"
+  },
+  {
+   "a": [
+    "Tuesday and Wednesday, Dec. 8-9",
+    "Monday, Dec. 7 only",
+    "Thursday and Friday, Dec. 17-18",
+    "Jan. 26-27, 2027"
+   ],
+   "d": 1,
+   "e": "The Fed's official calendar lists the FOMC meeting for Dec. 8-9, 2026, with a Summary of Economic Projections, so the rate decision comes Wednesday.",
+   "h": "It starts the day after this trading session.",
+   "q": "The Federal Reserve's final policy meeting of 2026 was scheduled for which days?"
   }
  ]
 }

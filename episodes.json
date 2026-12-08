@@ -1,5 +1,111 @@
 [
  {
+  "id": "ep-sp-dec7",
+  "series": "Special",
+  "ep": "Dec 7",
+  "title": "After the Closing Bell: Overnight Trading and the Bid-Ask Spread",
+  "order": 441,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "9:30 a.m. to 4 p.m. Eastern",
+     "8 a.m. to 8 p.m. Eastern",
+     "Midnight to noon Eastern",
+     "9 a.m. to 5 p.m. Eastern"
+    ],
+    "d": 1,
+    "e": "The closing bell ends the regular session, which still runs 9:30 a.m. to 4 p.m. Eastern Time.",
+    "h": "The opening and closing bells.",
+    "q": "According to the episode, what hours does the regular U.S. stock trading session still run?"
+   },
+   {
+    "a": [
+     "Nasdaq and NYSE Arca",
+     "CME and Cboe",
+     "London and Tokyo exchanges",
+     "NYSE American and IEX"
+    ],
+    "d": 1,
+    "e": "Donald says Nasdaq and NYSE Arca added an overnight session.",
+    "h": "One is tech-heavy, one ends in Arca.",
+    "q": "Which two exchanges added an overnight trading session this week, per the episode?"
+   },
+   {
+    "a": [
+     "23 hours a day, five days a week",
+     "24 hours a day, seven days a week",
+     "12 hours a day, six days a week",
+     "18 hours a day, five days a week"
+    ],
+    "d": 1,
+    "e": "The overnight session brings those exchanges to 23 hours a day, five days a week.",
+    "h": "One hour short of a full day.",
+    "q": "With the new overnight session, how long are those exchanges open?"
+   },
+   {
+    "a": [
+     "8 to 9 p.m. Eastern",
+     "4 to 5 p.m. Eastern",
+     "Midnight to 1 a.m. Eastern",
+     "6 to 7 a.m. Eastern"
+    ],
+    "d": 2,
+    "e": "Donald notes the exchanges take an hour off from 8 to 9 p.m. Eastern.",
+    "h": "Early evening.",
+    "q": "When is the one-hour break in the new 23-hour schedule?"
+   },
+   {
+    "a": [
+     "The bid-ask spread",
+     "The margin call",
+     "The dividend yield",
+     "The closing gap"
+    ],
+    "d": 1,
+    "e": "The difference between the best bid and the best ask is the bid-ask spread.",
+    "h": "Bid on one side, ask on the other.",
+    "q": "What is the gap between what buyers offer and what sellers ask called?"
+   },
+   {
+    "a": [
+     "$1.00",
+     "2 cents",
+     "50 cents",
+     "$50.00"
+    ],
+    "d": 2,
+    "e": "$50.50 minus $49.50 is a dollar gap, versus just two cents in the regular-hours example, even though both midpoints are $50.",
+    "h": "Subtract the bid from the ask.",
+    "q": "In the fictional midnight quote, the bid is $49.50 and the ask is $50.50. How wide is the spread?"
+   },
+   {
+    "a": [
+     "Fewer buyers and sellers are trading",
+     "Exchanges charge a night fee",
+     "Prices are frozen until morning",
+     "Only institutions may trade then"
+    ],
+    "d": 2,
+    "e": "Fewer participants overnight can mean wider spreads, and a headline can move prices sharply.",
+    "h": "Think about who's awake.",
+    "q": "According to the episode, why can spreads be wider overnight?"
+   },
+   {
+    "a": [
+     "The clock says when it's open; the spread says what trading might cost",
+     "Overnight prices are always better than daytime prices",
+     "Never look at a stock after 4 p.m.",
+     "The midpoint is the price you'll pay"
+    ],
+    "d": 1,
+    "e": "Donald says to ask what buyers offer and sellers ask, because the spread tells you what trading there might cost.",
+    "h": "Clock versus spread.",
+    "q": "What is the episode's closing takeaway about overnight quotes?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec6-fed",
   "series": "Special",
   "ep": "Dec 6",

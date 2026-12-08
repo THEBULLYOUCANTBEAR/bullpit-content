@@ -1,16 +1,16 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "q": {
   "a": [
-   "The Pursuit of Happyness",
-   "Hitch",
-   "Seven Pounds",
-   "Focus"
+   "Sunk cost fallacy",
+   "Halo effect",
+   "Endowment effect",
+   "Bandwagon effect"
   ],
-  "c": "V",
+  "c": "L",
   "d": 1,
-  "e": "Based on Gardner's true story, he took an unpaid brokerage training program while raising his young son, and later started his own firm.",
-  "h": "Its title borrows a phrase from the Declaration of Independence.",
-  "q": "In which film does Will Smith play Chris Gardner, who goes from homelessness to stockbroker?"
+  "e": "Money already spent can't be recovered, so rational decisions look only at future prospects, not past costs.",
+  "h": "That money is already gone.",
+  "q": "Continuing to hold a losing investment because of how much you've already put in is the..."
  }
 }
