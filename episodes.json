@@ -1,5 +1,111 @@
 [
  {
+  "id": "ep-sp-dec8",
+  "series": "Special",
+  "ep": "Dec 8",
+  "title": "Floating Rate Notes: Which Part of Your Rate Can Move?",
+  "order": 442,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "Two",
+     "One",
+     "Three",
+     "Four"
+    ],
+    "d": 1,
+    "e": "Donald explains an FRN's rate has two pieces: a fixed spread and a part tied to the latest 13-week bill auction.",
+    "h": "Think two tiles.",
+    "q": "According to the episode, a Treasury floating rate note's interest rate has how many pieces?"
+   },
+   {
+    "a": [
+     "The fixed spread",
+     "The auction-linked rate",
+     "Both pieces",
+     "Neither piece"
+    ],
+    "d": 1,
+    "e": "The spread is set when the note is first auctioned and stays fixed for the note's life; the other piece moves.",
+    "h": "It's in the name.",
+    "q": "Which piece of an FRN's rate stays the same after you buy it?"
+   },
+   {
+    "a": [
+     "The latest 13-week Treasury bill auction",
+     "The latest 10-year Treasury note auction",
+     "The latest 30-year bond auction",
+     "The Fed's monthly rate auction"
+    ],
+    "d": 1,
+    "e": "The index rate is tied to the most recent 13-week Treasury bill auction.",
+    "h": "About three months long.",
+    "q": "The moving piece of an FRN's rate is tied to which auction?"
+   },
+   {
+    "a": [
+     "4.25%",
+     "4.00%",
+     "4.50%",
+     "3.75%"
+    ],
+    "d": 1,
+    "e": "4% plus a quarter of a percentage point (0.25) equals 4.25%.",
+    "h": "Add the two tiles.",
+    "q": "In Donald's example, the auction-linked rate is 4% and the spread is a quarter point. What's the combined rate?"
+   },
+   {
+    "a": [
+     "3.75%",
+     "3.50%",
+     "4.25%",
+     "3.25%"
+    ],
+    "d": 2,
+    "e": "3.5% plus the unchanged 0.25 spread equals 3.75%.",
+    "h": "The spread doesn't move.",
+    "q": "If the auction-linked rate then drops to 3.5% and the spread stays a quarter point, what's the new combined rate?"
+   },
+   {
+    "a": [
+     "The auction-linked piece changed while the spread stayed fixed",
+     "Treasury rewrote your contract",
+     "Your broker changed the spread",
+     "The note's face value changed"
+    ],
+    "d": 2,
+    "e": "The note itself is the same, but its rate includes a piece that follows the latest 13-week bill auction.",
+    "h": "One tile moved.",
+    "q": "How can you own the same Treasury note as last week but earn interest at a different rate?"
+   },
+   {
+    "a": [
+     "Weekly",
+     "Daily",
+     "Once a year",
+     "Only at maturity"
+    ],
+    "d": 2,
+    "e": "Per Treasury, the index rate resets weekly after each 13-week bill auction, while the spread stays fixed.",
+    "h": "Same rhythm as the bill auctions.",
+    "q": "Because the 13-week bill is auctioned every week, how often does an FRN's index rate reset?"
+   },
+   {
+    "a": [
+     "Which part of your rate can move after you buy it?",
+     "How much did you pay in fees?",
+     "When will the Fed cut rates?",
+     "Which bank sold it to you?"
+    ],
+    "d": 1,
+    "e": "Not every Treasury pays a fixed rate; an FRN has a piece that can move after purchase.",
+    "h": "Think moving parts.",
+    "q": "When someone says they own a Treasury, what does Donald suggest asking?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec7",
   "series": "Special",
   "ep": "Dec 7",

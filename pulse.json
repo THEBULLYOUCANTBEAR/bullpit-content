@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-08",
- "id": "2026-12-07",
- "label": "Mon, Dec 7",
+ "asOf": "2026-12-09",
+ "id": "2026-12-08",
+ "label": "Tue, Dec 8",
  "questions": [
   {
    "a": [
-    "Just above 7,200",
-    "Around 6,100",
-    "Around 8,300",
-    "Around 5,400"
+    "Just above 7,250",
+    "Around 6,300",
+    "Around 8,100",
+    "Around 5,600"
    ],
    "d": 1,
-   "e": "The S&P 500 fell about 1% to roughly 7,222 as technology stocks led a broad retreat, following a 1.5% drop on Friday.",
-   "h": "It slipped from just under 7,300 on Friday.",
-   "q": "Where did the S&P 500 close on Monday, Dec. 7, 2026, after a second straight day of losses?"
+   "e": "The S&P 500 rose about 0.5% to roughly 7,257, recovering part of Monday's 1% decline as software stocks rallied.",
+   "h": "It finished a little higher than Monday's close of about 7,222.",
+   "q": "Where did the S&P 500 close on Tuesday, Dec. 8, 2026, as stocks bounced back from Monday's tech-led drop?"
   },
   {
    "a": [
-    "They ended talks on a potential merger",
-    "They agreed to merge in an all-stock deal",
-    "Elon Musk stepped down as Tesla CEO",
-    "Tesla announced a stock split"
+    "A three-day losing streak",
+    "A ten-day winning streak",
+    "A record seven-day losing streak",
+    "A two-week stretch of record highs"
    ],
    "d": 1,
-   "e": "In SEC filings, the companies said their special committees could not agree on terms, including valuation, so merger discussions were terminated. Tesla closed down about 10.4%.",
-   "h": "A much-discussed deal between two Musk companies fell apart.",
-   "q": "Tesla shares fell about 10% on Dec. 7 after Tesla and SpaceX announced what?"
+   "e": "The Dow closed near 50,739, up about 0.6%, snapping three straight losing sessions that included a 340-point drop on Monday.",
+   "h": "The Dow had fallen on each of the prior few sessions.",
+   "q": "The Dow Jones Industrial Average gained about 318 points on Dec. 8. What streak did that gain end?"
   },
   {
    "a": [
-    "A delayed quarterly SEC filing and weaknesses in financial-reporting controls",
-    "A surprise dividend cut",
-    "A failed acquisition of Intel",
-    "A recall of its gaming graphics cards"
+    "A proposal urging Congress to pass an AI safety law letting the government block dangerous models",
+    "A plan to split its stock 10-for-1",
+    "An agreement to acquire Nvidia",
+    "A warning that cloud revenue would fall next quarter"
    ],
    "d": 2,
-   "e": "Nvidia had told the SEC it could not file its quarterly report on time, citing control deficiencies and an ongoing board investigation, and its stock dropped about 5.7%.",
-   "h": "Think paperwork and accounting controls, not products.",
-   "q": "Nvidia fell nearly 6% on Dec. 7 amid investor concern over which issue?"
+   "e": "Microsoft president Brad Smith urged Congress to pass a bipartisan AI safety law in 2027, including government testing of the most powerful models, as software and cybersecurity stocks climbed broadly.",
+   "h": "Think AI policy, not earnings.",
+   "q": "Microsoft shares rose about 4% on Dec. 8, leading a software rally. What did the company publish that day?"
   },
   {
    "a": [
-    "About 1.4%",
-    "About 12%",
-    "About 6.5%",
-    "It shrank by about 8%"
+    "About $120 billion",
+    "About $40 billion",
+    "About $250 billion",
+    "The U.S. ran a trade surplus"
    ],
    "d": 2,
-   "e": "The Fed's G.19 release showed total consumer credit up at a 1.4% annual rate in October: revolving credit (like credit cards) shrank at a 2.6% rate while nonrevolving credit grew at 2.8%.",
-   "h": "A small positive number, well below September's 6%.",
-   "q": "The Federal Reserve's consumer credit report, released Dec. 7, showed October consumer credit growing at what seasonally adjusted annual rate?"
+   "e": "BEA and the Census Bureau reported the deficit widened to $120.3 billion in October from $104.5 billion in September, as imports grew faster than exports.",
+   "h": "It topped $100 billion for a third straight month.",
+   "q": "According to the Commerce Department data released Dec. 8, how large was the U.S. goods and services trade deficit in October 2026?"
   },
   {
    "a": [
-    "Tuesday and Wednesday, Dec. 8-9",
-    "Monday, Dec. 7 only",
-    "Thursday and Friday, Dec. 17-18",
-    "Jan. 26-27, 2027"
+    "3.75% to 4%",
+    "5.25% to 5.5%",
+    "0% to 0.25%",
+    "2.5% to 2.75%"
    ],
    "d": 1,
-   "e": "The Fed's official calendar lists the FOMC meeting for Dec. 8-9, 2026, with a Summary of Economic Projections, so the rate decision comes Wednesday.",
-   "h": "It starts the day after this trading session.",
-   "q": "The Federal Reserve's final policy meeting of 2026 was scheduled for which days?"
+   "e": "The Fed raised rates by a quarter point to 3.75%-4% in September 2026. Futures priced roughly a 95% chance of another quarter-point hike at the Dec. 9 decision.",
+   "h": "It was set by a quarter-point hike in September.",
+   "q": "The Fed opened its final two-day meeting of 2026 on Dec. 8. What was the federal funds target range going into that meeting?"
   }
  ]
 }

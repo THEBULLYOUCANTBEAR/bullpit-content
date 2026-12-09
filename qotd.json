@@ -1,16 +1,16 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "q": {
   "a": [
-   "Sunk cost fallacy",
-   "Halo effect",
-   "Endowment effect",
-   "Bandwagon effect"
+   "9",
+   "4",
+   "18",
+   "30"
   ],
-  "c": "L",
+  "c": "F",
   "d": 1,
-  "e": "Money already spent can't be recovered, so rational decisions look only at future prospects, not past costs.",
-  "h": "That money is already gone.",
-  "q": "Continuing to hold a losing investment because of how much you've already put in is the..."
+  "e": "Divide 72 by the annual rate: 72 / 8 = 9 years. It's a quick shortcut for estimating compound growth.",
+  "h": "Divide 72 by the rate.",
+  "q": "Using the Rule of 72, money earning 8% a year doubles in about how many years?"
  }
 }
