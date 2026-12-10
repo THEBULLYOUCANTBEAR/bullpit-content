@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-09",
- "id": "2026-12-08",
- "label": "Tue, Dec 8",
+ "asOf": "2026-12-10",
+ "id": "2026-12-09",
+ "label": "Wed, Dec 9",
  "questions": [
   {
    "a": [
-    "Just above 7,250",
-    "Around 6,300",
-    "Around 8,100",
-    "Around 5,600"
+    "Raised it by a quarter percentage point",
+    "Cut it by a quarter percentage point",
+    "Left it unchanged",
+    "Cut it by a half percentage point"
    ],
    "d": 1,
-   "e": "The S&P 500 rose about 0.5% to roughly 7,257, recovering part of Monday's 1% decline as software stocks rallied.",
-   "h": "It finished a little higher than Monday's close of about 7,222.",
-   "q": "Where did the S&P 500 close on Tuesday, Dec. 8, 2026, as stocks bounced back from Monday's tech-led drop?"
+   "e": "The FOMC raised the federal funds target range by 1/4 point, saying inflation remains elevated. It was the Fed's second rate hike of 2026.",
+   "h": "The Fed said inflation remains elevated.",
+   "q": "What did the Federal Reserve do with its benchmark interest rate on Wednesday, Dec 9, 2026?"
   },
   {
    "a": [
-    "A three-day losing streak",
-    "A ten-day winning streak",
-    "A record seven-day losing streak",
-    "A two-week stretch of record highs"
-   ],
-   "d": 1,
-   "e": "The Dow closed near 50,739, up about 0.6%, snapping three straight losing sessions that included a 340-point drop on Monday.",
-   "h": "The Dow had fallen on each of the prior few sessions.",
-   "q": "The Dow Jones Industrial Average gained about 318 points on Dec. 8. What streak did that gain end?"
-  },
-  {
-   "a": [
-    "A proposal urging Congress to pass an AI safety law letting the government block dangerous models",
-    "A plan to split its stock 10-for-1",
-    "An agreement to acquire Nvidia",
-    "A warning that cloud revenue would fall next quarter"
+    "4.00% to 4.25%",
+    "3.50% to 3.75%",
+    "4.75% to 5.00%",
+    "2.75% to 3.00%"
    ],
    "d": 2,
-   "e": "Microsoft president Brad Smith urged Congress to pass a bipartisan AI safety law in 2027, including government testing of the most powerful models, as software and cybersecurity stocks climbed broadly.",
-   "h": "Think AI policy, not earnings.",
-   "q": "Microsoft shares rose about 4% on Dec. 8, leading a software rally. What did the company publish that day?"
+   "e": "The Fed's statement set the new range at 4 to 4-1/4 percent, up from 3.75% to 4% since September. The vote was unanimous, 12-0.",
+   "h": "It moved up 0.25 from the 3.75%-4% range.",
+   "q": "After the Dec 9 decision, what is the Fed's new target range for the federal funds rate?"
   },
   {
    "a": [
-    "About $120 billion",
-    "About $40 billion",
-    "About $250 billion",
-    "The U.S. ran a trade surplus"
-   ],
-   "d": 2,
-   "e": "BEA and the Census Bureau reported the deficit widened to $120.3 billion in October from $104.5 billion in September, as imports grew faster than exports.",
-   "h": "It topped $100 billion for a third straight month.",
-   "q": "According to the Commerce Department data released Dec. 8, how large was the U.S. goods and services trade deficit in October 2026?"
-  },
-  {
-   "a": [
-    "3.75% to 4%",
-    "5.25% to 5.5%",
-    "0% to 0.25%",
-    "2.5% to 2.75%"
+    "Virtually unchanged, after falling as much as 1.4% during the day",
+    "Down more than 3%",
+    "Up more than 3% to a record high",
+    "Trading was halted for the afternoon"
    ],
    "d": 1,
-   "e": "The Fed raised rates by a quarter point to 3.75%-4% in September 2026. Futures priced roughly a 95% chance of another quarter-point hike at the Dec. 9 decision.",
-   "h": "It was set by a quarter-point hike in September.",
-   "q": "The Fed opened its final two-day meeting of 2026 on Dec. 8. What was the federal funds target range going into that meeting?"
+   "e": "The S&P 500 slid as much as 1.4% after the Fed's announcement, then clawed it all back to close at 7,258.07, up less than 0.1%.",
+   "h": "A big swing that ended nearly where it started.",
+   "q": "How did the S&P 500 finish on Dec 9, the day of the Fed's rate hike?"
+  },
+  {
+   "a": [
+    "It fell and finished below 5%",
+    "It jumped above 6%",
+    "It fell below 3%",
+    "It was unchanged at exactly 5.5%"
+   ],
+   "d": 2,
+   "e": "Long-term yields eased even though the Fed raised short-term rates, with the 10-year dipping back below 5%. Falling yields helped stocks recover late in the day.",
+   "h": "Yields eased, slipping under a round-number level.",
+   "q": "Where did the 10-year Treasury yield end up on Dec 9?"
+  },
+  {
+   "a": [
+    "4.6%",
+    "3.1%",
+    "5.6%",
+    "2.6%"
+   ],
+   "d": 3,
+   "e": "The median projection of 4.6% for the end of 2027 implies at least two more quarter-point hikes next year. Projections are officials' forecasts, not promises.",
+   "h": "It implies at least two more hikes from today's range.",
+   "q": "Fed officials' median projection put the federal funds rate at about what level by the end of 2027?"
   }
  ]
 }
