@@ -1,5 +1,111 @@
 [
  {
+  "id": "ep-sp-dec10",
+  "series": "Special",
+  "ep": "Dec 10",
+  "title": "Reading the Dots: What the Fed's Dot Plot Knows That the Headline Doesn't",
+  "order": 444,
+  "cat": "E",
+  "questions": [
+   {
+    "a": [
+     "4% to 4.25%",
+     "3.75% to 4%",
+     "4.25% to 4.5%",
+     "3.5% to 3.75%"
+    ],
+    "d": 1,
+    "e": "The Fed lifted its target range by a quarter point to 4% to 4.25% on December 9.",
+    "h": "Starts at a round 4.",
+    "q": "According to the episode, what target range did the Fed raise rates to on December 9?"
+   },
+   {
+    "a": [
+     "A quarter-point increase",
+     "A half-point increase",
+     "A quarter-point cut",
+     "No change"
+    ],
+    "d": 1,
+    "e": "Donald opens with the headline: the Fed raised rates by a quarter point.",
+    "h": "Twenty-five basis points, upward.",
+    "q": "How big was the Fed's December 9 rate move, per the episode?"
+   },
+   {
+    "a": [
+     "Where one participant thinks the policy rate should be at the end of a given year",
+     "The rate the Fed will set at its next meeting",
+     "How each member voted on today's decision",
+     "Where the stock market will close that year"
+    ],
+    "d": 1,
+    "e": "Each dot is one Fed participant's view of the appropriate policy rate at the end of a given year.",
+    "h": "One person, one year-end view.",
+    "q": "What does each dot on the Fed's dot plot show?"
+   },
+   {
+    "a": [
+     "Their own economic outlook",
+     "The latest stock market close",
+     "A vote of the full committee",
+     "The chair's instructions"
+    ],
+    "d": 2,
+    "e": "Donald says each dot reflects that participant's own outlook for the economy.",
+    "h": "Their view of the economy.",
+    "q": "According to Donald, what is each participant's dot based on?"
+   },
+   {
+    "a": [
+     "One expects inflation to cool, the other expects it to stick around",
+     "One works at a bank, the other doesn't",
+     "One votes and the other is absent",
+     "Dots are assigned at random"
+    ],
+    "d": 2,
+    "e": "They can back the same decision today while expecting different inflation paths, so their dots land in different places.",
+    "h": "Different inflation expectations.",
+    "q": "In Donald's two-officials example, how can they agree on today's decision but place dots differently?"
+   },
+   {
+    "a": [
+     "The middle dot",
+     "The highest dot",
+     "The lowest dot",
+     "The newest member's dot"
+    ],
+    "d": 1,
+    "e": "The middle dot is the one that makes the headline, but it's only part of the story.",
+    "h": "Right in the center.",
+    "q": "According to the episode, which dot gets the headline?"
+   },
+   {
+    "a": [
+     "How much agreement there is around the middle dot",
+     "Exactly where rates will end up",
+     "How many officials voted yes",
+     "How fast prices are falling"
+    ],
+    "d": 2,
+    "e": "A tight cluster means more agreement; a wide spread means officials see the path differently.",
+    "h": "Tight cluster vs. wide scatter.",
+    "q": "What does Donald say the spread of the dots shows you?"
+   },
+   {
+    "a": [
+     "How many people at the Fed actually see it that way?",
+     "Which stocks will rise tomorrow?",
+     "Who designed the dot plot?",
+     "When is the next holiday?"
+    ],
+    "d": 1,
+    "e": "The headline number is one dot; asking how many officials share that view tells you how much agreement sits behind it.",
+    "h": "Count the believers.",
+    "q": "Next time you hear \"the Fed says rates are going here,\" what does Donald suggest asking?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec8",
   "series": "Special",
   "ep": "Dec 8",

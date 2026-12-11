@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-10",
- "id": "2026-12-09",
- "label": "Wed, Dec 9",
+ "asOf": "2026-12-11",
+ "id": "2026-12-10",
+ "label": "Thu, Dec 10",
  "questions": [
   {
    "a": [
-    "Raised it by a quarter percentage point",
-    "Cut it by a quarter percentage point",
-    "Left it unchanged",
-    "Cut it by a half percentage point"
+    "More than 1,500 points (about 3.1%)",
+    "About 150 points (0.3%)",
+    "About 500 points (1%)",
+    "It rose more than 1,000 points"
    ],
    "d": 1,
-   "e": "The FOMC raised the federal funds target range by 1/4 point, saying inflation remains elevated. It was the Fed's second rate hike of 2026.",
-   "h": "The Fed said inflation remains elevated.",
-   "q": "What did the Federal Reserve do with its benchmark interest rate on Wednesday, Dec 9, 2026?"
+   "e": "The Dow tumbled 1,586.58 points, or 3.1%, to 49,148.59, slipping back below the 50,000 mark in its worst day in about five weeks.",
+   "h": "It was big enough to knock the Dow under 50,000.",
+   "q": "Roughly how far did the Dow Jones Industrial Average fall on Thursday, Dec 10, 2026?"
   },
   {
    "a": [
-    "4.00% to 4.25%",
-    "3.50% to 3.75%",
-    "4.75% to 5.00%",
-    "2.75% to 3.00%"
-   ],
-   "d": 2,
-   "e": "The Fed's statement set the new range at 4 to 4-1/4 percent, up from 3.75% to 4% since September. The vote was unanimous, 12-0.",
-   "h": "It moved up 0.25 from the 3.75%-4% range.",
-   "q": "After the Dec 9 decision, what is the Fed's new target range for the federal funds rate?"
-  },
-  {
-   "a": [
-    "Virtually unchanged, after falling as much as 1.4% during the day",
-    "Down more than 3%",
-    "Up more than 3% to a record high",
-    "Trading was halted for the afternoon"
+    "Just above 7,000 (7,046.57)",
+    "Just above 8,000",
+    "Just below 6,000",
+    "Just above 7,500"
    ],
    "d": 1,
-   "e": "The S&P 500 slid as much as 1.4% after the Fed's announcement, then clawed it all back to close at 7,258.07, up less than 0.1%.",
-   "h": "A big swing that ended nearly where it started.",
-   "q": "How did the S&P 500 finish on Dec 9, the day of the Fed's rate hike?"
+   "e": "The S&P 500 fell 211.50 points to 7,046.57. AP noted nearly 95% of the stocks in the index fell.",
+   "h": "It held a round number it had only recently passed.",
+   "q": "Where did the S&P 500 close on Dec 10 after its 2.9% drop?"
   },
   {
    "a": [
-    "It fell and finished below 5%",
-    "It jumped above 6%",
-    "It fell below 3%",
-    "It was unchanged at exactly 5.5%"
+    "3.7%",
+    "1.2%",
+    "5.9%",
+    "2.0%"
    ],
    "d": 2,
-   "e": "Long-term yields eased even though the Fed raised short-term rates, with the 10-year dipping back below 5%. Falling yields helped stocks recover late in the day.",
-   "h": "Yields eased, slipping under a round-number level.",
-   "q": "Where did the 10-year Treasury yield end up on Dec 9?"
+   "e": "BLS reported all-items CPI rose 3.7% over the year ending November, while the monthly reading dipped 0.1%. Core CPI (excluding food and energy) was up 2.9%.",
+   "h": "Well above the Fed's 2% goal, but under 4%.",
+   "q": "The November Consumer Price Index, released Dec 10, showed prices up how much over the prior 12 months?"
   },
   {
    "a": [
-    "4.6%",
-    "3.1%",
-    "5.6%",
-    "2.6%"
+    "Gasoline",
+    "Shelter",
+    "Food at home",
+    "Airline fares"
    ],
-   "d": 3,
-   "e": "The median projection of 4.6% for the end of 2027 implies at least two more quarter-point hikes next year. Projections are officials' forecasts, not promises.",
-   "h": "It implies at least two more hikes from today's range.",
-   "q": "Fed officials' median projection put the federal funds rate at about what level by the end of 2027?"
+   "d": 2,
+   "e": "The gasoline index fell 8.6% in November, more than offsetting increases in other categories such as shelter and food.",
+   "h": "Think about what you pay at the pump.",
+   "q": "According to BLS, which index was the largest contributor to the 0.1% monthly dip in November CPI?"
+  },
+  {
+   "a": [
+    "Broadcom",
+    "Nvidia",
+    "AMD",
+    "Micron"
+   ],
+   "d": 2,
+   "e": "Broadcom climbed after reporting surging AI chip sales and raising its outlook, even as most AI-related stocks, including Nvidia, fell.",
+   "h": "It reported surging AI chip sales and raised its outlook.",
+   "q": "Which chipmaker was a rare gainer during Thursday's selloff after reporting strong results?"
   }
  ]
 }
