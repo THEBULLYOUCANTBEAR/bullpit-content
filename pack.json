@@ -1,127 +1,127 @@
 {
- "asOf": "2026-12-04",
- "id": "2026-W49",
- "label": "Week of Nov 30, 2026",
+ "asOf": "2026-12-11",
+ "id": "2026-W50",
+ "label": "Week of Dec 7, 2026",
  "questions": [
   {
    "a": [
-    "They fell by about 6,000",
-    "They rose by about 165,000",
-    "They rose by about 350,000",
-    "They fell by about 250,000"
+    "Raised the target range by a quarter point to 4.00% to 4.25%",
+    "Cut the target range to 3.50% to 3.75%",
+    "Held the target range at 3.75% to 4.00%",
+    "Raised the target range by a full point to 4.75% to 5.00%"
    ],
    "d": 1,
-   "e": "Economists had expected a gain of roughly 80,000 to 90,000 jobs, so the small decline was a big miss and a sign the job market is cooling.",
-   "h": "A small negative number.",
-   "q": "How did U.S. nonfarm payrolls change in November, according to the jobs report released Friday, Dec 4?"
+   "e": "It was the Fed's second rate hike of 2026, after September. Higher rates raise borrowing costs for things like credit cards and loans and are meant to slow inflation.",
+   "h": "A quarter point up from just under 4%.",
+   "q": "What did the Federal Reserve do with interest rates at its meeting that ended Wednesday, Dec 9?"
   },
   {
    "a": [
-    "4.0%",
-    "2.5%",
-    "5.5%",
-    "7.0%"
+    "12-0, unanimous",
+    "10-2",
+    "9-3",
+    "7-5"
+   ],
+   "d": 2,
+   "e": "At the October meeting two officials dissented in favor of a hike. This time every voter agreed, a sign the committee is united on fighting inflation.",
+   "h": "Nobody dissented.",
+   "q": "How did the Fed's voting committee split on the December rate decision?"
+  },
+  {
+   "a": [
+    "Two more rate hikes",
+    "Two rate cuts",
+    "No change all year",
+    "Five more rate hikes"
+   ],
+   "d": 2,
+   "e": "The median projection for the end of 2027 rose to about 4.6%, two quarter-point hikes above the new midpoint. 17 of the 18 officials who submitted projections expected at least two hikes.",
+   "h": "The Fed is still in tightening mode.",
+   "q": "The Fed's new 'dot plot' projections showed the median official expecting how many more quarter-point moves in 2027?"
+  },
+  {
+   "a": [
+    "3.7%",
+    "2.0%",
+    "5.4%",
+    "1.2%"
    ],
    "d": 1,
-   "e": "The rate dipped from 4.1% in October even though payrolls fell. The jobless rate and payroll count come from two different surveys, so they can move in different directions.",
-   "h": "A round number, down a tenth from October.",
-   "q": "What was the U.S. unemployment rate in November?"
+   "e": "That matched expectations and is still well above the Fed's 2% goal, which helps explain the Fed's rate hikes.",
+   "h": "Between 3% and 4%.",
+   "q": "According to the BLS report released Thursday, Dec 10, how much did consumer prices (CPI) rise over the 12 months ending in November?"
   },
   {
    "a": [
-    "Lowered by 78,000",
-    "Raised by 78,000",
-    "Lowered by 780,000",
-    "No change"
-   ],
-   "d": 3,
-   "e": "Revisions matter because they change the trend: after them, average job growth over three months was only about 47,000.",
-   "h": "Down, by under 100,000.",
-   "q": "The November jobs report also revised September and October payrolls. By how much did the combined total change?"
-  },
-  {
-   "a": [
-    "3.75% to 4.00%",
-    "0% to 0.25%",
-    "5.25% to 5.50%",
-    "2.00% to 2.25%"
+    "Gasoline",
+    "Shelter (housing costs)",
+    "Food",
+    "Airline fares"
    ],
    "d": 2,
-   "e": "The Fed raised rates in September, its first hike in about three years, then held steady in October. Futures markets priced a near-certain quarter-point hike at the December meeting.",
-   "h": "Just under 4%.",
-   "q": "Heading into its Dec 8-9 meeting, what is the Federal Reserve's target range for the federal funds rate?"
+   "e": "The gasoline index fell 8.6% in November, but energy prices were still up 13.9% over the past year. Shelter actually rose 0.4% in the month.",
+   "h": "You buy it at the pump.",
+   "q": "Consumer prices actually dipped 0.1% from October to November. Which item did the BLS name as the largest contributor to that monthly decline?"
   },
   {
    "a": [
-    "A quarter-point rate hike",
-    "A quarter-point rate cut",
-    "A half-point rate cut",
-    "An end to the Fed's bond holdings"
+    "About 95%",
+    "About 50%",
+    "About 25%",
+    "About 5%"
    ],
-   "d": 3,
-   "e": "Lisa Cook and Beth Hammack voted against holding rates steady. Dissents can hint at where policy is heading next.",
-   "h": "The opposite of easing.",
-   "q": "At the Fed's October meeting, two officials dissented. What did they want instead?"
+   "d": 2,
+   "e": "When nearly every stock falls together, it signals a broad sell-off rather than trouble in one sector. Sticky inflation and the Fed's plans for more hikes weighed on the whole market.",
+   "h": "Almost all of them.",
+   "q": "On Thursday, Dec 10, the S&P 500 fell about 2.9%. Roughly what share of the stocks in the index closed lower that day?"
   },
   {
    "a": [
-    "Worries it might miss the deadline to file its quarterly 10-Q report with the SEC",
-    "A stock split announcement",
-    "A dividend cut",
-    "A new competitor's chip launch"
+    "Fell about 3%",
+    "Rose about 3%",
+    "Fell about 10%",
+    "Finished exactly unchanged"
    ],
    "d": 1,
-   "e": "A 10-Q is a company's required quarterly report to the SEC. A delay does not necessarily mean accounting problems, but uncertainty pulled down other chip stocks too.",
-   "h": "It involves a regulatory filing.",
-   "q": "Nvidia shares fell about 8% on Friday, Dec 4. What concern drove the drop?"
+   "e": "The index closed Friday near 7,066, down from about 7,297 a week earlier. It was the second straight weekly loss for the S&P 500.",
+   "h": "Down, but not double digits.",
+   "q": "How did the S&P 500 do for the week ending Friday, Dec 11?"
   },
   {
    "a": [
-    "Russell 2000 (up about 0.8%)",
-    "S&P 500 (up about 3%)",
-    "Dow Jones Industrial Average (up about 2%)",
-    "Nasdaq Composite (up about 4%)"
+    "About 6%",
+    "About 0.5%",
+    "About 20%",
+    "It rose about 6%"
    ],
    "d": 2,
-   "e": "Small caps outperformed while a Friday sell-off in AI stocks erased the S&P 500's weekly gain; the S&P 500 and the Dow finished almost exactly flat.",
-   "h": "The small-company index.",
-   "q": "Which major index had the best week, ending Friday, Dec 4?"
+   "e": "Brent settled near $85 a barrel and U.S. crude near $77, their lowest levels since August. Cheaper oil hurt energy stocks but helped airlines and cruise lines.",
+   "h": "A big single-day drop, but not double digits.",
+   "q": "Oil prices tumbled on Friday, Dec 11. About how much did Brent crude, the global benchmark, fall that day?"
   },
   {
    "a": [
-    "About 7,300",
-    "About 5,300",
-    "About 9,300",
-    "About 4,300"
+    "About 97%, nearly doubling",
+    "About 10%",
+    "About 40%",
+    "It fell about 15%"
    ],
    "d": 2,
-   "e": "It fell about 1.5% Friday to 7,297.07, but was still up about 6.6% for 2026.",
-   "h": "Above 7,000.",
-   "q": "About where did the S&P 500 close on Friday, Dec 4?"
+   "e": "Revenue reached about $35.4 billion, driven by demand for its AI chips. Broadcom also guided to about $38.7 billion in revenue for its next quarter.",
+   "h": "Close to double.",
+   "q": "Broadcom reported fiscal fourth-quarter results on Dec 9. About how much did its revenue grow from a year earlier?"
   },
   {
    "a": [
-    "Manufacturing activity is expanding",
-    "Manufacturing activity is shrinking",
-    "Factory prices are falling",
-    "Factories are at full capacity"
-   ],
-   "d": 2,
-   "e": "It was the 11th straight month of expansion. The PMI's prices index eased to 70.2 from 75.2, a sign cost pressures slowed.",
-   "h": "50 is the dividing line.",
-   "q": "The ISM Manufacturing PMI for November came in at 55.4. What does a reading above 50 indicate?"
-  },
-  {
-   "a": [
-    "The November Consumer Price Index (CPI)",
-    "The third-quarter GDP estimate",
+    "November retail sales",
     "The December jobs report",
-    "The Fed's Beige Book"
+    "The fourth-quarter GDP estimate",
+    "December consumer prices (CPI)"
    ],
    "d": 1,
-   "e": "CPI tracks prices consumers pay. Coming right after the Fed meeting, it will shape expectations for the next rate move.",
-   "h": "It measures prices consumers pay.",
-   "q": "Which key inflation report is scheduled for Thursday, Dec 10, the day after the Fed's decision?"
+   "e": "Retail sales show how much shoppers spent at stores and restaurants. November's figure is closely watched because it covers the start of the holiday shopping season.",
+   "h": "It tracks what shoppers spend at stores.",
+   "q": "Which U.S. report on consumer spending is the Census Bureau scheduled to release on Wednesday, Dec 16?"
   }
  ]
 }

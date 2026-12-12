@@ -1,16 +1,16 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "q": {
   "a": [
-   "Janet Yellen",
-   "Christine Lagarde",
-   "Sheila Bair",
-   "Mary Schapiro"
+   "The Wall Street Journal",
+   "The New York Times",
+   "Barron's",
+   "The Financial Times"
   ],
-  "c": "W",
+  "c": "H",
   "d": 1,
-  "e": "She was sworn in on January 26, 2021, after earlier chairing the Fed, making her the first person to lead the Fed, Treasury and White House CEA.",
-  "h": "She had already led the Federal Reserve.",
-  "q": "In 2021, who became the first woman to serve as U.S. Treasury secretary?"
+  "e": "Dow, Edward Jones and Charles Bergstresser founded Dow Jones & Company, which launched The Wall Street Journal to cover business and markets.",
+  "h": "Today it's owned by News Corp.",
+  "q": "Charles Dow, creator of the Dow Jones averages, co-founded which newspaper, first published in 1889?"
  }
 }
