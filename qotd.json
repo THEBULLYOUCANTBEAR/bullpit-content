@@ -1,16 +1,16 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "q": {
   "a": [
-   "The Wall Street Journal",
-   "The New York Times",
-   "Barron's",
-   "The Financial Times"
+   "Jordan Belfort",
+   "Bernie Madoff",
+   "Ivan Boesky",
+   "Michael Milken"
   ],
-  "c": "H",
+  "c": "V",
   "d": 1,
-  "e": "Dow, Edward Jones and Charles Bergstresser founded Dow Jones & Company, which launched The Wall Street Journal to cover business and markets.",
-  "h": "Today it's owned by News Corp.",
-  "q": "Charles Dow, creator of the Dow Jones averages, co-founded which newspaper, first published in 1889?"
+  "e": "Belfort ran a Long Island brokerage that pushed penny stocks with high-pressure sales tactics, and he pleaded guilty to securities fraud in 1999.",
+  "h": "He's played in the film by Leonardo DiCaprio.",
+  "q": "\"The Wolf of Wall Street\" (2013) is based on the memoir of which real-life stockbroker?"
  }
 }
