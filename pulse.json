@@ -1,67 +1,67 @@
 {
  "asOf": "2026-12-11",
- "id": "2026-12-10",
- "label": "Thu, Dec 10",
+ "id": "2026-12-11",
+ "label": "Fri, Dec 11",
  "questions": [
   {
    "a": [
-    "More than 1,500 points (about 3.1%)",
-    "About 150 points (0.3%)",
-    "About 500 points (1%)",
-    "It rose more than 1,000 points"
+    "Above 7,000",
+    "Below 6,000",
+    "Above 8,500",
+    "Below 5,000"
    ],
    "d": 1,
-   "e": "The Dow tumbled 1,586.58 points, or 3.1%, to 49,148.59, slipping back below the 50,000 mark in its worst day in about five weeks.",
-   "h": "It was big enough to knock the Dow under 50,000.",
-   "q": "Roughly how far did the Dow Jones Industrial Average fall on Thursday, Dec 10, 2026?"
+   "e": "The S&P 500 rose about 0.3% on Friday to close near 7,066, recovering only a small slice of its 2.9% drop the day before.",
+   "h": "It stayed just above a big round number.",
+   "q": "After Thursday's steep selloff, where did the S&P 500 close on Friday, Dec 11, 2026?"
   },
   {
    "a": [
-    "Just above 7,000 (7,046.57)",
-    "Just above 8,000",
-    "Just below 6,000",
-    "Just above 7,500"
+    "Nasdaq composite",
+    "Dow Jones Industrial Average",
+    "Russell 2000",
+    "None of them rose"
    ],
    "d": 1,
-   "e": "The S&P 500 fell 211.50 points to 7,046.57. AP noted nearly 95% of the stocks in the index fell.",
-   "h": "It held a round number it had only recently passed.",
-   "q": "Where did the S&P 500 close on Dec 10 after its 2.9% drop?"
+   "e": "The tech-heavy Nasdaq climbed about 1.1% as AI and chip stocks rebounded, while the Dow and the small-cap Russell 2000 each slipped about 0.3%.",
+   "h": "Think tech-heavy.",
+   "q": "Which major U.S. index posted the biggest gain on Friday, Dec 11, 2026?"
   },
   {
    "a": [
-    "3.7%",
-    "1.2%",
-    "5.9%",
-    "2.0%"
+    "It fell about 6% and touched a four-month low",
+    "It rose about 6% to a yearly high",
+    "It was essentially unchanged",
+    "It fell about 25% in a single session"
    ],
    "d": 2,
-   "e": "BLS reported all-items CPI rose 3.7% over the year ending November, while the monthly reading dipped 0.1%. Core CPI (excluding food and energy) was up 2.9%.",
-   "h": "Well above the Fed's 2% goal, but under 4%.",
-   "q": "The November Consumer Price Index, released Dec 10, showed prices up how much over the prior 12 months?"
+   "e": "Brent fell roughly 6% and hit its lowest level in about four months, which helped ease inflation worries and pushed Treasury yields lower.",
+   "h": "Airline investors liked this move.",
+   "q": "What happened to the price of Brent crude oil on Friday, Dec 11, 2026?"
   },
   {
    "a": [
-    "Gasoline",
-    "Shelter",
-    "Food at home",
-    "Airline fares"
+    "Energy",
+    "Technology",
+    "Communication services",
+    "Consumer discretionary"
    ],
    "d": 2,
-   "e": "The gasoline index fell 8.6% in November, more than offsetting increases in other categories such as shelter and food.",
-   "h": "Think about what you pay at the pump.",
-   "q": "According to BLS, which index was the largest contributor to the 0.1% monthly dip in November CPI?"
+   "e": "The energy sector dropped close to 5% as oil prices slid, while airlines such as United Airlines jumped on hopes of lower fuel costs.",
+   "h": "Lower oil prices hurt the companies that sell it.",
+   "q": "Which S&P 500 sector fell the most on Friday, Dec 11, 2026, while airline stocks led the index higher?"
   },
   {
    "a": [
-    "Broadcom",
-    "Nvidia",
-    "AMD",
-    "Micron"
+    "Russell 2000",
+    "Nasdaq composite",
+    "S&P 500",
+    "Dow Jones Industrial Average"
    ],
-   "d": 2,
-   "e": "Broadcom climbed after reporting surging AI chip sales and raising its outlook, even as most AI-related stocks, including Nvidia, fell.",
-   "h": "It reported surging AI chip sales and raised its outlook.",
-   "q": "Which chipmaker was a rare gainer during Thursday's selloff after reporting strong results?"
+   "d": 3,
+   "e": "All four benchmarks finished the week lower, and the small-cap Russell 2000 fared worst with a weekly loss of about 4.6%.",
+   "h": "Smaller companies took the hardest hit.",
+   "q": "Even after Friday's partial rebound, which of these four indexes had the largest percentage loss for the week ending Dec 11, 2026?"
   }
  ]
 }

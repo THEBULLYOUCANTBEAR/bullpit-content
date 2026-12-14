@@ -1,16 +1,16 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "q": {
   "a": [
-   "Jordan Belfort",
-   "Bernie Madoff",
-   "Ivan Boesky",
-   "Michael Milken"
+   "Alan Greenspan",
+   "Paul Volcker",
+   "Ben Bernanke",
+   "Janet Yellen"
   ],
-  "c": "V",
+  "c": "H",
   "d": 1,
-  "e": "Belfort ran a Long Island brokerage that pushed penny stocks with high-pressure sales tactics, and he pleaded guilty to securities fraud in 1999.",
-  "h": "He's played in the film by Leonardo DiCaprio.",
-  "q": "\"The Wolf of Wall Street\" (2013) is based on the memoir of which real-life stockbroker?"
+  "e": "Alan Greenspan's phrase became shorthand for bubbles. Stocks kept climbing for more than three years before the dot-com bust.",
+  "h": "He led the Fed from 1987 to 2006.",
+  "q": "In a December 1996 speech, which Fed Chair asked whether \"irrational exuberance\" had pushed up asset prices?"
  }
 }

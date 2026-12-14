@@ -1,5 +1,217 @@
 [
  {
+  "id": "ep-sp-dec13-ppi",
+  "series": "Special",
+  "ep": "Dec 13",
+  "title": "Slower vs. Lower: How to Read the PPI Headline",
+  "order": 447,
+  "cat": "E",
+  "questions": [
+   {
+    "a": [
+     "Slower means prices rise less quickly; lower means prices actually fall",
+     "They mean exactly the same thing",
+     "Slower means prices fall; lower means smaller increases",
+     "Both mean prices dropped from last month"
+    ],
+    "d": 1,
+    "e": "Donald stresses that slower and lower mean two different things: cooling inflation can still mean rising prices.",
+    "h": "One is about speed, one is about direction.",
+    "q": "According to the episode, what's the difference between 'slower' and 'lower' inflation?"
+   },
+   {
+    "a": [
+     "The price rose both times, but the second increase was smaller",
+     "The price fell in the second month",
+     "The price stayed flat in the second month",
+     "The second increase was bigger than the first"
+    ],
+    "d": 1,
+    "e": "Both moves were increases; the second was just smaller, which is what slowing inflation can look like.",
+    "h": "Did $106 go up or down from $105?",
+    "q": "In the example, a part goes from $100 to $105, then to $106. What happened?"
+   },
+   {
+    "a": [
+     "$1",
+     "$5",
+     "$6",
+     "$0"
+    ],
+    "d": 2,
+    "e": "The price went from $105 to $106, a $1 increase versus $5 the month before: slower, not lower.",
+    "h": "105 to 106.",
+    "q": "In that example, how big was the second month's price increase?"
+   },
+   {
+    "a": [
+     "Producer Price Index",
+     "Purchasing Power Index",
+     "Personal Price Indicator",
+     "Public Pricing Index"
+    ],
+    "d": 1,
+    "e": "PPI is the Producer Price Index, the report Donald previews in this episode.",
+    "h": "It's about producers.",
+    "q": "What does PPI stand for?"
+   },
+   {
+    "a": [
+     "Prices U.S. producers receive for what they sell",
+     "Prices shoppers pay at the store",
+     "Wages paid to U.S. workers",
+     "Prices of goods imported from abroad"
+    ],
+    "d": 1,
+    "e": "The PPI tracks prices that U.S. producers receive for their output, not what consumers pay at retail.",
+    "h": "The seller's side of the sale.",
+    "q": "According to the episode, what does the PPI track?"
+   },
+   {
+    "a": [
+     "Whether it compares prices with last month or with last year",
+     "Whether the stock market rose that morning",
+     "Whether it compares U.S. prices with other countries",
+     "Whether the Fed changed rates that day"
+    ],
+    "d": 2,
+    "e": "A monthly change and a yearly change can tell very different stories, so Donald says to check which one the headline uses.",
+    "h": "Which time period is the comparison?",
+    "q": "Besides 'slower or lower,' what else should you check in the PPI headline?"
+   },
+   {
+    "a": [
+     "A smaller price hike is still a price hike",
+     "Cooling inflation means prices are falling",
+     "The PPI only matters to manufacturers",
+     "Monthly price changes don't matter"
+    ],
+    "d": 1,
+    "e": "Slowing inflation means prices are rising more slowly, not that they've gone down.",
+    "h": "Smaller hike, still a...",
+    "q": "What is the episode's main takeaway?"
+   },
+   {
+    "a": [
+     "Tuesday morning",
+     "Monday after the closing bell",
+     "Friday afternoon",
+     "Wednesday at 2 p.m."
+    ],
+    "d": 1,
+    "e": "He previews the producer price index coming out Tuesday morning, before the market opens.",
+    "h": "Early in the week, in the morning.",
+    "q": "When does Donald say the PPI report comes out?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec13-oracle",
+  "series": "Special",
+  "ep": "Dec 13",
+  "title": "Sold Out Before It Opens: Oracle Earnings and the Free Cash Flow Gap",
+  "order": 447,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "Monday after the closing bell",
+     "Monday before the opening bell",
+     "Tuesday morning before the open",
+     "Friday at midday"
+    ],
+    "d": 1,
+    "e": "Donald says Oracle reports Monday after the closing bell, so the numbers land once regular trading is over.",
+    "h": "After the market closes.",
+    "q": "According to the episode, when does Oracle report its earnings?"
+   },
+   {
+    "a": [
+     "A customer signs a multiyear lease before the doors open",
+     "Construction finishes ahead of schedule",
+     "The warehouse is sold for a profit",
+     "The customer pays all the rent up front"
+    ],
+    "d": 1,
+    "e": "Signing a long lease before opening is the win, but it doesn't pay the construction bill on its own.",
+    "h": "It happens before the doors open.",
+    "q": "In Donald's warehouse analogy, what counts as the 'win'?"
+   },
+   {
+    "a": [
+     "The construction bill comes due now, while rent comes in over time",
+     "Taxes are due before revenue is booked",
+     "The stock price moves before the dividend is paid",
+     "Employees are paid before customers sign"
+    ],
+    "d": 2,
+    "e": "Building costs hit up front, but lease income arrives gradually, which can squeeze cash in the meantime.",
+    "h": "Build now, collect later.",
+    "q": "What timing gap does the warehouse analogy highlight?"
+   },
+   {
+    "a": [
+     "Cash left after paying to run the business and invest in things like buildings and equipment",
+     "Total revenue before any expenses",
+     "Profit the company pays out as dividends",
+     "Cash raised by selling new shares"
+    ],
+    "d": 1,
+    "e": "Free cash flow is what's left after operating costs and investment spending, which is why heavy building can push it negative.",
+    "h": "What's left after running and investing.",
+    "q": "How does the episode define free cash flow?"
+   },
+   {
+    "a": [
+     "In the second half of its fiscal 2028",
+     "In the first quarter of fiscal 2027",
+     "By the end of calendar 2026",
+     "It is already positive today"
+    ],
+    "d": 2,
+    "e": "Oracle has said it expects free cash flow to turn positive in the second half of its 2028 fiscal year, a timeline Donald is watching.",
+    "h": "Fiscal year 2028.",
+    "q": "When has Oracle said it expects free cash flow to turn positive?"
+   },
+   {
+    "a": [
+     "Whether the free cash flow timeline still holds",
+     "Whether Oracle will split its stock",
+     "Whether Oracle is naming a new CEO",
+     "Whether Oracle will cut its dividend"
+    ],
+    "d": 2,
+    "e": "He's listening for the pace of cloud growth, how much Oracle needs to spend, and whether the cash flow timeline still holds.",
+    "h": "Think cash, growth and spending.",
+    "q": "Which of these is Donald listening for from Oracle's management on Monday?"
+   },
+   {
+    "a": [
+     "Cloud customers committing to Oracle's data center capacity",
+     "Oracle's bondholders",
+     "Oracle's shareholders",
+     "The construction contractors"
+    ],
+    "d": 1,
+    "e": "The data center is 'sold out' because cloud customers commit to capacity early, just like a tenant signing a lease.",
+    "h": "Who rents the capacity?",
+    "q": "In the analogy, who does the 'customer' who signs before the doors open stand for?"
+   },
+   {
+    "a": [
+     "When does the cash come back?",
+     "How big will the dividend be?",
+     "Who is the new CEO?",
+     "Is the stock cheap yet?"
+    ],
+    "d": 1,
+    "e": "The customer signed and the builder got paid, so the real question is when the cash comes back to the company.",
+    "h": "Customer signed, builder paid, then...?",
+    "q": "What question does Donald say to take into earnings season?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec10",
   "series": "Special",
   "ep": "Dec 10",
