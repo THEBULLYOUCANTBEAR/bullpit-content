@@ -1,5 +1,111 @@
 [
  {
+  "id": "ep-sp-dec14",
+  "series": "Special",
+  "ep": "Dec 14",
+  "title": "Plus 10 Isn't 10%: How to Read the Empire State Manufacturing Survey",
+  "order": 448,
+  "cat": "E",
+  "questions": [
+   {
+    "a": [
+     "The Federal Reserve Bank of New York",
+     "The U.S. Census Bureau",
+     "The Bureau of Labor Statistics",
+     "The New York Stock Exchange"
+    ],
+    "d": 1,
+    "e": "Donald previews the New York Fed's Empire State Manufacturing Survey, a monthly report on manufacturers.",
+    "h": "A regional Federal Reserve bank.",
+    "q": "Which organization releases the Empire State Manufacturing Survey previewed in the episode?"
+   },
+   {
+    "a": [
+     "Manufacturers in New York State",
+     "Retail shoppers nationwide",
+     "Banks on Wall Street",
+     "Home builders across the U.S."
+    ],
+    "d": 1,
+    "e": "It is a monthly snapshot of what manufacturers in New York State report about their business.",
+    "h": "It's in the name: Empire State.",
+    "q": "According to the episode, whose reports does the Empire State survey capture?"
+   },
+   {
+    "a": [
+     "Monthly",
+     "Weekly",
+     "Quarterly",
+     "Once a year"
+    ],
+    "d": 1,
+    "e": "Donald calls it a monthly snapshot of what New York manufacturers are reporting.",
+    "h": "Think 12 times a year.",
+    "q": "How often does the Empire State Manufacturing Survey come out?"
+   },
+   {
+    "a": [
+     "No, it means more firms reported improvement than deterioration",
+     "Yes, output rose exactly 10%",
+     "Yes, but only for New York factories",
+     "No, it means output fell 10%"
+    ],
+    "d": 1,
+    "e": "The number is a net count of firms reporting better versus worse conditions, not a percentage change in production.",
+    "h": "It counts companies, not output.",
+    "q": "Does a reading of +10 mean factories made 10% more stuff?"
+   },
+   {
+    "a": [
+     "+10",
+     "+40",
+     "+70",
+     "-10"
+    ],
+    "d": 2,
+    "e": "40 minus 30 gives +10. The 30 firms reporting no change don't move the number.",
+    "h": "Subtract the 'worse' share from the 'better' share.",
+    "q": "In Donald's example of 100 companies, 40 say better and 30 say worse. What's the reading?"
+   },
+   {
+    "a": [
+     "How big the improvements were",
+     "Whether more firms improved than worsened",
+     "Which state the firms are in",
+     "Whether the survey was monthly"
+    ],
+    "d": 2,
+    "e": "It shows improvement was more widespread than deterioration, but not how large any company's improvement was.",
+    "h": "Breadth, not size.",
+    "q": "What does a +10 reading leave unanswered, according to the episode?"
+   },
+   {
+    "a": [
+     "New orders",
+     "Stock prices of manufacturers",
+     "Mortgage rates",
+     "Retail sales"
+    ],
+    "d": 2,
+    "e": "He says to look at new orders next to the headline; if both are positive, more firms report better conditions and rising orders.",
+    "h": "What customers are asking factories to make.",
+    "q": "Which part of the report does Donald say to check alongside the headline number?"
+   },
+   {
+    "a": [
+     "It's a story worth digging into",
+     "The report should be ignored",
+     "The survey made an error",
+     "It's a signal to buy stocks"
+    ],
+    "d": 2,
+    "e": "A split between the headline and new orders is worth a closer look; the episode's rule is to ask what each number counts before reacting.",
+    "h": "Dig deeper before reacting.",
+    "q": "What does Donald say it means if the headline and new orders go in different directions?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec13-ppi",
   "series": "Special",
   "ep": "Dec 13",

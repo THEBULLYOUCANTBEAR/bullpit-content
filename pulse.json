@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-11",
- "id": "2026-12-11",
- "label": "Fri, Dec 11",
+ "asOf": "2026-12-14",
+ "id": "2026-12-14",
+ "label": "Mon, Dec 14",
  "questions": [
   {
    "a": [
-    "Above 7,000",
-    "Below 6,000",
-    "Above 8,500",
-    "Below 5,000"
+    "Below 7,000, down about 1.1%",
+    "Above 7,500, up about 3%",
+    "Above 8,000, up about 6%",
+    "Below 6,000, down about 15%"
    ],
    "d": 1,
-   "e": "The S&P 500 rose about 0.3% on Friday to close near 7,066, recovering only a small slice of its 2.9% drop the day before.",
-   "h": "It stayed just above a big round number.",
-   "q": "After Thursday's steep selloff, where did the S&P 500 close on Friday, Dec 11, 2026?"
+   "e": "The early rally faded and the S&P 500 closed at its session low, about 6,985, down roughly 1.15%. The Dow and Nasdaq also fell about 1%.",
+   "h": "It slipped under a big round number.",
+   "q": "After rising nearly 1% in the morning, where did the S&P 500 close on Monday, Dec 14, 2026?"
   },
   {
    "a": [
-    "Nasdaq composite",
-    "Dow Jones Industrial Average",
-    "Russell 2000",
-    "None of them rose"
+    "A late-stage stroke trial of its blood thinner milvexian missed its main goal",
+    "It cut its dividend to zero",
+    "It announced a merger with Johnson & Johnson",
+    "Its CEO resigned unexpectedly"
+   ],
+   "d": 2,
+   "e": "The milvexian trial, run with partner Johnson & Johnson, did not meet its main goal of preventing repeat strokes. A separate study in atrial fibrillation patients continues.",
+   "h": "Think clinical trial results.",
+   "q": "Bristol Myers Squibb shares fell about 8% on Dec 14, 2026. What caused the drop?"
+  },
+  {
+   "a": [
+    "About 4.9%, slightly lower on the day",
+    "About 3.5%, sharply lower",
+    "About 6.2%, sharply higher",
+    "About 2.0%, unchanged"
+   ],
+   "d": 2,
+   "e": "The 10-year yield eased to about 4.86% as investors moved into bonds during the stock slide, even with the Fed expected to raise rates further.",
+   "h": "Just under 5%.",
+   "q": "Roughly where did the 10-year U.S. Treasury yield end on Monday, Dec 14, 2026?"
+  },
+  {
+   "a": [
+    "Oracle",
+    "Micron Technology",
+    "Nike",
+    "Lennar"
    ],
    "d": 1,
-   "e": "The tech-heavy Nasdaq climbed about 1.1% as AI and chip stocks rebounded, while the Dow and the small-cap Russell 2000 each slipped about 0.3%.",
-   "h": "Think tech-heavy.",
-   "q": "Which major U.S. index posted the biggest gain on Friday, Dec 11, 2026?"
+   "e": "Oracle reported after the bell and its results topped expectations. Micron and Nike report Thursday and Lennar on Wednesday.",
+   "h": "A big cloud and database company.",
+   "q": "Which company reported quarterly results after the close on Dec 14, 2026, seen as a test of AI data center spending?"
   },
   {
    "a": [
-    "It fell about 6% and touched a four-month low",
-    "It rose about 6% to a yearly high",
-    "It was essentially unchanged",
-    "It fell about 25% in a single session"
+    "Wholesale inflation (Producer Price Index)",
+    "Monthly jobs report",
+    "Fourth-quarter GDP",
+    "Federal Reserve rate decision"
    ],
    "d": 2,
-   "e": "Brent fell roughly 6% and hit its lowest level in about four months, which helped ease inflation worries and pushed Treasury yields lower.",
-   "h": "Airline investors liked this move.",
-   "q": "What happened to the price of Brent crude oil on Friday, Dec 11, 2026?"
-  },
-  {
-   "a": [
-    "Energy",
-    "Technology",
-    "Communication services",
-    "Consumer discretionary"
-   ],
-   "d": 2,
-   "e": "The energy sector dropped close to 5% as oil prices slid, while airlines such as United Airlines jumped on hopes of lower fuel costs.",
-   "h": "Lower oil prices hurt the companies that sell it.",
-   "q": "Which S&P 500 sector fell the most on Friday, Dec 11, 2026, while airline stocks led the index higher?"
-  },
-  {
-   "a": [
-    "Russell 2000",
-    "Nasdaq composite",
-    "S&P 500",
-    "Dow Jones Industrial Average"
-   ],
-   "d": 3,
-   "e": "All four benchmarks finished the week lower, and the small-cap Russell 2000 fared worst with a weekly loss of about 4.6%.",
-   "h": "Smaller companies took the hardest hit.",
-   "q": "Even after Friday's partial rebound, which of these four indexes had the largest percentage loss for the week ending Dec 11, 2026?"
+   "e": "A report on wholesale-level inflation was due Tuesday, with November retail sales following on Wednesday. The Fed had already raised rates the previous week.",
+   "h": "It measures prices businesses pay.",
+   "q": "Which U.S. economic report was scheduled for Tuesday, Dec 15, 2026, the day after this session?"
   }
  ]
 }
