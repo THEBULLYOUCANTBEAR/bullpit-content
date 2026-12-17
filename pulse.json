@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-15",
- "id": "2026-12-15",
- "label": "Tue, Dec 15",
+ "asOf": "2026-12-16",
+ "id": "2026-12-16",
+ "label": "Wed, Dec 16",
  "questions": [
   {
    "a": [
-    "About 6,900, down roughly 1.3%",
-    "About 8,200, up roughly 2%",
-    "About 5,500, down roughly 6%",
-    "About 4,700, unchanged"
+    "About 6,974, up roughly 1.2%",
+    "About 8,400, up roughly 4%",
+    "About 5,600, down roughly 3%",
+    "About 4,900, unchanged"
    ],
    "d": 1,
-   "e": "The S&P 500 fell 91.12 points, or 1.3%, to 6,893.46 as worries about AI profits, inflation and interest rates weighed on stocks.",
-   "h": "It stayed just under the 7,000 mark.",
-   "q": "Where did the S&P 500 close on Tuesday, Dec 15, 2026?"
+   "e": "The S&P 500 rose 80.62 points, or 1.17%, to 6,974.08, winning back most of Tuesday's loss as chip stocks rebounded.",
+   "h": "It finished just short of the 7,000 mark.",
+   "q": "Where did the S&P 500 close on Wednesday, Dec 16, 2026?"
   },
   {
    "a": [
-    "It erased its 2026 gain and turned negative for the year",
-    "It closed at a new all-time record high",
-    "It posted its biggest one-day point gain ever",
-    "It finished exactly flat for the year"
+    "Apple",
+    "Ford",
+    "Walmart",
+    "Netflix"
    ],
-   "d": 2,
-   "e": "The Dow dropped 786.04 points (1.6%) to 47,713.51, leaving it about 0.7% below where it ended 2025.",
-   "h": "Think year-to-date, not record highs.",
-   "q": "What milestone did the Dow Jones Industrial Average hit when it fell 786 points on Dec 15, 2026?"
+   "d": 1,
+   "e": "Micron and Apple announced about $8.5 billion in commitments for memory used in Apple's in-house 5G modems, to be made at Micron's Manassas, Virginia plant, with production expected to begin in 2028.",
+   "h": "The memory goes into this company's own 5G cellular modems.",
+   "q": "Micron Technology announced a deal with which company on Dec 16, 2026, worth about $8.5 billion in commitments for U.S.-made memory chips?"
   },
   {
    "a": [
     "Edged down 0.1%",
-    "Jumped 1.5%",
-    "Rose 0.8%",
-    "Fell 3%"
+    "Jumped 2.5%",
+    "Rose 1.0%",
+    "Fell 4.0%"
    ],
    "d": 2,
-   "e": "The Bureau of Labor Statistics reported final demand prices slipped 0.1% in November, though the core measure excluding food, energy and trade services still rose 0.4%.",
-   "h": "A small move, in the downward direction.",
-   "q": "The November Producer Price Index (PPI) for final demand, released Dec 15, 2026, showed wholesale prices did what?"
+   "e": "The Fed's G.17 release said industrial production edged down 0.1% in November after a 0.4% drop in October, and capacity utilization slipped to 76.7%.",
+   "h": "A small move, in the downward direction, for a second straight month.",
+   "q": "According to the Federal Reserve's report released Dec 16, 2026, what did U.S. industrial production do in November?"
   },
   {
    "a": [
-    "Gasoline",
-    "Beef",
-    "Smartphones",
-    "Lumber"
+    "Above $85 a barrel",
+    "Around $40 a barrel",
+    "Around $60 a barrel",
+    "Above $130 a barrel"
+   ],
+   "d": 2,
+   "e": "Brent gained roughly 3% to trade above $85 a barrel, a day after touching its lowest level in four months, which weighed on fuel-heavy stocks like airlines.",
+   "h": "Think mid-$80s.",
+   "q": "Brent crude oil rose on Dec 16, 2026 after a surprise drop in U.S. crude stockpiles and new tanker attacks in the Gulf. Roughly where did it trade?"
+  },
+  {
+   "a": [
+    "Between 4.5% and 5%",
+    "Below 3%",
+    "Between 3% and 3.5%",
+    "Above 6%"
    ],
    "d": 3,
-   "e": "Per the BLS, gasoline prices fell 15.6% in November and drove more than 80% of the drop in final demand goods prices.",
-   "h": "You probably saw it at the pump.",
-   "q": "Which product's price drop accounted for over 80% of the November decline in PPI final demand goods prices?"
-  },
-  {
-   "a": [
-    "80%",
-    "5%",
-    "20%",
-    "300%"
-   ],
-   "d": 2,
-   "e": "Oracle said Q2 cloud revenue rose 80% to $14.3 billion, led by 146% growth in cloud infrastructure, and the stock rose sharply the next day.",
-   "h": "Close to doubling, but not quite.",
-   "q": "Oracle shares jumped on Dec 15, 2026 after the company reported its fiscal Q2 total cloud revenue grew by about how much?"
+   "e": "The 10-year yield ended the day in the high 4% range, below the 5.08% it reached earlier in December. Higher yields mean higher borrowing costs across the economy.",
+   "h": "It hit just above 5% earlier in the month, then pulled back a bit.",
+   "q": "In which range did the 10-year U.S. Treasury yield finish on Dec 16, 2026?"
   }
  ]
 }

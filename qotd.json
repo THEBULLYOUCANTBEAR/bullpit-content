@@ -1,16 +1,16 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "q": {
   "a": [
-   "Keith Gill",
-   "Gabe Plotkin",
-   "Ken Griffin",
-   "Vlad Tenev"
+   "A faulty trading software update",
+   "A rogue trader in London",
+   "A cyberattack by hackers",
+   "A failed merger bet"
   ],
-  "c": "V",
+  "c": "H",
   "d": 2,
-  "e": "Gill posted as Roaring Kitty on YouTube. Plotkin, Griffin and Tenev are also portrayed in the film, by other actors.",
-  "h": "He was a financial educator who streamed his trades from his basement.",
-  "q": "In \"Dumb Money\" (2023), Paul Dano plays which real-life investor at the center of the GameStop saga?"
+  "e": "Malfunctioning code sent millions of unintended orders into the market. The loss nearly wiped out the firm, which was soon acquired.",
+  "h": "Computers, not people, made these trades.",
+  "q": "In August 2012, Knight Capital lost about $440 million in roughly 45 minutes because of..."
  }
 }

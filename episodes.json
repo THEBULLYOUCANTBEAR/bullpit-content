@@ -1,5 +1,217 @@
 [
  {
+  "id": "ep-sp-dec16-chips",
+  "series": "Special",
+  "ep": "Dec 16",
+  "title": "Chip Shock",
+  "order": 450,
+  "cat": "R",
+  "questions": [
+   {
+    "a": [
+     "Nearly 8%",
+     "About 1%",
+     "Nearly 30%",
+     "It fell 8%"
+    ],
+    "d": 1,
+    "e": "Micron jumped nearly 8% after the Apple memory deal was announced.",
+    "h": "High single digits.",
+    "q": "According to the episode, roughly how much did Micron stock jump on the day of the deal?"
+   },
+   {
+    "a": [
+     "Apple",
+     "Netflix",
+     "Walmart",
+     "Boeing"
+    ],
+    "d": 1,
+    "e": "Apple and Micron announced the commitments for American-made memory.",
+    "h": "The iPhone maker.",
+    "q": "Which company announced U.S.-made memory commitments with Micron?"
+   },
+   {
+    "a": [
+     "About $8.5 billion",
+     "About $85 million",
+     "About $850 billion",
+     "About $8.5 trillion"
+    ],
+    "d": 1,
+    "e": "The companies announced about $8.5 billion in direct financial commitments.",
+    "h": "Billions, single digits.",
+    "q": "About how much in direct financial commitments did the episode cite for the deal?"
+   },
+   {
+    "a": [
+     "2028",
+     "Next week",
+     "2040",
+     "It already finished"
+    ],
+    "d": 2,
+    "e": "Production is expected in 2028, yet the stock moved right away.",
+    "h": "A couple of years out.",
+    "q": "When is production from the new deal expected, per the episode?"
+   },
+   {
+    "a": [
+     "Markets price the future, not just the present",
+     "Stocks only react to past earnings",
+     "The deal was already profitable",
+     "Prices ignore news"
+    ],
+    "d": 1,
+    "e": "Donald's key point: markets price expected future results today.",
+    "h": "Markets look ahead.",
+    "q": "Why does Wall Street care now about production years away?"
+   },
+   {
+    "a": [
+     "$120",
+     "$106",
+     "$200",
+     "$600"
+    ],
+    "d": 2,
+    "e": "$6 times a 20x multiple equals $120.",
+    "h": "Multiply EPS by 20.",
+    "q": "If EPS rises from $5 to $6 at the same 20x multiple, implied value goes from $100 to what?"
+   },
+   {
+    "a": [
+     "Commitments are not profits",
+     "Commitments guarantee profits",
+     "Commitments can never change",
+     "Commitments mean the stock must rise"
+    ],
+    "d": 1,
+    "e": "Costs, execution and interest rates can change the outcome, so commitments aren't profits.",
+    "h": "Promises vs. earnings.",
+    "q": "What caution does the episode give about the announced commitments?"
+   },
+   {
+    "a": [
+     "Guidance, margins, and capital spending",
+     "Only the share price",
+     "Its logo and branding",
+     "The CEO's social posts"
+    ],
+    "d": 2,
+    "e": "He pointed to guidance, margins, and capital spending as the key items.",
+    "h": "Three business metrics.",
+    "q": "What did Donald say to watch when Micron reports earnings?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec16-bonds",
+  "series": "Special",
+  "ep": "Dec 16",
+  "title": "The Bond Market Seesaw",
+  "order": 450,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "4%",
+     "5%",
+     "40%",
+     "0.4%"
+    ],
+    "d": 1,
+    "e": "$40 a year divided by the $1,000 face value is a 4% coupon.",
+    "h": "Divide the yearly payment by $1,000.",
+    "q": "In the episode, a $1,000 bond paying $40 a year has what coupon rate?"
+   },
+   {
+    "a": [
+     "$50",
+     "$40",
+     "$5",
+     "$500"
+    ],
+    "d": 1,
+    "e": "5% of $1,000 is $50 a year, versus $40 on the older bond.",
+    "h": "5% of the face value.",
+    "q": "If comparable new $1,000 bonds yield 5% at par, how much do they pay per year?"
+   },
+   {
+    "a": [
+     "To compete with new bonds paying more",
+     "Because its coupon was cut",
+     "Because the issuer defaulted",
+     "Because bonds always lose value over time"
+    ],
+    "d": 1,
+    "e": "Buyers prefer the higher-paying new bonds, so the old bond's price falls until its yield competes.",
+    "h": "Think about what buyers would rather own.",
+    "q": "Why must the older 4% bond trade at a discount after new bonds yield 5%?"
+   },
+   {
+    "a": [
+     "$956.71",
+     "$800.00",
+     "$1,043.29",
+     "$990.00"
+    ],
+    "d": 2,
+    "e": "Discounting five $40 coupons and the $1,000 repayment at 5% gives about $956.71.",
+    "h": "A bit below $1,000, not far.",
+    "q": "According to the episode, at a 5% yield the 5-year 4% bond's price drops to about what?"
+   },
+   {
+    "a": [
+     "Fall",
+     "Rise",
+     "Stay the same",
+     "Double"
+    ],
+    "d": 1,
+    "e": "Yields and fixed-rate bond prices move in opposite directions, like a seesaw.",
+    "h": "One side up, the other side...",
+    "q": "In Donald's seesaw picture, when market yields rise, fixed-rate bond prices do what?"
+   },
+   {
+    "a": [
+     "Interest rate risk",
+     "Credit risk",
+     "Currency risk",
+     "Liquidity risk"
+    ],
+    "d": 1,
+    "e": "The price drop from rising market yields is interest rate risk.",
+    "h": "It's named after what changed.",
+    "q": "What does the episode call the risk that rising rates push bond prices down?"
+   },
+   {
+    "a": [
+     "It stays $40",
+     "It rises to $50",
+     "It falls to $30",
+     "It stops being paid"
+    ],
+    "d": 2,
+    "e": "The coupon is fixed; only the bond's market price adjusts.",
+    "h": "It's a fixed-rate bond.",
+    "q": "After rates rise, what happens to the original bond's $40 yearly coupon?"
+   },
+   {
+    "a": [
+     "The $1,000 face value",
+     "The $956.71 market price",
+     "Nothing beyond coupons",
+     "$1,050"
+    ],
+    "d": 2,
+    "e": "At maturity the issuer repays the full $1,000 face value, assuming it meets its obligations.",
+    "h": "Face value.",
+    "q": "If you hold the bond to maturity and the issuer meets its obligations, what is repaid?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec14",
   "series": "Special",
   "ep": "Dec 14",
