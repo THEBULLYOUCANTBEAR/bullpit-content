@@ -1,16 +1,16 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "q": {
   "a": [
-   "A faulty trading software update",
-   "A rogue trader in London",
-   "A cyberattack by hackers",
-   "A failed merger bet"
+   "LVMH",
+   "Kering",
+   "Richemont",
+   "Tapestry"
   ],
-  "c": "H",
+  "c": "O",
   "d": 2,
-  "e": "Malfunctioning code sent millions of unintended orders into the market. The loss nearly wiped out the firm, which was soon acquired.",
-  "h": "Computers, not people, made these trades.",
-  "q": "In August 2012, Knight Capital lost about $440 million in roughly 45 minutes because of..."
+  "e": "LVMH completed its roughly $15.8 billion purchase of Tiffany in 2021 after a public fight over the deal's price.",
+  "h": "Its parent is a French luxury group run by Bernard Arnault.",
+  "q": "Tiffany & Co. jewelry stores are owned by which company?"
  }
 }

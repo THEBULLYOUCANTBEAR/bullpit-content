@@ -1,5 +1,111 @@
 [
  {
+  "id": "ep-sp-dec17-witching",
+  "series": "Special",
+  "ep": "Dec 17",
+  "title": "Triple Witching",
+  "order": 451,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "Stock options, stock index options and stock index futures",
+     "Bonds, CDs and Treasury bills",
+     "Mutual funds, ETFs and REITs",
+     "Currency, gold and oil futures"
+    ],
+    "d": 1,
+    "e": "Donald defines triple witching as stock options, stock index options and stock index futures all reaching expiration on the same day.",
+    "h": "Two kinds of options plus one kind of futures.",
+    "q": "According to the episode, which three contract types expire together on triple witching day?"
+   },
+   {
+    "a": [
+     "December 18",
+     "December 25",
+     "December 31",
+     "January 2"
+    ],
+    "d": 1,
+    "e": "He said December 18 is triple witching — the third Friday of December 2026.",
+    "h": "The Friday right after the episode was recorded.",
+    "q": "What date did Donald say is triple witching in this episode?"
+   },
+   {
+    "a": [
+     "No — that's the value tied to the contracts, not cash changing hands",
+     "Yes — every dollar trades that day",
+     "Yes — but only in futures",
+     "No — because options never expire"
+    ],
+    "d": 2,
+    "e": "He stresses that the headline figure is the value tied to expiring contracts, not the amount of cash actually trading.",
+    "h": "He said 'that's not' the case.",
+    "q": "Donald says trillions in securities could be tied to expiring options. Does that mean that much cash changes hands?"
+   },
+   {
+    "a": [
+     "Move into a contract with a later expiration",
+     "Close the position and stay out",
+     "Convert options into shares of a bond fund",
+     "Double the size of the same contract"
+    ],
+    "d": 1,
+    "e": "Rolling means moving exposure into a contract that expires later instead of letting it end.",
+    "h": "Think 'later expiration'.",
+    "q": "According to the episode, what does a trader do when they 'roll' a position?"
+   },
+   {
+    "a": [
+     "They remove their exposure",
+     "They double their exposure",
+     "They lock in a guaranteed profit",
+     "They automatically buy the index"
+    ],
+    "d": 1,
+    "e": "Donald says closing existing positions removes their exposure.",
+    "h": "Closing means getting out.",
+    "q": "Per the episode, what happens when some traders close existing positions?"
+   },
+   {
+    "a": [
+     "To adjust their hedges",
+     "To predict the market's direction",
+     "To pay year-end dividends",
+     "To meet bank capital rules"
+    ],
+    "d": 2,
+    "e": "Donald says market makers may buy or sell assets to adjust hedges as contracts expire.",
+    "h": "They're managing risk, not betting.",
+    "q": "Why might market makers buy or sell assets around expiration, according to the episode?"
+   },
+   {
+    "a": [
+     "Higher trading volume and sudden price swings",
+     "A guaranteed market rally",
+     "A trading halt for the day",
+     "Lower volume and calmer prices"
+    ],
+    "d": 1,
+    "e": "He says the activity can boost trading volume and create sudden price swings.",
+    "h": "More activity, more movement.",
+    "q": "What can all the closing, rolling and hedging activity create, according to Donald?"
+   },
+   {
+    "a": [
+     "Volume measures activity, not whether the market will rise or fall",
+     "High volume means stocks will rise",
+     "High volume means stocks will fall",
+     "Volume tells you the next day's direction"
+    ],
+    "d": 1,
+    "e": "Donald reminds listeners that volume measures trading activity, and expiration alone doesn't predict market direction.",
+    "h": "Activity is not direction.",
+    "q": "What is the episode's key takeaway about volume on triple witching day?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec16-chips",
   "series": "Special",
   "ep": "Dec 16",

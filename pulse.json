@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-16",
- "id": "2026-12-16",
- "label": "Wed, Dec 16",
+ "asOf": "2026-12-17",
+ "id": "2026-12-17",
+ "label": "Thu, Dec 17",
  "questions": [
   {
    "a": [
-    "About 6,974, up roughly 1.2%",
-    "About 8,400, up roughly 4%",
-    "About 5,600, down roughly 3%",
-    "About 4,900, unchanged"
+    "About 7,197",
+    "About 6,450",
+    "About 7,850",
+    "About 5,900"
    ],
    "d": 1,
-   "e": "The S&P 500 rose 80.62 points, or 1.17%, to 6,974.08, winning back most of Tuesday's loss as chip stocks rebounded.",
-   "h": "It finished just short of the 7,000 mark.",
-   "q": "Where did the S&P 500 close on Wednesday, Dec 16, 2026?"
+   "e": "The S&P 500 rose 222.52 points, or 3.2%, to 7,196.60, its second-best day of 2026, pulling back to within 8% of its all-time high.",
+   "h": "It finished just under 7,200.",
+   "q": "The S&P 500 jumped about 3.2% on Thursday, Dec 17, 2026. Roughly where did it close?"
   },
   {
    "a": [
-    "Apple",
-    "Ford",
+    "More than 1,000 points",
+    "About 100 points",
+    "About 300 points",
+    "It fell about 500 points"
+   ],
+   "d": 1,
+   "e": "The Dow rose 1,057.37 points, or 2.2%, to 48,973.79, and the Nasdaq soared about 4.1%. After the rally, all three major averages were back in positive territory for 2026.",
+   "h": "Think four digits.",
+   "q": "How many points did the Dow Jones Industrial Average gain on Dec 17, 2026?"
+  },
+  {
+   "a": [
+    "Nvidia",
     "Walmart",
-    "Netflix"
+    "Exxon Mobil",
+    "Coca-Cola"
    ],
    "d": 1,
-   "e": "Micron and Apple announced about $8.5 billion in commitments for memory used in Apple's in-house 5G modems, to be made at Micron's Manassas, Virginia plant, with production expected to begin in 2028.",
-   "h": "The memory goes into this company's own 5G cellular modems.",
-   "q": "Micron Technology announced a deal with which company on Dec 16, 2026, worth about $8.5 billion in commitments for U.S.-made memory chips?"
+   "e": "AI chip maker Nvidia led the rally, jumping roughly 9% to 12% during the session as beaten-down chip stocks rebounded and its outsized index weight pushed the S&P 500 higher.",
+   "h": "An AI chip giant that had fallen sharply in recent weeks.",
+   "q": "Which stock was the strongest force lifting the S&P 500 in Thursday's Dec 17, 2026 tech rally?"
   },
   {
    "a": [
-    "Edged down 0.1%",
-    "Jumped 2.5%",
-    "Rose 1.0%",
-    "Fell 4.0%"
+    "New York",
+    "Texas",
+    "Arizona",
+    "Florida"
    ],
    "d": 2,
-   "e": "The Fed's G.17 release said industrial production edged down 0.1% in November after a 0.4% drop in October, and capacity utilization slipped to 76.7%.",
-   "h": "A small move, in the downward direction, for a second straight month.",
-   "q": "According to the Federal Reserve's report released Dec 16, 2026, what did U.S. industrial production do in November?"
+   "e": "Micron said the site will be in Marcy, New York, with HBM production starting in 2031 and about 18,000 total jobs expected, including 3,000 direct Micron jobs. It also partnered with Wolfspeed for a pilot line by 2028.",
+   "h": "The town of Marcy is in this state's Mohawk Valley.",
+   "q": "Micron announced on Dec 17, 2026 that it will invest $25 billion to build its first U.S. advanced packaging site for high-bandwidth memory. In which state?"
   },
   {
    "a": [
-    "Above $85 a barrel",
-    "Around $40 a barrel",
-    "Around $60 a barrel",
-    "Above $130 a barrel"
+    "Senate Banking Committee",
+    "Senate Armed Services Committee",
+    "Senate Judiciary Committee",
+    "Senate Agriculture Committee"
    ],
    "d": 2,
-   "e": "Brent gained roughly 3% to trade above $85 a barrel, a day after touching its lowest level in four months, which weighed on fuel-heavy stocks like airlines.",
-   "h": "Think mid-$80s.",
-   "q": "Brent crude oil rose on Dec 16, 2026 after a surprise drop in U.S. crude stockpiles and new tanker attacks in the Gulf. Roughly where did it trade?"
-  },
-  {
-   "a": [
-    "Between 4.5% and 5%",
-    "Below 3%",
-    "Between 3% and 3.5%",
-    "Above 6%"
-   ],
-   "d": 3,
-   "e": "The 10-year yield ended the day in the high 4% range, below the 5.08% it reached earlier in December. Higher yields mean higher borrowing costs across the economy.",
-   "h": "It hit just above 5% earlier in the month, then pulled back a bit.",
-   "q": "In which range did the 10-year U.S. Treasury yield finish on Dec 16, 2026?"
+   "e": "Lutnick faced more than three hours of questions from the Senate Banking, Housing, and Urban Affairs Committee over how Commerce policed advanced Nvidia AI chips reaching China. Chip stocks rallied during the hearing.",
+   "h": "The same committee chaired by Sen. Tim Scott that heard Nvidia's CEO on Dec 3.",
+   "q": "Commerce Secretary Howard Lutnick testified on Dec 17, 2026 about Nvidia chip export controls before which Senate committee?"
   }
  ]
 }
