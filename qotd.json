@@ -1,16 +1,16 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "q": {
   "a": [
-   "LVMH",
-   "Kering",
-   "Richemont",
-   "Tapestry"
+   "Dead cat bounce",
+   "Bull trap rally",
+   "Santa Claus rally",
+   "Golden bounce"
   ],
-  "c": "O",
-  "d": 2,
-  "e": "LVMH completed its roughly $15.8 billion purchase of Tiffany in 2021 after a public fight over the deal's price.",
-  "h": "Its parent is a French luxury group run by Bernard Arnault.",
-  "q": "Tiffany & Co. jewelry stores are owned by which company?"
+  "c": "M",
+  "d": 1,
+  "e": "The grim phrase comes from the idea that even a dead cat bounces if it falls far enough.",
+  "h": "It's an animal, and it's not a happy one.",
+  "q": "A brief rebound in a falling stock that soon resumes its decline is called a..."
  }
 }

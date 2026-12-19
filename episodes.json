@@ -1,5 +1,217 @@
 [
  {
+  "id": "ep-fff-dec18",
+  "series": "Future Forward Friday",
+  "ep": "Dec 18",
+  "title": "The Power Bottleneck: Electricity and the Next AI Race",
+  "order": 452,
+  "cat": "R",
+  "questions": [
+   {
+    "a": [
+     "Electricity",
+     "The chips",
+     "The algorithms",
+     "The money"
+    ],
+    "d": 1,
+    "e": "Donald opens by asking whether AI's biggest bottleneck isn't the chip, the algorithm or the money, but electricity.",
+    "h": "It flows through transmission lines.",
+    "q": "According to the episode, what might be the biggest bottleneck in artificial intelligence?"
+   },
+   {
+    "a": [
+     "Megawatts measure power at a moment; megawatt hours measure energy over time",
+     "They are two names for the same thing",
+     "Megawatt hours measure cost; megawatts measure distance",
+     "Megawatts measure cooling; megawatt hours measure heat"
+    ],
+    "d": 2,
+    "e": "A megawatt is the rate power is drawn at a moment, while a megawatt hour is the energy used over time.",
+    "h": "One is a rate, the other adds up over time.",
+    "q": "How does Donald explain the difference between a megawatt and a megawatt hour?"
+   },
+   {
+    "a": [
+     "100 megawatt hours",
+     "1 megawatt hour",
+     "1,000 megawatt hours",
+     "10 megawatt hours"
+    ],
+    "d": 1,
+    "e": "Power multiplied by time: 100 megawatts for one hour equals 100 megawatt hours.",
+    "h": "Multiply megawatts by hours.",
+    "q": "A 100-megawatt facility running at full power for one hour uses how much energy?"
+   },
+   {
+    "a": [
+     "120 megawatts",
+     "100 megawatts",
+     "83 megawatts",
+     "220 megawatts"
+    ],
+    "d": 2,
+    "e": "Power usage effectiveness scales IT load up to total facility load, including cooling: 100 × 1.2 = 120 megawatts.",
+    "h": "Multiply, don't add.",
+    "q": "If IT equipment draws 100 megawatts and the facility's PUE is 1.2, what is total facility power?"
+   },
+   {
+    "a": [
+     "Operational capacity generating revenue",
+     "A government contract",
+     "A completed IPO",
+     "Capacity on the moon"
+    ],
+    "d": 1,
+    "e": "Grid connections need studies, permits and equipment, so announced projects may take years before they actually operate and earn revenue.",
+    "h": "Think 'switched on and earning'.",
+    "q": "Donald warns investors that announced data center capacity is not the same as what?"
+   },
+   {
+    "a": [
+     "They can take years, with licensing, financing and construction risks",
+     "Their output varies with the weather",
+     "They can only run at night",
+     "They release more carbon than gas plants while operating"
+    ],
+    "d": 2,
+    "e": "Donald notes existing plants supply steady, low-carbon power, but new reactors face long timelines and licensing, financing and construction risk.",
+    "h": "Think time and red tape.",
+    "q": "According to the episode, what is a key challenge of building entirely new nuclear reactors?"
+   },
+   {
+    "a": [
+     "Cheaper computing can encourage far more use",
+     "Efficiency gains never actually happen",
+     "Regulators require higher usage",
+     "Data centers must run at 100% load"
+    ],
+    "d": 2,
+    "e": "Efficiency lowers the power needed per task, but if cheaper computing drives much more usage, total demand can still grow.",
+    "h": "More use can outrun savings.",
+    "q": "Per the episode, why can total electricity demand still rise even as chips and cooling get more efficient?"
+   },
+   {
+    "a": [
+     "Is the power actually secured?",
+     "Which ticker is trending on social media?",
+     "Does the CEO have a famous name?",
+     "Has the stock already doubled this year?"
+    ],
+    "d": 1,
+    "e": "His checklist: is power secured, who signed binding contracts, what the infrastructure costs, when it produces cash flow, and how much growth is priced in.",
+    "h": "Start with the episode's main theme.",
+    "q": "Which question is part of Donald's five-question investor checklist?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec18-index",
+  "series": "Special",
+  "ep": "Dec 18",
+  "title": "Index Reconstitution: Why Money Moves",
+  "order": 452,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "Anthropic",
+     "CoreWeave",
+     "Nvidia",
+     "Oracle"
+    ],
+    "d": 1,
+    "e": "Donald says Anthropic joins the Nasdaq-100 on Monday, December 21, in the index's annual reshuffle.",
+    "h": "The AI company that listed in November.",
+    "q": "According to the episode, which company joins the Nasdaq-100 on Monday?"
+   },
+   {
+    "a": [
+     "CoreWeave",
+     "Anthropic",
+     "Apple",
+     "Microsoft"
+    ],
+    "d": 1,
+    "e": "He says CoreWeave is among the companies being removed in this reconstitution.",
+    "h": "An AI cloud provider.",
+    "q": "Which company did Donald name among those being removed from the Nasdaq-100?"
+   },
+   {
+    "a": [
+     "Index reconstitution",
+     "A stock split",
+     "A short squeeze",
+     "An IPO lockup"
+    ],
+    "d": 1,
+    "e": "Adding and removing index members is called index reconstitution.",
+    "h": "Think 'reconstructing' the index.",
+    "q": "What does Donald call the process of changing which companies are in an index?"
+   },
+   {
+    "a": [
+     "They adjust holdings to match the index's new composition",
+     "Fund managers suddenly love the company",
+     "They must buy every new IPO",
+     "The company pays them a fee"
+    ],
+    "d": 1,
+    "e": "Funds tracking the index rebalance to reflect its new makeup, not because of a new opinion on the company.",
+    "h": "They follow the index, not a hunch.",
+    "q": "Why do index funds buy a newly added company, according to the episode?"
+   },
+   {
+    "a": [
+     "$2 million",
+     "$20 million",
+     "$200,000",
+     "$2 billion"
+    ],
+    "d": 1,
+    "e": "2% of $100 million is $2 million in target exposure.",
+    "h": "Two percent of one hundred.",
+    "q": "A fully replicating $100 million index fund gives a new company a 2% weighting. What is the target exposure?"
+   },
+   {
+    "a": [
+     "The same adjustment happens across billions of dollars tracking the index",
+     "Every investor must sell all their stocks",
+     "Exchanges double trading hours that day",
+     "Index changes always come with earnings reports"
+    ],
+    "d": 2,
+    "e": "One fund's $2 million adjustment, repeated across billions in assets tracking the index, adds up to heavy trading.",
+    "h": "Multiply one fund by many.",
+    "q": "Why can index changes generate enormous trading activity, according to Donald?"
+   },
+   {
+    "a": [
+     "No — buying pressure doesn't guarantee higher prices",
+     "Yes — always on the first day",
+     "Yes — for at least one year",
+     "Only if the stock is in tech"
+    ],
+    "d": 2,
+    "e": "Donald stresses that buying pressure doesn't guarantee higher stock prices.",
+    "h": "He said it 'doesn't guarantee'.",
+    "q": "Does index buying pressure guarantee a stock's price will rise?"
+   },
+   {
+    "a": [
+     "Understanding why money moves matters as much as knowing where it moves",
+     "Always buy stocks before they join an index",
+     "Sell any stock removed from an index",
+     "Index funds should be avoided"
+    ],
+    "d": 2,
+    "e": "Donald closes by saying understanding why money moves is just as important as knowing where it moves.",
+    "h": "Why, not just where.",
+    "q": "What is the episode's key takeaway?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec17-witching",
   "series": "Special",
   "ep": "Dec 17",

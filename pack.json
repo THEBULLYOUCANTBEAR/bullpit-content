@@ -1,127 +1,127 @@
 {
- "asOf": "2026-12-11",
- "id": "2026-W50",
- "label": "Week of Dec 7, 2026",
+ "asOf": "2026-12-18",
+ "id": "2026-W51",
+ "label": "Week of Dec 14, 2026",
  "questions": [
   {
    "a": [
-    "Raised the target range by a quarter point to 4.00% to 4.25%",
-    "Cut the target range to 3.50% to 3.75%",
-    "Held the target range at 3.75% to 4.00%",
-    "Raised the target range by a full point to 4.75% to 5.00%"
-   ],
-   "d": 1,
-   "e": "It was the Fed's second rate hike of 2026, after September. Higher rates raise borrowing costs for things like credit cards and loans and are meant to slow inflation.",
-   "h": "A quarter point up from just under 4%.",
-   "q": "What did the Federal Reserve do with interest rates at its meeting that ended Wednesday, Dec 9?"
-  },
-  {
-   "a": [
-    "12-0, unanimous",
-    "10-2",
-    "9-3",
-    "7-5"
-   ],
-   "d": 2,
-   "e": "At the October meeting two officials dissented in favor of a hike. This time every voter agreed, a sign the committee is united on fighting inflation.",
-   "h": "Nobody dissented.",
-   "q": "How did the Fed's voting committee split on the December rate decision?"
-  },
-  {
-   "a": [
-    "Two more rate hikes",
-    "Two rate cuts",
-    "No change all year",
-    "Five more rate hikes"
-   ],
-   "d": 2,
-   "e": "The median projection for the end of 2027 rose to about 4.6%, two quarter-point hikes above the new midpoint. 17 of the 18 officials who submitted projections expected at least two hikes.",
-   "h": "The Fed is still in tightening mode.",
-   "q": "The Fed's new 'dot plot' projections showed the median official expecting how many more quarter-point moves in 2027?"
-  },
-  {
-   "a": [
-    "3.7%",
-    "2.0%",
-    "5.4%",
-    "1.2%"
-   ],
-   "d": 1,
-   "e": "That matched expectations and is still well above the Fed's 2% goal, which helps explain the Fed's rate hikes.",
-   "h": "Between 3% and 4%.",
-   "q": "According to the BLS report released Thursday, Dec 10, how much did consumer prices (CPI) rise over the 12 months ending in November?"
-  },
-  {
-   "a": [
-    "Gasoline",
-    "Shelter (housing costs)",
-    "Food",
-    "Airline fares"
-   ],
-   "d": 2,
-   "e": "The gasoline index fell 8.6% in November, but energy prices were still up 13.9% over the past year. Shelter actually rose 0.4% in the month.",
-   "h": "You buy it at the pump.",
-   "q": "Consumer prices actually dipped 0.1% from October to November. Which item did the BLS name as the largest contributor to that monthly decline?"
-  },
-  {
-   "a": [
-    "About 95%",
-    "About 50%",
-    "About 25%",
-    "About 5%"
-   ],
-   "d": 2,
-   "e": "When nearly every stock falls together, it signals a broad sell-off rather than trouble in one sector. Sticky inflation and the Fed's plans for more hikes weighed on the whole market.",
-   "h": "Almost all of them.",
-   "q": "On Thursday, Dec 10, the S&P 500 fell about 2.9%. Roughly what share of the stocks in the index closed lower that day?"
-  },
-  {
-   "a": [
-    "Fell about 3%",
     "Rose about 3%",
-    "Fell about 10%",
+    "Fell about 3%",
+    "Rose about 10%",
     "Finished exactly unchanged"
    ],
    "d": 1,
-   "e": "The index closed Friday near 7,066, down from about 7,297 a week earlier. It was the second straight weekly loss for the S&P 500.",
-   "h": "Down, but not double digits.",
-   "q": "How did the S&P 500 do for the week ending Friday, Dec 11?"
+   "e": "The index closed Friday at about 7,301, up from about 7,066 a week earlier, snapping a two-week losing streak. It was still more than 6% below its October record.",
+   "h": "It bounced back from the prior week's loss.",
+   "q": "How did the S&P 500 do for the week ending Friday, Dec 18?"
   },
   {
    "a": [
-    "About 6%",
+    "About 5.5%",
     "About 0.5%",
-    "About 20%",
-    "It rose about 6%"
+    "About 15%",
+    "It fell about 5.5%"
    ],
    "d": 2,
-   "e": "Brent settled near $85 a barrel and U.S. crude near $77, their lowest levels since August. Cheaper oil hurt energy stocks but helped airlines and cruise lines.",
-   "h": "A big single-day drop, but not double digits.",
-   "q": "Oil prices tumbled on Friday, Dec 11. About how much did Brent crude, the global benchmark, fall that day?"
+   "e": "Technology stocks led a sharp late-week rebound, so the Nasdaq beat both the S&P 500 (about 3.3%) and the Dow (about 1.2%). It closed Friday near 24,888.",
+   "h": "It beat the S&P 500's weekly gain.",
+   "q": "The tech-heavy Nasdaq Composite was down for the week as of Tuesday. Roughly how much did it gain for the full week ending Dec 18?"
   },
   {
    "a": [
-    "About 97%, nearly doubling",
-    "About 10%",
-    "About 40%",
-    "It fell about 15%"
+    "April 2025",
+    "March 2020",
+    "October 2008",
+    "January 2026"
    ],
-   "d": 2,
-   "e": "Revenue reached about $35.4 billion, driven by demand for its AI chips. Broadcom also guided to about $38.7 billion in revenue for its next quarter.",
-   "h": "Close to double.",
-   "q": "Broadcom reported fiscal fourth-quarter results on Dec 9. About how much did its revenue grow from a year earlier?"
+   "d": 3,
+   "e": "Big multi-day jumps often follow sharp sell-offs, as this one did. A three-day run this strong had not happened in about 20 months.",
+   "h": "Think back to the tariff turmoil of early last year.",
+   "q": "From Wednesday through Friday, the S&P 500 rose about 5.9%. That was its biggest three-day gain since when?"
   },
   {
    "a": [
-    "November retail sales",
-    "The December jobs report",
-    "The fourth-quarter GDP estimate",
-    "December consumer prices (CPI)"
+    "About 146%",
+    "About 15%",
+    "About 46%",
+    "It fell about 14%"
+   ],
+   "d": 2,
+   "e": "Cloud infrastructure revenue reached about $10 billion, driven by demand for AI computing capacity. Oracle shares rose about 10% the next day.",
+   "h": "More than doubled.",
+   "q": "Oracle reported quarterly results on Monday, Dec 14. By about how much did its cloud infrastructure revenue grow from a year earlier?"
+  },
+  {
+   "a": [
+    "More than four times as large",
+    "About 10% higher",
+    "About the same",
+    "About 30% lower"
+   ],
+   "d": 2,
+   "e": "Prices for memory chips used in AI data centers have soared. Even so, Micron shares fell about 5% after hours because some investors had hoped for an even stronger forecast.",
+   "h": "Think multiples, not percentages.",
+   "q": "Micron reported record quarterly revenue of about $63.6 billion on Dec 17. How did that compare with a year earlier?"
+  },
+  {
+   "a": [
+    "Greater China",
+    "North America",
+    "Europe, Middle East and Africa",
+    "Asia Pacific and Latin America"
+   ],
+   "d": 2,
+   "e": "Sales fell in all four of Nike's regions, but China has been its biggest trouble spot for several quarters.",
+   "h": "The world's second-largest economy.",
+   "q": "Nike reported second-quarter revenue down 11% on Dec 17. Which region had the steepest sales drop, about 29%?"
+  },
+  {
+   "a": [
+    "Virtually unchanged",
+    "Jumped about 3%",
+    "Fell about 3%",
+    "Jumped about 10%"
    ],
    "d": 1,
-   "e": "Retail sales show how much shoppers spent at stores and restaurants. November's figure is closely watched because it covers the start of the holiday shopping season.",
-   "h": "It tracks what shoppers spend at stores.",
-   "q": "Which U.S. report on consumer spending is the Census Bureau scheduled to release on Wednesday, Dec 16?"
+   "e": "Sales held at about $748.7 billion. Cheaper gasoline lowered spending at gas stations, while spending in most other categories rose.",
+   "h": "Flat.",
+   "q": "According to the Census Bureau report released Wednesday, Dec 16, how did U.S. retail sales change from October to November?"
+  },
+  {
+   "a": [
+    "2.75%",
+    "4.25%",
+    "0.75%",
+    "5.50%"
+   ],
+   "d": 2,
+   "e": "It was the ECB's third rate hike of 2026, a week after the Fed raised U.S. rates. Like the Fed, the ECB is trying to bring down inflation driven partly by high energy costs.",
+   "h": "Between 2% and 3%.",
+   "q": "On Thursday, Dec 17, the European Central Bank raised its deposit rate by a quarter point. What is the new rate?"
+  },
+  {
+   "a": [
+    "Anthropic",
+    "CoreWeave",
+    "Nvidia",
+    "Microsoft"
+   ],
+   "d": 2,
+   "e": "Nasdaq added it under a fast-entry rule for large new listings, so funds that track the index must buy its shares. AI cloud provider CoreWeave is leaving the index in the same reshuffle.",
+   "h": "It makes the Claude chatbot.",
+   "q": "Which AI company, which went public in November, joins the Nasdaq-100 index before the market opens on Monday, Dec 21?"
+  },
+  {
+   "a": [
+    "The PCE price index (personal income and outlays)",
+    "The Consumer Price Index (CPI)",
+    "The monthly jobs report",
+    "The Producer Price Index (PPI)"
+   ],
+   "d": 1,
+   "e": "The Bureau of Economic Analysis report covers November spending and prices. It is one of the last big data releases of 2026, and U.S. markets close on Friday, Dec 25 for Christmas.",
+   "h": "Its initials are P-C-E.",
+   "q": "Which inflation report, the Federal Reserve's preferred gauge, is scheduled for release on Wednesday, Dec 23?"
   }
  ]
 }
