@@ -1,16 +1,16 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "q": {
   "a": [
-   "Dead cat bounce",
-   "Bull trap rally",
-   "Santa Claus rally",
-   "Golden bounce"
+   "Weighing machine",
+   "Printing press",
+   "Slot machine",
+   "Popularity contest"
   ],
-  "c": "M",
-  "d": 1,
-  "e": "The grim phrase comes from the idea that even a dead cat bounces if it falls far enough.",
-  "h": "It's an animal, and it's not a happy one.",
-  "q": "A brief rebound in a falling stock that soon resumes its decline is called a..."
+  "c": "L",
+  "d": 2,
+  "e": "Short-term prices reflect popularity and mood, while over time they tend to follow a business's real earnings and value. Buffett often repeats it.",
+  "h": "Over time, substance gets measured.",
+  "q": "Graham said that in the short run the market is a voting machine, but in the long run it's a..."
  }
 }
