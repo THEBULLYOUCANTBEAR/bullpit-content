@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-17",
- "id": "2026-12-17",
- "label": "Thu, Dec 17",
+ "asOf": "2026-12-18",
+ "id": "2026-12-18",
+ "label": "Fri, Dec 18",
  "questions": [
   {
    "a": [
-    "About 7,197",
-    "About 6,450",
-    "About 7,850",
-    "About 5,900"
+    "About 7,300",
+    "About 6,500",
+    "About 8,100",
+    "About 5,700"
    ],
    "d": 1,
-   "e": "The S&P 500 rose 222.52 points, or 3.2%, to 7,196.60, its second-best day of 2026, pulling back to within 8% of its all-time high.",
-   "h": "It finished just under 7,200.",
-   "q": "The S&P 500 jumped about 3.2% on Thursday, Dec 17, 2026. Roughly where did it close?"
+   "e": "The S&P 500 rose 104.73 points to 7,301.33, finishing its best three-day stretch since April 2025. It ended about 6.6% below its all-time high.",
+   "h": "It finished just above a round hundred in the low 7,000s.",
+   "q": "The S&P 500 rose about 1.5% on Friday, Dec 18, 2026, its third straight gain. Roughly where did it close?"
   },
   {
    "a": [
-    "More than 1,000 points",
-    "About 100 points",
-    "About 300 points",
-    "It fell about 500 points"
+    "Micron Technology",
+    "Intel",
+    "Qualcomm",
+    "Texas Instruments"
    ],
    "d": 1,
-   "e": "The Dow rose 1,057.37 points, or 2.2%, to 48,973.79, and the Nasdaq soared about 4.1%. After the rally, all three major averages were back in positive territory for 2026.",
-   "h": "Think four digits.",
-   "q": "How many points did the Dow Jones Industrial Average gain on Dec 17, 2026?"
+   "e": "Micron closed down 6.22% a day after reporting record quarterly revenue of $63.61 billion. Its outlook fell short of what some investors had hoped for, a reminder that guidance can matter as much as results.",
+   "h": "Its ticker is MU and it is based in Boise, Idaho.",
+   "q": "Which memory chip maker's stock fell about 6% on Dec 18, 2026, even though its quarterly results beat Wall Street estimates?"
   },
   {
    "a": [
-    "Nvidia",
-    "Walmart",
-    "Exxon Mobil",
-    "Coca-Cola"
-   ],
-   "d": 1,
-   "e": "AI chip maker Nvidia led the rally, jumping roughly 9% to 12% during the session as beaten-down chip stocks rebounded and its outsized index weight pushed the S&P 500 higher.",
-   "h": "An AI chip giant that had fallen sharply in recent weeks.",
-   "q": "Which stock was the strongest force lifting the S&P 500 in Thursday's Dec 17, 2026 tech rally?"
-  },
-  {
-   "a": [
-    "New York",
-    "Texas",
-    "Arizona",
-    "Florida"
+    "Bank of Japan",
+    "Bank of England",
+    "Swiss National Bank",
+    "Bank of Canada"
    ],
    "d": 2,
-   "e": "Micron said the site will be in Marcy, New York, with HBM production starting in 2031 and about 18,000 total jobs expected, including 3,000 direct Micron jobs. It also partnered with Wolfspeed for a pilot line by 2028.",
-   "h": "The town of Marcy is in this state's Mohawk Valley.",
-   "q": "Micron announced on Dec 17, 2026 that it will invest $25 billion to build its first U.S. advanced packaging site for high-bandwidth memory. In which state?"
+   "e": "The Bank of Japan raised its rate by a quarter point to 1.5% in a 7-2 vote. It was the bank's third increase of 2026.",
+   "h": "Its currency is the yen.",
+   "q": "Which central bank raised its policy rate to 1.5% on Dec 18, 2026, its highest level since 1995?"
   },
   {
    "a": [
-    "Senate Banking Committee",
-    "Senate Armed Services Committee",
-    "Senate Judiciary Committee",
-    "Senate Agriculture Committee"
+    "5%",
+    "4%",
+    "3%",
+    "6%"
    ],
    "d": 2,
-   "e": "Lutnick faced more than three hours of questions from the Senate Banking, Housing, and Urban Affairs Committee over how Commerce policed advanced Nvidia AI chips reaching China. Chip stocks rallied during the hearing.",
-   "h": "The same committee chaired by Sen. Tim Scott that heard Nvidia's CEO on Dec 3.",
-   "q": "Commerce Secretary Howard Lutnick testified on Dec 17, 2026 about Nvidia chip export controls before which Senate committee?"
+   "e": "The 10-year yield finished at about 4.98%. It is a key benchmark that influences mortgage rates and other borrowing costs across the economy.",
+   "h": "Count the fingers on one hand.",
+   "q": "The 10-year U.S. Treasury yield ended Dec 18, 2026 just below which round number?"
+  },
+  {
+   "a": [
+    "It rose to a 10-month high",
+    "It fell to a 10-month low",
+    "It was unchanged from November",
+    "It hit an all-time high"
+   ],
+   "d": 2,
+   "e": "The index rose to 56.4 from 51.5 in November, the highest reading in 10 months. The survey tracks how households feel about their finances and the economy.",
+   "h": "Shoppers felt better than in November, but it was no all-time record.",
+   "q": "What did the University of Michigan's final December 2026 consumer sentiment index, released Dec 18, show?"
   }
  ]
 }
