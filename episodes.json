@@ -1,5 +1,323 @@
 [
  {
+  "id": "ep-sp-dec20-christmas",
+  "series": "Special",
+  "ep": "Dec 20",
+  "title": "Christmas Week on Wall Street: Watch the Data, Not the Decorations",
+  "order": 454,
+  "cat": "E",
+  "questions": [
+   {
+    "a": [
+     "Three full sessions and one early close",
+     "Five full sessions",
+     "Two full sessions and two early closes",
+     "Four full sessions and one early close"
+    ],
+    "d": 1,
+    "e": "Monday through Wednesday are full sessions, Thursday closes early, and markets are closed Friday for Christmas.",
+    "h": "Christmas Day 2026 falls on a Friday.",
+    "q": "How does Donald describe the 2026 Christmas trading week?"
+   },
+   {
+    "a": [
+     "How households feel",
+     "How many homes were sold",
+     "How much factories produced",
+     "How many people filed jobless claims"
+    ],
+    "d": 1,
+    "e": "Donald says the report, due Tuesday, December 22, shows how households feel heading into the holidays.",
+    "h": "It's about the mood of shoppers.",
+    "q": "What does the Consumer Confidence report tell us, according to the episode?"
+   },
+   {
+    "a": [
+     "PCE",
+     "CPI",
+     "PPI",
+     "GDP"
+    ],
+    "d": 1,
+    "e": "The PCE price index is the Fed's preferred inflation measure. The November report was scheduled for Wednesday, December 23, at 8:30 a.m. Eastern.",
+    "h": "Three letters: personal consumption expenditures.",
+    "q": "Which report does Donald call the Fed's preferred inflation gauge?"
+   },
+   {
+    "a": [
+     "Reinforce expectations for tighter policy",
+     "Guarantee a Santa Claus rally",
+     "Force the exchanges to close early",
+     "Ease concerns about rate increases"
+    ],
+    "d": 2,
+    "e": "Donald says a hotter reading could reinforce expectations for tighter policy, while a cooler one could ease those concerns.",
+    "h": "Hot inflation and higher rates tend to go together.",
+    "q": "According to the episode, what could a hotter-than-expected inflation reading do?"
+   },
+   {
+    "a": [
+     "1 p.m. Eastern",
+     "4 p.m. Eastern",
+     "10 a.m. Eastern",
+     "They don't open that day"
+    ],
+    "d": 1,
+    "e": "The NYSE and Nasdaq close early at 1 p.m. Eastern on Thursday, December 24, and stay closed on Christmas Day.",
+    "h": "It's an early close.",
+    "q": "What time do U.S. stock markets close on Christmas Eve 2026?"
+   },
+   {
+    "a": [
+     "The last five trading days of December and first two of January",
+     "Every trading day in December",
+     "The week before Christmas only",
+     "The first ten trading days of January"
+    ],
+    "d": 2,
+    "e": "It is a seven-session window. In 2026 it starts on Thursday, December 24.",
+    "h": "Seven sessions spanning two years.",
+    "q": "Which days make up the traditional Santa Claus rally window?"
+   },
+   {
+    "a": [
+     "A seasonal pattern, not a guarantee",
+     "A sure thing every year",
+     "A Federal Reserve policy",
+     "A rule set by the exchanges"
+    ],
+    "d": 1,
+    "e": "He says it's a seasonal pattern, not a guarantee.",
+    "h": "History doesn't make promises.",
+    "q": "How does Donald describe the Santa Claus rally?"
+   },
+   {
+    "a": [
+     "Trading is thinner",
+     "Companies pay larger dividends",
+     "The exchanges raise their fees",
+     "The Fed sets stock prices"
+    ],
+    "d": 2,
+    "e": "Donald says that with thinner holiday trading, price swings can become more dramatic. His advice: watch the data, not the decorations.",
+    "h": "Fewer people at their desks.",
+    "q": "Why can price swings become more dramatic around the holidays, according to the episode?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec20-coveredcalls",
+  "series": "Special",
+  "ep": "Dec 20",
+  "title": "Covered Calls: Getting Paid to Wait",
+  "order": 454,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "Collecting a premium while owning the shares",
+     "Borrowing shares to sell them short",
+     "Buying a put to protect your shares",
+     "Buying shares only after they fall"
+    ],
+    "d": 1,
+    "e": "Donald frames it as getting paid to wait: you own the shares and sell a call against them.",
+    "h": "Getting paid to wait.",
+    "q": "According to the episode, what is the basic idea behind a covered call?"
+   },
+   {
+    "a": [
+     "$200",
+     "$2",
+     "$100",
+     "$550"
+    ],
+    "d": 1,
+    "e": "One call covers 100 shares here, so $2 x 100 = $200 in premium.",
+    "h": "Multiply the premium by the share count.",
+    "q": "In Donald's example, one call is sold at $2 per share against 100 shares. How much is collected upfront?"
+   },
+   {
+    "a": [
+     "Sell the shares at the strike price if assigned",
+     "Buy 100 more shares at the strike price",
+     "Hold the shares forever",
+     "Refund the premium if the stock rises"
+    ],
+    "d": 1,
+    "e": "In the example, the seller agrees to sell at $55 if assigned.",
+    "h": "It involves the $55 strike.",
+    "q": "In return for the premium, what does the covered call seller agree to do?"
+   },
+   {
+    "a": [
+     "$400",
+     "$200",
+     "$700",
+     "$500"
+    ],
+    "d": 2,
+    "e": "The shares gain $2 x 100 = $200, and the $200 premium brings the total to $400, before costs and taxes.",
+    "h": "Add the stock gain to the premium.",
+    "q": "Shares bought at $50, $2 premium, $55 strike. The stock ends at $52 and the call expires unexercised. What's the total gain?"
+   },
+   {
+    "a": [
+     "$700",
+     "$1,200",
+     "$1,000",
+     "$500"
+    ],
+    "d": 3,
+    "e": "You sell at $55, not $60: $500 on the shares plus the $200 premium equals $700.",
+    "h": "You sell at the strike, not the market price.",
+    "q": "Same example: the stock jumps to $60 and the shares are assigned at $55. What's the total gain?"
+   },
+   {
+    "a": [
+     "An $800 loss",
+     "A $1,000 loss",
+     "A $200 gain",
+     "No loss, because of the premium"
+    ],
+    "d": 3,
+    "e": "The shares lose $1,000 and the $200 premium offsets only part of it, leaving an $800 loss.",
+    "h": "The premium cushions the drop, but only a little.",
+    "q": "Same example: the stock drops to $40 at expiration. What's the net result?"
+   },
+   {
+    "a": [
+     "$48",
+     "$50",
+     "$52",
+     "$57"
+    ],
+    "d": 2,
+    "e": "The $2 premium lowers breakeven from $50 to $48 per share.",
+    "h": "Subtract the premium from the purchase price.",
+    "q": "With shares bought at $50 and a $2 per share premium, what is breakeven at expiration?"
+   },
+   {
+    "a": [
+     "They aren't free money, and early assignment is possible",
+     "They can never lose money",
+     "They can only be assigned at expiration",
+     "They remove all the risk of owning the stock"
+    ],
+    "d": 1,
+    "e": "He notes that early assignment is possible and says covered calls aren't free money: upside is capped and downside remains.",
+    "h": "If it sounds too easy...",
+    "q": "What caution does Donald give about covered calls?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec20-squeeze",
+  "series": "Special",
+  "ep": "Dec 20",
+  "title": "The Short Squeeze",
+  "order": 454,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "Buy them back at a lower price",
+     "Buy them back at a higher price",
+     "Keep them for the dividends",
+     "Never return them"
+    ],
+    "d": 1,
+    "e": "A short seller borrows shares, sells them, and hopes to buy them back cheaper before returning them.",
+    "h": "They're betting against the stock.",
+    "q": "What does a short seller hope to do after selling borrowed shares?"
+   },
+   {
+    "a": [
+     "Traders betting against the stock become buyers",
+     "Companies stop issuing shares",
+     "Exchanges halt all short selling",
+     "Long-term owners are forced to sell"
+    ],
+    "d": 1,
+    "e": "Donald opens with this idea: traders betting against the stock become the buyers.",
+    "h": "The bears switch sides.",
+    "q": "According to the episode, what happens in a short squeeze?"
+   },
+   {
+    "a": [
+     "$2,000",
+     "$200",
+     "$1,500",
+     "$3,500"
+    ],
+    "d": 1,
+    "e": "100 shares x $20 = $2,000.",
+    "h": "Shares times price.",
+    "q": "In Donald's example, 100 borrowed shares are sold at $20 each. What are the sale proceeds?"
+   },
+   {
+    "a": [
+     "$500",
+     "$1,500",
+     "$2,000",
+     "$150"
+    ],
+    "d": 2,
+    "e": "Buying back costs $1,500 against $2,000 in proceeds, a gross profit of $500.",
+    "h": "Proceeds minus the cost to buy back.",
+    "q": "The shares were shorted at $20. If the price falls to $15, what is the gross profit on 100 shares?"
+   },
+   {
+    "a": [
+     "$1,500",
+     "$3,500",
+     "$500",
+     "$2,000"
+    ],
+    "d": 2,
+    "e": "Buying back costs $3,500 against $2,000 in proceeds, a $1,500 loss before costs.",
+    "h": "Compare $3,500 with the original proceeds.",
+    "q": "The shares were shorted at $20. If the price jumps to $35, what is the loss on 100 shares before costs?"
+   },
+   {
+    "a": [
+     "Losses and margin pressure",
+     "Dividend payments from the company",
+     "A drop in trading volume",
+     "The end of the trading day"
+    ],
+    "d": 2,
+    "e": "Donald says growing losses and margin pressure may force shorts to buy back shares.",
+    "h": "It hurts, and the broker may want more collateral.",
+    "q": "As the price climbs, what may force short sellers to cover?"
+   },
+   {
+    "a": [
+     "Buy orders to cover add demand",
+     "It creates new shares",
+     "It lowers the company's debt",
+     "It removes buyers from the market"
+    ],
+    "d": 2,
+    "e": "Covering means buying, and that added demand may drive the price higher. Donald warns the move can also reverse sharply.",
+    "h": "Covering is done with buy orders.",
+    "q": "Why can short covering push the price even higher?"
+   },
+   {
+    "a": [
+     "Stock prices have no fixed ceiling",
+     "Borrowed shares can never be returned",
+     "Stocks can fall below zero",
+     "Brokers don't track short positions"
+    ],
+    "d": 2,
+    "e": "A stock can only fall to zero, but there is no fixed limit on how high it can rise.",
+    "h": "Think about how high a price can go.",
+    "q": "Why are losses on a short sale theoretically unlimited?"
+   }
+  ]
+ },
+ {
   "id": "ep-fff-dec18",
   "series": "Future Forward Friday",
   "ep": "Dec 18",
