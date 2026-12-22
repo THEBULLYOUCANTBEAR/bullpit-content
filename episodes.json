@@ -1,5 +1,217 @@
 [
  {
+  "id": "ep-sp-dec21-margin",
+  "series": "Special",
+  "ep": "Dec 21",
+  "title": "The Margin Call",
+  "order": 455,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "It's borrowed from your broker",
+     "It's a gift from the exchange",
+     "It comes from the company's dividends",
+     "It's paid by other shareholders"
+    ],
+    "d": 1,
+    "e": "Buying on margin means using your own cash and borrowing the rest from your broker.",
+    "h": "Think loan.",
+    "q": "When you buy stocks on margin, where does the rest of the money come from?"
+   },
+   {
+    "a": [
+     "$20,000",
+     "$10,000",
+     "$14,000",
+     "$30,000"
+    ],
+    "d": 1,
+    "e": "Your $10,000 plus the broker's $10,000 buys $20,000 worth of stock.",
+    "h": "Add the two together.",
+    "q": "In Donald's example, $10,000 of your cash plus $10,000 borrowed buys how much stock?"
+   },
+   {
+    "a": [
+     "$14,000",
+     "$6,000",
+     "$17,000",
+     "$10,000"
+    ],
+    "d": 2,
+    "e": "A 30% drop takes $20,000 down to $14,000.",
+    "h": "30% of $20,000 is $6,000.",
+    "q": "If that $20,000 position falls 30%, what are the holdings worth?"
+   },
+   {
+    "a": [
+     "$4,000",
+     "$14,000",
+     "$10,000",
+     "$6,000"
+    ],
+    "d": 2,
+    "e": "Equity is what's left after the loan: $14,000 minus $10,000 = $4,000.",
+    "h": "Value minus what you owe.",
+    "q": "Holdings are worth $14,000 and you still owe $10,000. What is your equity?"
+   },
+   {
+    "a": [
+     "60%",
+     "30%",
+     "15%",
+     "100%"
+    ],
+    "d": 2,
+    "e": "Your equity fell from $10,000 to $4,000, a 60% loss before costs. Leverage doubled the damage.",
+    "h": "Compare $4,000 to your original $10,000.",
+    "q": "According to the episode, a 30% drop in the stocks means what loss on your own equity?"
+   },
+   {
+    "a": [
+     "$1,600",
+     "$5,600",
+     "$4,000",
+     "$400"
+    ],
+    "d": 3,
+    "e": "40% of $14,000 is $5,600 required; $5,600 minus $4,000 leaves you $1,600 short.",
+    "h": "First find 40% of $14,000.",
+    "q": "With a hypothetical 40% maintenance requirement on $14,000 of holdings, how short is your $4,000 of equity?"
+   },
+   {
+    "a": [
+     "Demand more collateral or sell your securities",
+     "Forgive the loan",
+     "Freeze the stock price",
+     "Lower your maintenance requirement"
+    ],
+    "d": 1,
+    "e": "Donald warns your broker may demand more collateral or sell securities without warning.",
+    "h": "They want their loan protected.",
+    "q": "According to the episode, what can a broker do when you get a margin call?"
+   },
+   {
+    "a": [
+     "It magnifies both gains and losses",
+     "It only magnifies gains",
+     "It removes all risk",
+     "It caps your losses at what you invested"
+    ],
+    "d": 1,
+    "e": "Leverage magnifies gains and losses, and Donald notes you can even lose more than you invested.",
+    "h": "It cuts both ways.",
+    "q": "What is the big lesson about leverage from this episode?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec21-volatility",
+  "series": "Special",
+  "ep": "Dec 21",
+  "title": "The Volatility Viper: Volatility Crush",
+  "order": 455,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "The size of the market's expected move",
+     "The direction the stock will move",
+     "The company's dividend yield",
+     "The stock's past earnings"
+    ],
+    "d": 1,
+    "e": "Implied volatility reflects how big a move the market expects, not which way.",
+    "h": "Size, not direction.",
+    "q": "According to the episode, what does implied volatility reflect?"
+   },
+   {
+    "a": [
+     "Uncertainty pushes implied volatility higher",
+     "Companies pay options holders a bonus",
+     "Stock prices are frozen before earnings",
+     "Interest rates always jump before earnings"
+    ],
+    "d": 2,
+    "e": "Uncertainty ahead of earnings can lift implied volatility, and with it option prices.",
+    "h": "More uncertainty, bigger expected move.",
+    "q": "Why can option prices rise before earnings, all else equal?"
+   },
+   {
+    "a": [
+     "$100 stock, $100 strike",
+     "$100 stock, $102 strike",
+     "$102 stock, $100 strike",
+     "$60 stock, $25 strike"
+    ],
+    "d": 1,
+    "e": "The example uses a $100 stock and a $100 strike call with 30 days left.",
+    "h": "Starts right at the money.",
+    "q": "In Donald's example, what is the stock price and strike of the call?"
+   },
+   {
+    "a": [
+     "$6.85",
+     "$3.95",
+     "$2.00",
+     "$60.00"
+    ],
+    "d": 2,
+    "e": "The model prices the call around $6.85 per share at 60% implied volatility.",
+    "h": "The higher of the two prices.",
+    "q": "At 60% implied volatility, about what does the model price the call at per share?"
+   },
+   {
+    "a": [
+     "25%",
+     "60%",
+     "42%",
+     "2%"
+    ],
+    "d": 2,
+    "e": "Implied volatility falls from 60% to 25% once earnings are out.",
+    "h": "Less than half the starting level.",
+    "q": "After earnings the stock rises to $102 but implied volatility drops to what level?"
+   },
+   {
+    "a": [
+     "About 42%",
+     "About 2%",
+     "About 25%",
+     "It rose 2%"
+    ],
+    "d": 2,
+    "e": "The call dropped from about $6.85 to about $3.95, roughly a 42% loss despite the stock rising.",
+    "h": "Compare $3.95 with $6.85.",
+    "q": "The stock rose 2%, but about how much did the call option fall?"
+   },
+   {
+    "a": [
+     "Volatility crush",
+     "Short squeeze",
+     "Margin call",
+     "Triple witching"
+    ],
+    "d": 1,
+    "e": "That's volatility crush: falling expected volatility can outweigh a favorable stock move.",
+    "h": "Donald's viper strikes.",
+    "q": "What is the name for a drop in implied volatility that sinks an option's price?"
+   },
+   {
+    "a": [
+     "They depend on more than the stock's direction",
+     "They only depend on direction",
+     "They never change after earnings",
+     "They rise whenever the stock rises"
+    ],
+    "d": 1,
+    "e": "You can get the direction right and still lose, because option prices also depend on volatility and time.",
+    "h": "Right direction isn't enough.",
+    "q": "What is the episode's main takeaway about option prices?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec20-christmas",
   "series": "Special",
   "ep": "Dec 20",
