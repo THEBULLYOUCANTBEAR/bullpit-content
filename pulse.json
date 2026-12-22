@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-18",
- "id": "2026-12-18",
- "label": "Fri, Dec 18",
+ "asOf": "2026-12-22",
+ "id": "2026-12-21",
+ "label": "Mon, Dec 21",
  "questions": [
   {
    "a": [
-    "About 7,300",
-    "About 6,500",
-    "About 8,100",
-    "About 5,700"
+    "Just above 7,300",
+    "Just below 6,500",
+    "Above 8,000",
+    "Below 6,000"
    ],
    "d": 1,
-   "e": "The S&P 500 rose 104.73 points to 7,301.33, finishing its best three-day stretch since April 2025. It ended about 6.6% below its all-time high.",
-   "h": "It finished just above a round hundred in the low 7,000s.",
-   "q": "The S&P 500 rose about 1.5% on Friday, Dec 18, 2026, its third straight gain. Roughly where did it close?"
+   "e": "The S&P 500 rose about 0.7% to close at 7,349.16, extending its rebound from a mid-December low.",
+   "h": "It finished a little higher than Friday's close near 7,301.",
+   "q": "Where did the S&P 500 close on Monday, Dec 21, 2026?"
   },
   {
    "a": [
-    "Micron Technology",
-    "Intel",
-    "Qualcomm",
-    "Texas Instruments"
+    "Four",
+    "Two",
+    "Seven",
+    "Ten"
+   ],
+   "d": 2,
+   "e": "Dec 21 was the S&P 500's fourth straight gain, its longest winning streak since it set a record in early October.",
+   "h": "The streak began the previous Wednesday.",
+   "q": "Monday's gain gave the S&P 500 how many straight winning sessions?"
+  },
+  {
+   "a": [
+    "General Motors",
+    "Ford",
+    "Stellantis",
+    "Toyota"
    ],
    "d": 1,
-   "e": "Micron closed down 6.22% a day after reporting record quarterly revenue of $63.61 billion. Its outlook fell short of what some investors had hoped for, a reminder that guidance can matter as much as results.",
-   "h": "Its ticker is MU and it is based in Boise, Idaho.",
-   "q": "Which memory chip maker's stock fell about 6% on Dec 18, 2026, even though its quarterly results beat Wall Street estimates?"
+   "e": "GM, which moved its listing from the NYSE to Nasdaq in November, entered the Nasdaq-100 on Dec 21 and rose about 7.4%.",
+   "h": "It recently switched its stock listing to Nasdaq while keeping its ticker.",
+   "q": "Which automaker joined the Nasdaq-100 on Dec 21 and jumped about 7%, the best showing in the S&P 500 that day?"
   },
   {
    "a": [
-    "Bank of Japan",
-    "Bank of England",
-    "Swiss National Bank",
-    "Bank of Canada"
+    "Hilton Worldwide",
+    "Hyatt Hotels",
+    "Wyndham Hotels & Resorts",
+    "Choice Hotels"
    ],
    "d": 2,
-   "e": "The Bank of Japan raised its rate by a quarter point to 1.5% in a 7-2 vote. It was the bank's third increase of 2026.",
-   "h": "Its currency is the yen.",
-   "q": "Which central bank raised its policy rate to 1.5% on Dec 18, 2026, its highest level since 1995?"
+   "e": "Nasdaq's annual reconstitution, effective before the open Dec 21, added Anthropic, General Motors, Hilton, Kimberly-Clark and Medline.",
+   "h": "Ticker HLT.",
+   "q": "Which hotel company was one of the five companies added to the Nasdaq-100 on Dec 21?"
   },
   {
    "a": [
-    "5%",
-    "4%",
-    "3%",
-    "6%"
+    "Capital One",
+    "JPMorgan Chase",
+    "CarMax",
+    "Carvana"
    ],
    "d": 2,
-   "e": "The 10-year yield finished at about 4.98%. It is a key benchmark that influences mortgage rates and other borrowing costs across the economy.",
-   "h": "Count the fingers on one hand.",
-   "q": "The 10-year U.S. Treasury yield ended Dec 18, 2026 just below which round number?"
-  },
-  {
-   "a": [
-    "It rose to a 10-month high",
-    "It fell to a 10-month low",
-    "It was unchanged from November",
-    "It hit an all-time high"
-   ],
-   "d": 2,
-   "e": "The index rose to 56.4 from 51.5 in November, the highest reading in 10 months. The survey tracks how households feel about their finances and the economy.",
-   "h": "Shoppers felt better than in November, but it was no all-time record.",
-   "q": "What did the University of Michigan's final December 2026 consumer sentiment index, released Dec 18, show?"
+   "e": "Capital One agreed to acquire Cars.com for $17.00 per share in cash, a total equity value of about $993 million, and Cars.com shares surged on the news.",
+   "h": "The buyer already runs a big auto-lending business.",
+   "q": "In a deal announced Dec 21, which company agreed to buy online car marketplace Cars.com for about $993 million in cash?"
   }
  ]
 }
