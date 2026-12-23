@@ -1,5 +1,111 @@
 [
  {
+  "id": "ep-tt-dec22",
+  "series": "Taco Tuesday",
+  "ep": "Dec 22",
+  "title": "The Theta Taco",
+  "order": 456,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "How much an option's value changes as time passes, all else equal",
+     "Which direction the stock is likely to move",
+     "How much the stock's dividend changes each quarter",
+     "The broker's daily fee for holding an option"
+    ],
+    "d": 1,
+    "e": "Theta measures how an option's theoretical value changes with the passage of time, holding everything else equal.",
+    "h": "Think of the clock.",
+    "q": "According to the episode, what does theta measure?"
+   },
+   {
+    "a": [
+     "A $100 strike call on a $100 stock with 30 days left",
+     "A $90 strike call on a $100 stock with 7 days left",
+     "A $100 strike put on a $130 stock with 60 days left",
+     "A $110 strike call on a $100 stock with 1 year left"
+    ],
+    "d": 1,
+    "e": "The example uses a $100 stock and a $100 strike call with thirty days until expiration.",
+    "h": "Right at the money, about a month out.",
+    "q": "In Donald's example, what call option is Mr. Wall Street Taco looking at?"
+   },
+   {
+    "a": [
+     "$3.43 per share, or $343 per contract",
+     "$1.66 per share, or $166 per contract",
+     "$30 per share, or $3,000 per contract",
+     "$10 per share, or $1,000 per contract"
+    ],
+    "d": 2,
+    "e": "The model values the at-the-money call at about $3.43 per share, which is $343 for one standard 100-share contract, all time value.",
+    "h": "The higher of the episode's two prices.",
+    "q": "At 30% implied volatility with 30 days left, about what does the model value the call at?"
+   },
+   {
+    "a": [
+     "About $1.66 per share",
+     "About $3.43 per share",
+     "About $7.00 per share",
+     "Exactly $0"
+    ],
+    "d": 2,
+    "e": "Even with no change in price or volatility, the model value drops to about $1.66 per share with a week left.",
+    "h": "Less than half of the starting value.",
+    "q": "With 7 days left, stock still at $100 and volatility unchanged, what is the call worth?"
+   },
+   {
+    "a": [
+     "About $177, nearly 52%",
+     "About $17, nearly 5%",
+     "About $343, all of it",
+     "Nothing, since the stock didn't move"
+    ],
+    "d": 2,
+    "e": "Going from $343 to about $166 per contract is roughly $177 less, nearly 52%, purely from time decay.",
+    "h": "A little more than half.",
+    "q": "How much value did the contract lose, even though the stock didn't move a penny?"
+   },
+   {
+    "a": [
+     "It generally accelerates as expiration approaches",
+     "It is a fixed charge that never changes",
+     "It stops completely in the final week",
+     "It only happens when the stock falls"
+    ],
+    "d": 2,
+    "e": "Theta isn't a fixed daily charge; for at-the-money options, decay generally speeds up near expiration.",
+    "h": "The vulture circles faster near the end.",
+    "q": "According to the episode, how does time decay behave for an at-the-money option?"
+   },
+   {
+    "a": [
+     "It has zero intrinsic value and the $343 premium is lost before costs",
+     "It is worth double the premium paid",
+     "It automatically converts into 100 shares for free",
+     "It keeps its full $343 of time value"
+    ],
+    "d": 1,
+    "e": "At expiration an at-the-money call has no intrinsic value, so the entire $343 premium is lost before costs.",
+    "h": "No time left, no intrinsic value.",
+    "q": "If the stock finishes at exactly $100 at expiration, what happens to the $100 call?"
+   },
+   {
+    "a": [
+     "They face their own risks; theta alone never guarantees a profit",
+     "Theta guarantees them a profit every day",
+     "They can ignore price and volatility completely",
+     "Selling options removes all market risk"
+    ],
+    "d": 2,
+    "e": "Price and volatility can offset time decay, so sellers face their own risks and theta alone never guarantees a profit.",
+    "h": "The bear checks the clock and more.",
+    "q": "What's the episode's takeaway for option sellers who collect time decay?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec21-margin",
   "series": "Special",
   "ep": "Dec 21",
