@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-22",
- "id": "2026-12-21",
- "label": "Mon, Dec 21",
+ "asOf": "2026-12-23",
+ "id": "2026-12-22",
+ "label": "Tue, Dec 22",
  "questions": [
   {
    "a": [
-    "Just above 7,300",
-    "Just below 6,500",
-    "Above 8,000",
-    "Below 6,000"
+    "Nasdaq Composite (down about 1.1%)",
+    "Dow Jones Industrial Average",
+    "S&P 500",
+    "None of them; all three rose"
    ],
    "d": 1,
-   "e": "The S&P 500 rose about 0.7% to close at 7,349.16, extending its rebound from a mid-December low.",
-   "h": "It finished a little higher than Friday's close near 7,301.",
-   "q": "Where did the S&P 500 close on Monday, Dec 21, 2026?"
+   "e": "The tech-heavy Nasdaq fell about 1.1% as chip stocks slid, while the S&P 500 lost about 0.4% and the Dow dipped less than 0.1%. The S&P 500's loss ended a four-day winning streak.",
+   "h": "Think about which index is packed with tech and chip stocks.",
+   "q": "On Tuesday, Dec 22, 2026, which major U.S. stock index posted the biggest percentage drop?"
   },
   {
    "a": [
-    "Four",
-    "Two",
-    "Seven",
-    "Ten"
-   ],
-   "d": 2,
-   "e": "Dec 21 was the S&P 500's fourth straight gain, its longest winning streak since it set a record in early October.",
-   "h": "The streak began the previous Wednesday.",
-   "q": "Monday's gain gave the S&P 500 how many straight winning sessions?"
-  },
-  {
-   "a": [
-    "General Motors",
-    "Ford",
-    "Stellantis",
-    "Toyota"
+    "Congress approved a bill to keep the most advanced U.S. chips out of China",
+    "The Fed announced an emergency rate cut",
+    "A new tariff on imported cars took effect",
+    "The SEC banned trading in chip stocks"
    ],
    "d": 1,
-   "e": "GM, which moved its listing from the NYSE to Nasdaq in November, entered the Nasdaq-100 on Dec 21 and rose about 7.4%.",
-   "h": "It recently switched its stock listing to Nasdaq while keeping its ticker.",
-   "q": "Which automaker joined the Nasdaq-100 on Dec 21 and jumped about 7%, the best showing in the S&P 500 that day?"
+   "e": "The House passed a bill tightening export limits on advanced U.S. chips to China after the Senate had already approved it, sending chipmakers like Nvidia, AMD and Broadcom lower.",
+   "h": "It involves exports to a major trading partner in Asia.",
+   "q": "What news out of Washington pushed semiconductor stocks lower on Dec 22?"
   },
   {
    "a": [
-    "Hilton Worldwide",
-    "Hyatt Hotels",
-    "Wyndham Hotels & Resorts",
-    "Choice Hotels"
+    "AA-",
+    "AAA",
+    "BBB",
+    "B+"
    ],
    "d": 2,
-   "e": "Nasdaq's annual reconstitution, effective before the open Dec 21, added Anthropic, General Motors, Hilton, Kimberly-Clark and Medline.",
-   "h": "Ticker HLT.",
-   "q": "Which hotel company was one of the five companies added to the Nasdaq-100 on Dec 21?"
+   "e": "S&P lowered Nvidia from AA to AA-, citing management oversight and governance concerns. AA- is still a very strong investment-grade rating. Nvidia shares fell about 4.6% that day.",
+   "h": "One notch below AA.",
+   "q": "S&P Global Ratings cut Nvidia's long-term credit rating by one notch on Dec 22. What is the new rating?"
   },
   {
    "a": [
-    "Capital One",
-    "JPMorgan Chase",
-    "CarMax",
-    "Carvana"
+    "About 92",
+    "About 112",
+    "About 72",
+    "About 132"
+   ],
+   "d": 1,
+   "e": "The index fell 10.2 points to 92.2 from 102.4 in November, nearly reversing November's jump. Weaker views of the job market and business conditions led the decline.",
+   "h": "It slipped from just above 100 to the low 90s.",
+   "q": "The Conference Board's Consumer Confidence Index, released Dec 22, fell about 10 points in December. Roughly where did it land?"
+  },
+  {
+   "a": [
+    "About 5%",
+    "About 3%",
+    "About 7%",
+    "About 1%"
    ],
    "d": 2,
-   "e": "Capital One agreed to acquire Cars.com for $17.00 per share in cash, a total equity value of about $993 million, and Cars.com shares surged on the news.",
-   "h": "The buyer already runs a big auto-lending business.",
-   "q": "In a deal announced Dec 21, which company agreed to buy online car marketplace Cars.com for about $993 million in cash?"
+   "e": "The 10-year yield edged down to about 5.01% from 5.02%, staying near the 5% mark. Higher yields raise borrowing costs and can weigh on stock valuations.",
+   "h": "A nice round number right at the midpoint of 0 and 10.",
+   "q": "On Dec 22, the 10-year U.S. Treasury yield held near what level?"
   }
  ]
 }
