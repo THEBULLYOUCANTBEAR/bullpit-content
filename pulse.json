@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-23",
- "id": "2026-12-22",
- "label": "Tue, Dec 22",
+ "asOf": "2026-12-24",
+ "id": "2026-12-23",
+ "label": "Wed, Dec 23",
  "questions": [
   {
    "a": [
-    "Nasdaq Composite (down about 1.1%)",
-    "Dow Jones Industrial Average",
-    "S&P 500",
-    "None of them; all three rose"
+    "50,000",
+    "40,000",
+    "60,000",
+    "45,000"
    ],
    "d": 1,
-   "e": "The tech-heavy Nasdaq fell about 1.1% as chip stocks slid, while the S&P 500 lost about 0.4% and the Dow dipped less than 0.1%. The S&P 500's loss ended a four-day winning streak.",
-   "h": "Think about which index is packed with tech and chip stocks.",
-   "q": "On Tuesday, Dec 22, 2026, which major U.S. stock index posted the biggest percentage drop?"
+   "e": "The Dow rose about 325 points (0.65%) to close near 50,106, its first close above 50,000 since early December. The S&P 500 gained 0.82% and the Nasdaq led with a 1.14% gain as chip stocks rebounded.",
+   "h": "A big, round number with four zeros.",
+   "q": "On Wednesday, Dec 23, 2026, the Dow Jones Industrial Average closed back above which round-number milestone?"
   },
   {
    "a": [
-    "Congress approved a bill to keep the most advanced U.S. chips out of China",
-    "The Fed announced an emergency rate cut",
-    "A new tariff on imported cars took effect",
-    "The SEC banned trading in chip stocks"
-   ],
-   "d": 1,
-   "e": "The House passed a bill tightening export limits on advanced U.S. chips to China after the Senate had already approved it, sending chipmakers like Nvidia, AMD and Broadcom lower.",
-   "h": "It involves exports to a major trading partner in Asia.",
-   "q": "What news out of Washington pushed semiconductor stocks lower on Dec 22?"
-  },
-  {
-   "a": [
-    "AA-",
-    "AAA",
-    "BBB",
-    "B+"
+    "3.4%",
+    "2.0%",
+    "1.4%",
+    "5.4%"
    ],
    "d": 2,
-   "e": "S&P lowered Nvidia from AA to AA-, citing management oversight and governance concerns. AA- is still a very strong investment-grade rating. Nvidia shares fell about 4.6% that day.",
-   "h": "One notch below AA.",
-   "q": "S&P Global Ratings cut Nvidia's long-term credit rating by one notch on Dec 22. What is the new rating?"
+   "e": "Core PCE, the Fed's preferred inflation gauge, rose 3.4% year over year, a bit above the 3.3% economists expected. Headline PCE rose 3.8%. Both remain well above the Fed's 2% target.",
+   "h": "Well above the Fed's 2% goal, but below 4%.",
+   "q": "The BEA reported on Dec 23 that core PCE prices (excluding food and energy) rose how much from a year earlier in November?"
   },
   {
    "a": [
-    "About 92",
-    "About 112",
-    "About 72",
-    "About 132"
+    "181,000, unchanged from the prior week",
+    "281,000, up sharply",
+    "381,000, the highest in years",
+    "81,000, a record low"
    ],
    "d": 1,
-   "e": "The index fell 10.2 points to 92.2 from 102.4 in November, nearly reversing November's jump. Weaker views of the job market and business conditions led the decline.",
-   "h": "It slipped from just above 100 to the low 90s.",
-   "q": "The Conference Board's Consumer Confidence Index, released Dec 22, fell about 10 points in December. Roughly where did it land?"
+   "e": "The Labor Department said seasonally adjusted initial claims held at 181,000, below the roughly 190,000 economists expected. Low claims mean few layoffs, though cyberattacks on some state systems clouded the data.",
+   "h": "Same number as the week before.",
+   "q": "Weekly initial jobless claims, released Dec 23, came in at what level for the week ended Dec 19?"
   },
   {
    "a": [
-    "About 5%",
-    "About 3%",
-    "About 7%",
-    "About 1%"
+    "Lowest since September 2022",
+    "Highest since 2006",
+    "An all-time record high",
+    "Unchanged from October"
    ],
    "d": 2,
-   "e": "The 10-year yield edged down to about 5.01% from 5.02%, staying near the 5% mark. Higher yields raise borrowing costs and can weigh on stock valuations.",
-   "h": "A nice round number right at the midpoint of 0 and 10.",
-   "q": "On Dec 22, the 10-year U.S. Treasury yield held near what level?"
+   "e": "Sales fell 11.1% from October and about 26% from a year earlier, the slowest pace in over four years, as mortgage rates above 7% weighed on affordability.",
+   "h": "Think slump, not boom.",
+   "q": "The Census Bureau said Dec 23 that new single-family home sales in November ran at an annual pace of about 562,000. How did that compare?"
+  },
+  {
+   "a": [
+    "Open, but closing early at 1:00 p.m. ET",
+    "Closed all day",
+    "Normal hours until 4:00 p.m. ET",
+    "Open only in the afternoon"
+   ],
+   "d": 1,
+   "e": "The NYSE and Nasdaq close early at 1:00 p.m. ET on Christmas Eve and are closed all day on Christmas, Friday, Dec 25. The bond market is recommended to close at 2:00 p.m. ET.",
+   "h": "A shortened holiday session.",
+   "q": "What are U.S. stock market hours on Thursday, Dec 24, 2026 (Christmas Eve)?"
   }
  ]
 }

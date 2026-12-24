@@ -1,16 +1,16 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "q": {
   "a": [
-   "About 34 years",
-   "About 5 years",
-   "About 12 years",
-   "About 50 years"
+   "Restaurant Brands International",
+   "Yum! Brands",
+   "Inspire Brands",
+   "The Wendy's Company"
   ],
-  "c": "H",
+  "c": "O",
   "d": 2,
-  "e": "The Nikkei finally topped its bubble-era record in February 2024, a striking example of how long a market can take to recover.",
-  "h": "Longer than most investing careers.",
-  "q": "Japan's Nikkei 225 peaked in December 1989. About how long did it take to close above that peak again?"
+  "e": "RBI was formed in 2014 when Burger King bought Canada's Tim Hortons. It later added Popeyes and Firehouse Subs.",
+  "h": "Its parent is based in Canada.",
+  "q": "Burger King is owned by which company?"
  }
 }
