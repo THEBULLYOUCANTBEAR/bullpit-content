@@ -1,5 +1,217 @@
 [
  {
+  "id": "ep-wsw-dec23",
+  "series": "Wall Street Wednesday",
+  "ep": "Dec 23",
+  "title": "Does Santa Always Deliver? The Santa Claus Rally",
+  "order": 457,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "The last five trading days of December and the first two of January",
+     "Every trading day in December",
+     "The two weeks before Christmas",
+     "The first seven trading days of January"
+    ],
+    "d": 1,
+    "e": "The Santa Claus Rally isn't all of December. It's the final five trading days of the year plus the first two of the new year.",
+    "h": "It straddles New Year's.",
+    "q": "As defined in the episode, which trading days make up the Santa Claus Rally window?"
+   },
+   {
+    "a": [
+     "Seven",
+     "Five",
+     "Ten",
+     "Twelve"
+    ],
+    "d": 1,
+    "e": "Five sessions at the end of December plus two in early January makes seven.",
+    "h": "Five plus two.",
+    "q": "How many trading sessions are in the Santa Claus Rally window?"
+   },
+   {
+    "a": [
+     "The Stock Traders' Almanac",
+     "The Wall Street Journal",
+     "Barron's Weekly",
+     "The Federal Reserve Bulletin"
+    ],
+    "d": 1,
+    "e": "Yale Hirsch introduced the pattern in his Stock Traders' Almanac.",
+    "h": "Yale Hirsch's annual book.",
+    "q": "Which publication introduced the Santa Claus Rally?"
+   },
+   {
+    "a": [
+     "About 1.3%",
+     "About 13%",
+     "About 0.1%",
+     "About 5%"
+    ],
+    "d": 2,
+    "e": "According to the Stock Traders' Almanac, the S&P 500 has averaged a gain of roughly 1.3% over these seven sessions since 1950.",
+    "h": "A little over one percent.",
+    "q": "Since 1950, about how much has the S&P 500 averaged during the Santa Claus Rally window, per the Almanac?"
+   },
+   {
+    "a": [
+     "$130",
+     "$13",
+     "$1,300",
+     "$1.30"
+    ],
+    "d": 2,
+    "e": "1.3% of $10,000 is $130, before fees and taxes.",
+    "h": "1% would be $100.",
+    "q": "In the episode's hypothetical, a $10,000 index-linked position rises 1.3%. What's the gain before fees and taxes?"
+   },
+   {
+    "a": [
+     "All three ended negative for the S&P 500",
+     "All three set record gains",
+     "They were cancelled by market holidays",
+     "Each lasted only five days"
+    ],
+    "d": 2,
+    "e": "Despite the long-run average, the S&P 500 fell in each of the last three Santa Claus Rally windows.",
+    "h": "Santa didn't show up.",
+    "q": "What was \"the twist\" about the last three Santa Claus Rally windows?"
+   },
+   {
+    "a": [
+     "Christmas Eve through January 5",
+     "December 1 through December 31",
+     "Christmas Day through New Year's Day",
+     "December 15 through January 15"
+    ],
+    "d": 1,
+    "e": "This year's window opens on the shortened Christmas Eve session and ends January 5, with markets closed Christmas Day and New Year's Day.",
+    "h": "It starts the day before Christmas.",
+    "q": "When does this year's Santa Claus Rally window begin and end?"
+   },
+   {
+    "a": [
+     "An average isn't a promise: a calendar is not a crystal ball",
+     "December always guarantees gains",
+     "Seasonal trends can't be overwhelmed by headlines",
+     "Only bears should trade in December"
+    ],
+    "d": 1,
+    "e": "Holiday optimism and year-end positioning may help explain the pattern, but surprises can overwhelm seasonal trends.",
+    "h": "Crystal ball.",
+    "q": "What's the episode's main lesson about seasonal patterns?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec23-rebalance",
+  "series": "Special",
+  "ep": "Dec 23",
+  "title": "The Great Year-End Rebalance",
+  "order": 457,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "Market moves make its asset mix drift from the target",
+     "The broker raises the fees",
+     "Bonds automatically convert into stocks",
+     "Dividends are paid out as cash"
+    ],
+    "d": 1,
+    "e": "When one asset class outgrows the other, the portfolio drifts away from its intended mix and its risk exposure changes.",
+    "h": "Think drift.",
+    "q": "According to the episode, how can a portfolio become riskier without buying a single share?"
+   },
+   {
+    "a": [
+     "60/40",
+     "50/50",
+     "40/60",
+     "70/30"
+    ],
+    "d": 1,
+    "e": "$60,000 in stocks and $40,000 in bonds is a sixty-forty allocation.",
+    "h": "Stocks first.",
+    "q": "In the example, a $100,000 portfolio starts with $60,000 in stocks and $40,000 in bonds. What allocation is that?"
+   },
+   {
+    "a": [
+     "$75,000",
+     "$65,000",
+     "$85,000",
+     "$62,500"
+    ],
+    "d": 2,
+    "e": "$60,000 times 1.25 is $75,000, which brings the total portfolio to $115,000.",
+    "h": "A quarter of 60,000 is 15,000.",
+    "q": "If stocks rise 25% and bonds stay flat, what's the stock side worth in the example?"
+   },
+   {
+    "a": [
+     "About 65.2%",
+     "Exactly 60%",
+     "About 75%",
+     "About 52%"
+    ],
+    "d": 2,
+    "e": "$75,000 divided by $115,000 is about 65.2%, leaving bonds at about 34.8%.",
+    "h": "More than 60, less than 70.",
+    "q": "After that rally, roughly what share of the $115,000 portfolio is in stocks?"
+   },
+   {
+    "a": [
+     "$6,000",
+     "$15,000",
+     "$10,000",
+     "$4,000"
+    ],
+    "d": 2,
+    "e": "60% of $115,000 is $69,000, so moving $6,000 out of stocks leaves $69,000 in stocks and $46,000 in bonds.",
+    "h": "75,000 minus 69,000.",
+    "q": "To get back to 60/40 by selling, how much moves from stocks into bonds in the example?"
+   },
+   {
+    "a": [
+     "Directing new contributions to the underweight asset class",
+     "Borrowing on margin to buy more stocks",
+     "Waiting for stocks to fall back",
+     "Switching entirely to cash"
+    ],
+    "d": 2,
+    "e": "New money can be aimed at the underweight side; in the example, adding $10,000 to bonds alone restores sixty-forty.",
+    "h": "New money.",
+    "q": "Besides selling, what other rebalancing method does the episode describe?"
+   },
+   {
+    "a": [
+     "$10,000",
+     "$6,000",
+     "$15,000",
+     "$46,000"
+    ],
+    "d": 3,
+    "e": "Adding $10,000 to bonds makes $75,000 stocks and $50,000 bonds out of $125,000, exactly 60/40.",
+    "h": "A round five-figure number.",
+    "q": "In the example, how much new money added to bonds alone restores the 60/40 mix?"
+   },
+   {
+    "a": [
+     "It brings exposure back toward an intended plan, not predicting winners",
+     "It guarantees a profit",
+     "It protects against all losses",
+     "It means always selling your best performer for good"
+    ],
+    "d": 1,
+    "e": "Rebalancing doesn't guarantee a profit or protect against losses; it's about returning to a planned risk exposure.",
+    "h": "Plan, not prediction.",
+    "q": "What's the episode's main lesson about rebalancing?"
+   }
+  ]
+ },
+ {
   "id": "ep-tt-dec22",
   "series": "Taco Tuesday",
   "ep": "Dec 22",
