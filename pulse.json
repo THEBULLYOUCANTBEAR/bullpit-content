@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-24",
- "id": "2026-12-23",
- "label": "Wed, Dec 23",
+ "asOf": "2026-12-25",
+ "id": "2026-12-24",
+ "label": "Thu, Dec 24",
  "questions": [
   {
    "a": [
-    "50,000",
-    "40,000",
-    "60,000",
-    "45,000"
+    "7,400",
+    "6,400",
+    "8,400",
+    "5,400"
    ],
    "d": 1,
-   "e": "The Dow rose about 325 points (0.65%) to close near 50,106, its first close above 50,000 since early December. The S&P 500 gained 0.82% and the Nasdaq led with a 1.14% gain as chip stocks rebounded.",
-   "h": "A big, round number with four zeros.",
-   "q": "On Wednesday, Dec 23, 2026, the Dow Jones Industrial Average closed back above which round-number milestone?"
+   "e": "The S&P 500 rose about 0.7% to close near 7,431, its highest close since mid-November. The Dow gained about 433 points to roughly 50,539 and the Nasdaq rose about 0.6%.",
+   "h": "Think back to the 7,000s.",
+   "q": "In the shortened Christmas Eve session on Thursday, Dec 24, 2026, the S&P 500 closed above which level?"
   },
   {
    "a": [
-    "3.4%",
-    "2.0%",
-    "1.4%",
-    "5.4%"
+    "The U.S. and China agreed to extend their trade truce by six months",
+    "The Fed made an emergency rate cut",
+    "Oil prices doubled overnight",
+    "The NYSE added a weekend trading session"
+   ],
+   "d": 1,
+   "e": "Reports from Reuters and Kitco said sentiment improved after the U.S. and China agreed to extend their trade truce by six months, and megacap tech stocks led the gains.",
+   "h": "A deal between the world's two largest economies.",
+   "q": "Which headline was widely cited for lifting stocks on Dec 24, 2026?"
+  },
+  {
+   "a": [
+    "$11.00 per common unit in cash",
+    "$110 per unit in Ares stock",
+    "$1.10 per unit in cash",
+    "$50 per unit in cash and stock"
    ],
    "d": 2,
-   "e": "Core PCE, the Fed's preferred inflation gauge, rose 3.4% year over year, a bit above the 3.3% economists expected. Headline PCE rose 3.8%. Both remain well above the Fed's 2% target.",
-   "h": "Well above the Fed's 2% goal, but below 4%.",
-   "q": "The BEA reported on Dec 23 that core PCE prices (excluding food and energy) rose how much from a year earlier in November?"
+   "e": "XPLR Infrastructure and Ares announced a definitive merger agreement under which an Ares infrastructure fund will buy all publicly traded XPLR common units for $11.00 each in cash. XPLR owns a stake in about 10 GW of U.S. renewable energy assets.",
+   "h": "An all-cash offer a little above ten dollars.",
+   "q": "On Dec 24, 2026, Ares Management announced a deal to buy XPLR Infrastructure (XIFR). What is the offer?"
   },
   {
    "a": [
-    "181,000, unchanged from the prior week",
-    "281,000, up sharply",
-    "381,000, the highest in years",
-    "81,000, a record low"
-   ],
-   "d": 1,
-   "e": "The Labor Department said seasonally adjusted initial claims held at 181,000, below the roughly 190,000 economists expected. Low claims mean few layoffs, though cyberattacks on some state systems clouded the data.",
-   "h": "Same number as the week before.",
-   "q": "Weekly initial jobless claims, released Dec 23, came in at what level for the week ended Dec 19?"
-  },
-  {
-   "a": [
-    "Lowest since September 2022",
-    "Highest since 2006",
-    "An all-time record high",
-    "Unchanged from October"
+    "Just above 5%",
+    "Below 3%",
+    "Around 1%",
+    "Above 8%"
    ],
    "d": 2,
-   "e": "Sales fell 11.1% from October and about 26% from a year earlier, the slowest pace in over four years, as mortgage rates above 7% weighed on affordability.",
-   "h": "Think slump, not boom.",
-   "q": "The Census Bureau said Dec 23 that new single-family home sales in November ran at an annual pace of about 562,000. How did that compare?"
+   "e": "The 10-year yield held around 5.03%. Higher yields mean higher borrowing costs, and markets were pricing a strong chance of another Fed rate hike in January.",
+   "h": "A round number many bond watchers track closely.",
+   "q": "Heading into the Christmas holiday on Dec 24, 2026, the 10-year U.S. Treasury yield was trading around what level?"
   },
   {
    "a": [
-    "Open, but closing early at 1:00 p.m. ET",
-    "Closed all day",
-    "Normal hours until 4:00 p.m. ET",
-    "Open only in the afternoon"
+    "The last five trading days of December plus the first two of January",
+    "The entire month of December",
+    "The week of Thanksgiving",
+    "The first 30 trading days of the new year"
    ],
    "d": 1,
-   "e": "The NYSE and Nasdaq close early at 1:00 p.m. ET on Christmas Eve and are closed all day on Christmas, Friday, Dec 25. The bond market is recommended to close at 2:00 p.m. ET.",
-   "h": "A shortened holiday session.",
-   "q": "What are U.S. stock market hours on Thursday, Dec 24, 2026 (Christmas Eve)?"
+   "e": "The Santa Claus rally window covers the last five trading days of December and the first two of January, a stretch that has historically tended to be positive for stocks. This year it runs through Jan 5, 2027.",
+   "h": "It straddles New Year's Day.",
+   "q": "Dec 24, 2026 was the first day of the 'Santa Claus rally' window. What period does that term usually cover?"
   }
  ]
 }

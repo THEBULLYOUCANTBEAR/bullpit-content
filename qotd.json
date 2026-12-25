@@ -1,16 +1,16 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "q": {
   "a": [
-   "Restaurant Brands International",
-   "Yum! Brands",
-   "Inspire Brands",
-   "The Wendy's Company"
+   "A known future expense, like car repairs or holiday gifts",
+   "Paying off the oldest debt first",
+   "Speculative stock trades",
+   "Covering a job loss"
   ],
-  "c": "O",
-  "d": 2,
-  "e": "RBI was formed in 2014 when Burger King bought Canada's Tim Hortons. It later added Popeyes and Firehouse Subs.",
-  "h": "Its parent is based in Canada.",
-  "q": "Burger King is owned by which company?"
+  "c": "F",
+  "d": 1,
+  "e": "A sinking fund spreads a predictable cost over time, such as saving $50 a month for an annual $600 insurance bill, so it doesn't become a surprise.",
+  "h": "It's for expenses you can see coming.",
+  "q": "A \"sinking fund\" is money set aside regularly for..."
  }
 }
