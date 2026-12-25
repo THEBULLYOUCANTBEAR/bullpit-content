@@ -1,5 +1,323 @@
 [
  {
+  "id": "ep-sp-dec24-washsale",
+  "series": "Special",
+  "ep": "Dec 24",
+  "title": "The Wash Sale Rule",
+  "order": 458,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "Disallows a loss if substantially identical securities are bought within 30 days before or after the sale",
+     "Bans selling any stock in December",
+     "Doubles the tax deduction on a loss",
+     "Requires holding a stock for one year"
+    ],
+    "d": 1,
+    "e": "A loss can be disallowed when substantially identical securities are acquired within 30 days before or after the loss sale.",
+    "h": "30 days each way.",
+    "q": "What does the U.S. wash sale rule do, according to the episode?"
+   },
+   {
+    "a": [
+     "61 calendar days",
+     "30 trading days",
+     "60 trading days",
+     "90 calendar days"
+    ],
+    "d": 2,
+    "e": "Thirty days before, thirty days after, plus the sale date itself makes 61 calendar days.",
+    "h": "30 + 30 + 1.",
+    "q": "How long is the full wash sale window, including the sale date?"
+   },
+   {
+    "a": [
+     "Calendar days",
+     "Trading days only",
+     "Business days excluding Fridays",
+     "Settlement days"
+    ],
+    "d": 1,
+    "e": "Donald emphasizes the window is calendar days, not trading days.",
+    "h": "Weekends count.",
+    "q": "Does the wash sale window count calendar days or trading days?"
+   },
+   {
+    "a": [
+     "November 24 through January 23",
+     "December 1 through December 31",
+     "December 24 through January 24",
+     "November 1 through February 1"
+    ],
+    "d": 2,
+    "e": "Thirty days before December 24 is November 24, and thirty days after is January 23.",
+    "h": "Starts in late November.",
+    "q": "For a December 24 sale, what's the wash sale window in the episode?"
+   },
+   {
+    "a": [
+     "$2,000",
+     "$800",
+     "$200",
+     "$8,000"
+    ],
+    "d": 1,
+    "e": "$10,000 invested minus $8,000 in sale proceeds is a $2,000 loss.",
+    "h": "$20 per share times 100.",
+    "q": "In the example, 100 shares bought at $100 are sold at $80. What's the loss?"
+   },
+   {
+    "a": [
+     "$10,200",
+     "$8,200",
+     "$10,000",
+     "$6,200"
+    ],
+    "d": 2,
+    "e": "The $8,200 cost plus the $2,000 disallowed loss gives an adjusted basis of $10,200.",
+    "h": "Add the loss back.",
+    "q": "The investor rebuys 100 shares at $82. What's the adjusted basis of the replacement shares?"
+   },
+   {
+    "a": [
+     "$102",
+     "$82",
+     "$100",
+     "$80"
+    ],
+    "d": 2,
+    "e": "$10,200 divided by 100 shares is $102 per share.",
+    "h": "10,200 / 100.",
+    "q": "What's the adjusted basis per share on those replacement shares?"
+   },
+   {
+    "a": [
+     "The loss can be disallowed without increasing the IRA's basis",
+     "The loss is doubled",
+     "The IRA purchase never counts",
+     "The loss is automatically deductible right away"
+    ],
+    "d": 3,
+    "e": "An IRA or Roth IRA purchase can disallow the loss, and the disallowed loss doesn't get added to the IRA's basis.",
+    "h": "Bad news for the IRA.",
+    "q": "Per the episode, what happens if substantially identical securities are bought in an IRA within the window?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec24-santa",
+  "series": "Special",
+  "ep": "Dec 24",
+  "title": "Santa's Scoreboard: Day One of the Santa Claus Rally",
+  "order": 458,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "The last five trading sessions of the year plus the first two of January",
+     "All of December",
+     "The two weeks before Christmas",
+     "The first seven trading days of January"
+    ],
+    "d": 1,
+    "e": "Donald stresses it isn't all of December: it's the final five sessions of the year and the first two of January.",
+    "h": "It's seven sessions.",
+    "q": "According to the episode, what is the Santa Claus Rally window?"
+   },
+   {
+    "a": [
+     "Christmas Eve through January 5",
+     "December 1 through December 31",
+     "Christmas Day through New Year's Day",
+     "December 20 through January 2"
+    ],
+    "d": 1,
+    "e": "With Christmas and New Year's Day closed, the seven sessions run from Christmas Eve through January 5.",
+    "h": "It starts today.",
+    "q": "For this year, when does the Santa Claus Rally window run, per the episode?"
+   },
+   {
+    "a": [
+     "1 p.m. Eastern",
+     "4 p.m. Eastern",
+     "Noon Eastern",
+     "It stayed closed all day"
+    ],
+    "d": 1,
+    "e": "NYSE has a scheduled early close at 1 p.m. Eastern on Christmas Eve.",
+    "h": "An early close.",
+    "q": "What time did Wall Street close on Christmas Eve?"
+   },
+   {
+    "a": [
+     "About 1.3%",
+     "About 5%",
+     "About 0.1%",
+     "About 10%"
+    ],
+    "d": 2,
+    "e": "LPL found the seven-session period averaged roughly a 1.3% gain since 1950.",
+    "h": "Just over one percent.",
+    "q": "Per LPL Research, how much has the S&P 500 averaged during the Santa rally window since 1950?"
+   },
+   {
+    "a": [
+     "78% of the time",
+     "50% of the time",
+     "100% of the time",
+     "35% of the time"
+    ],
+    "d": 2,
+    "e": "LPL's research shows the index was positive in about 78% of these windows since 1950.",
+    "h": "Roughly three out of four.",
+    "q": "Since 1950, how often has the S&P 500 been positive during this seven-session window, per LPL?"
+   },
+   {
+    "a": [
+     "A historical tendency is not a guarantee",
+     "Santa always delivers a rally",
+     "December is always the best month",
+     "Stocks can't fall during the holidays"
+    ],
+    "d": 1,
+    "e": "Donald says history doesn't dictate the future: the pattern is a tendency, not a promise.",
+    "h": "Tendency vs. guarantee.",
+    "q": "What's the episode's key lesson about the Santa Claus Rally?"
+   },
+   {
+    "a": [
+     "Holiday optimism, year-end positioning and returning buyers",
+     "Higher dividends paid in December",
+     "Government purchases of stocks",
+     "Mandatory year-end buying by funds"
+    ],
+    "d": 2,
+    "e": "He lists holiday optimism, year-end positioning and returning buyers as possible explanations, not proven causes.",
+    "h": "Mood, positioning, buyers.",
+    "q": "Which did Donald offer as possible explanations for the Santa rally pattern?"
+   },
+   {
+    "a": [
+     "Interest rates, corporate earnings and economic news",
+     "Only the weather on Christmas",
+     "The number of holiday shoppers alone",
+     "Nothing: the pattern is locked in"
+    ],
+    "d": 2,
+    "e": "Donald notes rates, earnings and economic news can override the seasonal tendency: Santa doesn't control the market.",
+    "h": "Fundamentals matter.",
+    "q": "According to the episode, what can change the outcome regardless of seasonal history?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec24-liquidity",
+  "series": "Special",
+  "ep": "Dec 24",
+  "title": "The Holiday Liquidity Trap",
+  "order": 458,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "How easily you can trade without substantially moving the price",
+     "How much cash a company holds",
+     "The number of shares a company has issued",
+     "How fast a trade settles"
+    ],
+    "d": 1,
+    "e": "Liquidity describes how easily you can trade without substantially moving the price.",
+    "h": "Trade without moving it.",
+    "q": "How does the episode define liquidity?"
+   },
+   {
+    "a": [
+     "What buyers are offering to pay",
+     "What sellers are requesting",
+     "The last traded price",
+     "The day's closing price"
+    ],
+    "d": 1,
+    "e": "The bid is what buyers offer; the ask is what sellers request.",
+    "h": "Buyers bid.",
+    "q": "In a quote, what is the bid?"
+   },
+   {
+    "a": [
+     "$0.20",
+     "$0.10",
+     "$1.00",
+     "$2.00"
+    ],
+    "d": 1,
+    "e": "$100.10 minus $99.90 is a 20-cent spread.",
+    "h": "Ask minus bid.",
+    "q": "With a best bid of $99.90 and best ask of $100.10, what's the spread?"
+   },
+   {
+    "a": [
+     "Five times",
+     "Two times",
+     "Ten times",
+     "Twenty times"
+    ],
+    "d": 1,
+    "e": "A $1 spread is five times the original 20-cent spread.",
+    "h": "1.00 / 0.20.",
+    "q": "When the spread widens to $1 ($99.50 bid, $100.50 ask), how many times wider is it than $0.20?"
+   },
+   {
+    "a": [
+     "$50,700",
+     "$50,250",
+     "$51,000",
+     "$50,000"
+    ],
+    "d": 2,
+    "e": "100 at $100.50, 150 at $101 and 250 at $102 add up to $50,700.",
+    "h": "10,050 + 15,150 + 25,500.",
+    "q": "In the hypothetical order book, what's the total cost of the 500-share market buy?"
+   },
+   {
+    "a": [
+     "$101.40",
+     "$100.50",
+     "$102.00",
+     "$101.00"
+    ],
+    "d": 2,
+    "e": "$50,700 divided by 500 shares is $101.40 per share.",
+    "h": "Total divided by 500.",
+    "q": "What's the average price paid for those 500 shares?"
+   },
+   {
+    "a": [
+     "$450",
+     "$700",
+     "$250",
+     "$50"
+    ],
+    "d": 2,
+    "e": "Filling all 500 at $100.50 would cost $50,250, so the order cost $450 more.",
+    "h": "50,700 minus 50,250.",
+    "q": "How much more did the market order cost than filling every share at the initial ask?"
+   },
+   {
+    "a": [
+     "Caps the execution price, but some or all of the order might not fill",
+     "Guarantees the whole order fills at $100.50",
+     "Fills instantly at the best bid",
+     "Removes all execution risk"
+    ],
+    "d": 2,
+    "e": "A limit caps the price if filled, but in a thin book some or all of the order may not execute.",
+    "h": "Price control, fill risk.",
+    "q": "Per the episode, what does a buy limit order at $100.50 do?"
+   }
+  ]
+ },
+ {
   "id": "ep-wsw-dec23",
   "series": "Wall Street Wednesday",
   "ep": "Dec 23",
