@@ -1,16 +1,16 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "q": {
   "a": [
-   "A known future expense, like car repairs or holiday gifts",
-   "Paying off the oldest debt first",
-   "Speculative stock trades",
-   "Covering a job loss"
+   "Michael Keaton",
+   "Tom Hanks",
+   "Kevin Costner",
+   "Bill Murray"
   ],
-  "c": "F",
-  "d": 1,
-  "e": "A sinking fund spreads a predictable cost over time, such as saving $50 a month for an annual $600 insurance bill, so it doesn't become a surprise.",
-  "h": "It's for expenses you can see coming.",
-  "q": "A \"sinking fund\" is money set aside regularly for..."
+  "c": "V",
+  "d": 2,
+  "e": "Kroc turned McDonald's into a real estate business too, owning the land under many restaurants and collecting rent from franchisees.",
+  "h": "He also played Batman in 1989.",
+  "q": "In \"The Founder\" (2016), who plays McDonald's businessman Ray Kroc?"
  }
 }

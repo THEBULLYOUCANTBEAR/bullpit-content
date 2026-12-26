@@ -1,127 +1,127 @@
 {
- "asOf": "2026-12-18",
- "id": "2026-W51",
- "label": "Week of Dec 14, 2026",
+ "asOf": "2026-12-25",
+ "id": "2026-W52",
+ "label": "Week of Dec 21, 2026",
  "questions": [
   {
    "a": [
-    "Rose about 3%",
-    "Fell about 3%",
-    "Rose about 10%",
-    "Finished exactly unchanged"
+    "Rose about 1.8%",
+    "Fell about 1.8%",
+    "Rose about 8%",
+    "Fell about 8%"
    ],
    "d": 1,
-   "e": "The index closed Friday at about 7,301, up from about 7,066 a week earlier, snapping a two-week losing streak. It was still more than 6% below its October record.",
-   "h": "It bounced back from the prior week's loss.",
-   "q": "How did the S&P 500 do for the week ending Friday, Dec 18?"
+   "e": "The index closed Thursday near 7,431, its second straight weekly gain and its highest close in more than a month. It was still about 5% below its October record.",
+   "h": "A second winning week in a row.",
+   "q": "How did the S&P 500 do in the holiday-shortened week that ended on Christmas Eve, Thursday, Dec 24?"
   },
   {
    "a": [
-    "About 5.5%",
-    "About 0.5%",
-    "About 15%",
-    "It fell about 5.5%"
+    "The Dow Jones Industrial Average",
+    "The Nasdaq Composite",
+    "The S&P 500",
+    "All three gained exactly the same amount"
    ],
    "d": 2,
-   "e": "Technology stocks led a sharp late-week rebound, so the Nasdaq beat both the S&P 500 (about 3.3%) and the Dow (about 1.2%). It closed Friday near 24,888.",
-   "h": "It beat the S&P 500's weekly gain.",
-   "q": "The tech-heavy Nasdaq Composite was down for the week as of Tuesday. Roughly how much did it gain for the full week ending Dec 18?"
+   "e": "The Dow rose about 1.9% and closed above 50,500, while the S&P 500 gained about 1.8% and the tech-heavy Nasdaq about 1.2%. Tech did not lead this week, unlike the week before.",
+   "h": "The oldest of the three, made up of 30 stocks.",
+   "q": "Which major U.S. stock index had the biggest gain for the week ending Dec 24?"
   },
   {
    "a": [
-    "April 2025",
-    "March 2020",
-    "October 2008",
-    "January 2026"
+    "1:00 p.m. Eastern",
+    "4:00 p.m. Eastern, as usual",
+    "9:30 a.m. Eastern",
+    "It did not open at all"
+   ],
+   "d": 1,
+   "e": "U.S. stock markets close early on Christmas Eve and stay shut on Christmas Day. Holiday sessions usually have light trading volume, which can make price moves less meaningful.",
+   "h": "Three hours earlier than normal.",
+   "q": "At what time did the New York Stock Exchange close on Thursday, Dec 24?"
+  },
+  {
+   "a": [
+    "4.3%",
+    "1.3%",
+    "It shrank 0.5%",
+    "7.3%"
+   ],
+   "d": 2,
+   "e": "The figure was unchanged from the second estimate and up from 2.2% in the second quarter. Investment, consumer spending and government spending drove the gain.",
+   "h": "Roughly double the second quarter's pace.",
+   "q": "In its third estimate released Dec 23, how fast did the Bureau of Economic Analysis say the U.S. economy (real GDP) grew in the third quarter of 2026, at an annual rate?"
+  },
+  {
+   "a": [
+    "3.4%",
+    "2.0%",
+    "5.4%",
+    "1.4%"
+   ],
+   "d": 2,
+   "e": "That was the highest annual core rate since 2023, well above the Fed's 2% goal. Headline PCE inflation was 3.8%.",
+   "h": "Highest in about three years, and well above the Fed's target.",
+   "q": "The November PCE report, the Fed's preferred inflation gauge, came out Dec 23. How much did core PCE prices (excluding food and energy) rise from a year earlier?"
+  },
+  {
+   "a": [
+    "About 5%",
+    "About 2%",
+    "About 8%",
+    "About 3.5%"
    ],
    "d": 3,
-   "e": "Big multi-day jumps often follow sharp sell-offs, as this one did. A three-day run this strong had not happened in about 20 months.",
-   "h": "Think back to the tariff turmoil of early last year.",
-   "q": "From Wednesday through Friday, the S&P 500 rose about 5.9%. That was its biggest three-day gain since when?"
+   "e": "Yields near 5% reflect expectations that the Fed may raise rates again. Higher yields raise borrowing costs for mortgages and businesses and can weigh on stock valuations.",
+   "h": "A big round number that worries home buyers.",
+   "q": "After the Dec 23 inflation data, the 10-year U.S. Treasury yield ended the week at roughly what level?"
   },
   {
    "a": [
-    "About 146%",
-    "About 15%",
-    "About 46%",
-    "It fell about 14%"
-   ],
-   "d": 2,
-   "e": "Cloud infrastructure revenue reached about $10 billion, driven by demand for AI computing capacity. Oracle shares rose about 10% the next day.",
-   "h": "More than doubled.",
-   "q": "Oracle reported quarterly results on Monday, Dec 14. By about how much did its cloud infrastructure revenue grow from a year earlier?"
-  },
-  {
-   "a": [
-    "More than four times as large",
-    "About 10% higher",
-    "About the same",
-    "About 30% lower"
-   ],
-   "d": 2,
-   "e": "Prices for memory chips used in AI data centers have soared. Even so, Micron shares fell about 5% after hours because some investors had hoped for an even stronger forecast.",
-   "h": "Think multiples, not percentages.",
-   "q": "Micron reported record quarterly revenue of about $63.6 billion on Dec 17. How did that compare with a year earlier?"
-  },
-  {
-   "a": [
-    "Greater China",
-    "North America",
-    "Europe, Middle East and Africa",
-    "Asia Pacific and Latin America"
-   ],
-   "d": 2,
-   "e": "Sales fell in all four of Nike's regions, but China has been its biggest trouble spot for several quarters.",
-   "h": "The world's second-largest economy.",
-   "q": "Nike reported second-quarter revenue down 11% on Dec 17. Which region had the steepest sales drop, about 29%?"
-  },
-  {
-   "a": [
-    "Virtually unchanged",
-    "Jumped about 3%",
-    "Fell about 3%",
-    "Jumped about 10%"
+    "Six months, to July 10",
+    "Two weeks",
+    "Five years",
+    "It was cancelled, not extended"
    ],
    "d": 1,
-   "e": "Sales held at about $748.7 billion. Cheaper gasoline lowered spending at gas stations, while spending in most other categories rose.",
-   "h": "Flat.",
-   "q": "According to the Census Bureau report released Wednesday, Dec 16, how did U.S. retail sales change from October to November?"
+   "e": "The extension pushed the deadline from January 10 to July 10. Stocks rose on the news, though tensions remain over new U.S. limits on AI chip sales to China.",
+   "h": "Half a year.",
+   "q": "On Dec 23, the U.S. and China agreed to extend their trade truce, which caps tariffs and keeps critical minerals flowing. For how long?"
   },
   {
    "a": [
-    "2.75%",
-    "4.25%",
-    "0.75%",
-    "5.50%"
+    "Fell about 10 points to 92.2",
+    "Rose about 10 points to a record high",
+    "Was unchanged at 102.4",
+    "Fell to 50, its lowest ever"
    ],
    "d": 2,
-   "e": "It was the ECB's third rate hike of 2026, a week after the Fed raised U.S. rates. Like the Fed, the ECB is trying to bring down inflation driven partly by high energy costs.",
-   "h": "Between 2% and 3%.",
-   "q": "On Thursday, Dec 17, the European Central Bank raised its deposit rate by a quarter point. What is the new rate?"
+   "e": "It nearly reversed November's jump. The Conference Board pointed to stock market losses, higher interest rates, stubborn inflation and worries about jobs.",
+   "h": "It dropped back below 100.",
+   "q": "The Conference Board's Consumer Confidence Index, released Dec 22, did what in December?"
   },
   {
    "a": [
-    "Anthropic",
-    "CoreWeave",
-    "Nvidia",
-    "Microsoft"
+    "Ares Management",
+    "Blackstone",
+    "BlackRock",
+    "KKR"
+   ],
+   "d": 3,
+   "e": "The offer was about a 100% premium to the prior price, which is why the units jumped so much. The deal is expected to close in the second quarter of 2027.",
+   "h": "Named after the Greek god of war.",
+   "q": "On Dec 24, clean energy company XPLR Infrastructure agreed to be bought for $11 per unit in cash, and its units nearly doubled. Which firm is buying it?"
+  },
+  {
+   "a": [
+    "Fell, to $1.07 from $1.55",
+    "Rose, to $1.55 from $1.07",
+    "Were exactly unchanged",
+    "Doubled to more than $3"
    ],
    "d": 2,
-   "e": "Nasdaq added it under a fast-entry rule for large new listings, so funds that track the index must buy its shares. AI cloud provider CoreWeave is leaving the index in the same reshuffle.",
-   "h": "It makes the Claude chatbot.",
-   "q": "Which AI company, which went public in November, joins the Nasdaq-100 index before the market opens on Monday, Dec 21?"
-  },
-  {
-   "a": [
-    "The PCE price index (personal income and outlays)",
-    "The Consumer Price Index (CPI)",
-    "The monthly jobs report",
-    "The Producer Price Index (PPI)"
-   ],
-   "d": 1,
-   "e": "The Bureau of Economic Analysis report covers November spending and prices. It is one of the last big data releases of 2026, and U.S. markets close on Friday, Dec 25 for Christmas.",
-   "h": "Its initials are P-C-E.",
-   "q": "Which inflation report, the Federal Reserve's preferred gauge, is scheduled for release on Wednesday, Dec 23?"
+   "e": "Higher mortgage rates have made homes harder to afford, and KB Home delivered 17% fewer homes for the full year. Builders are a window into how interest rates affect the housing market.",
+   "h": "Housing has felt the pinch of high rates.",
+   "q": "Homebuilder KB Home reported fourth-quarter results on Dec 22. How did its earnings per share compare with a year earlier?"
   }
  ]
 }
