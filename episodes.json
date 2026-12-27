@@ -1,5 +1,323 @@
 [
  {
+  "id": "ep-sp-dec26-pricetag",
+  "series": "Special",
+  "ep": "Dec 26",
+  "title": "The Price Tag Trap",
+  "order": 460,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "Share price times shares outstanding",
+     "Share price times annual earnings",
+     "Revenue minus debt",
+     "Share price divided by shares outstanding"
+    ],
+    "d": 1,
+    "e": "Multiplying price per share by shares outstanding gives the market value of the company's equity.",
+    "h": "Price times shares.",
+    "q": "How do you calculate market capitalization, per the episode?"
+   },
+   {
+    "a": [
+     "$5 billion",
+     "$500 million",
+     "$1 billion",
+     "$50 billion"
+    ],
+    "d": 1,
+    "e": "$5 times 1 billion shares equals $5 billion.",
+    "h": "5 × 1,000,000,000.",
+    "q": "Company A trades at $5 with 1 billion shares outstanding. What's its market cap?"
+   },
+   {
+    "a": [
+     "$1 billion",
+     "$500 million",
+     "$10 billion",
+     "$2.5 billion"
+    ],
+    "d": 2,
+    "e": "$500 times 2 million shares equals $1 billion.",
+    "h": "500 × 2,000,000.",
+    "q": "Company B trades at $500 with 2 million shares outstanding. What's its market cap?"
+   },
+   {
+    "a": [
+     "Five times larger",
+     "One hundred times smaller",
+     "Exactly the same",
+     "Half as large"
+    ],
+    "d": 2,
+    "e": "$5 billion versus $1 billion: the cheaper share price belongs to the company worth five times more.",
+    "h": "5 billion vs. 1 billion.",
+    "q": "In the example, how does the $5 stock's equity value compare to the $500 stock's?"
+   },
+   {
+    "a": [
+     "Cutting into more slices changes the slice size, not the size of the pizza",
+     "Bigger pizzas always cost more per slice",
+     "Fewer slices make the pizza more valuable",
+     "Pizza prices track the stock market"
+    ],
+    "d": 1,
+    "e": "Same pizza, more pieces: share count changes the price of a slice, not the value of the whole.",
+    "h": "Same pie, more slices.",
+    "q": "What does Donald's pizza analogy illustrate?"
+   },
+   {
+    "a": [
+     "Doubles the share count and halves the theoretical share price, leaving market cap unchanged",
+     "Doubles the company's market cap",
+     "Halves the share count and doubles the price",
+     "Pays shareholders a cash dividend"
+    ],
+    "d": 1,
+    "e": "A 2-for-1 split doubles the shares and halves the price, so market cap stays the same.",
+    "h": "More slices, same pizza.",
+    "q": "What does a two-for-one stock split do, all else equal?"
+   },
+   {
+    "a": [
+     "No, earnings, cash flow, growth expectations, and debt add context",
+     "Yes, a lower market cap always means undervalued",
+     "Yes, a higher share price means overvalued",
+     "No, only the share price matters"
+    ],
+    "d": 2,
+    "e": "Donald says market cap alone doesn't settle valuation; fundamentals put it in context.",
+    "h": "Look beyond size.",
+    "q": "Does market cap alone tell you whether a stock is undervalued or overvalued?"
+   },
+   {
+    "a": [
+     "Assuming a lower share price means a smaller or cheaper company",
+     "Paying sales tax on stock purchases",
+     "Buying stocks only on sale days",
+     "Ignoring stock splits on tax forms"
+    ],
+    "d": 1,
+    "e": "A share price is the price of one slice, not the value of the whole pie.",
+    "h": "One slice vs. the whole pie.",
+    "q": "What is the 'price tag trap'?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec26-earnings",
+  "series": "Special",
+  "ep": "Dec 26",
+  "title": "The Earnings Paradox",
+  "order": 460,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "20%",
+     "12%",
+     "2%",
+     "120%"
+    ],
+    "d": 1,
+    "e": "$0.20 above a $1.00 estimate is a 20% earnings beat.",
+    "h": "0.20 ÷ 1.00.",
+    "q": "In the example, analysts expect $1.00 EPS and the company reports $1.20. How big is the beat?"
+   },
+   {
+    "a": [
+     "Earnings per share",
+     "Equity per stock",
+     "Expected price spread",
+     "Earnings price score"
+    ],
+    "d": 1,
+    "e": "EPS is earnings per share, the profit attributed to each share.",
+    "h": "Per share.",
+    "q": "What does EPS stand for?"
+   },
+   {
+    "a": [
+     "12%",
+     "20%",
+     "8%",
+     "88%"
+    ],
+    "d": 1,
+    "e": "A $12 drop on a $100 stock is a 12% decline.",
+    "h": "12 ÷ 100.",
+    "q": "The stock goes from $100 to $88 after the report. What's the decline?"
+   },
+   {
+    "a": [
+     "No, the two percentages aren't mechanically linked",
+     "Yes, a beat always subtracts from the price",
+     "Yes, the drop is always 60% of the beat",
+     "Only in December"
+    ],
+    "d": 2,
+    "e": "Donald stresses the earnings beat and the price move are not mechanically connected.",
+    "h": "Two separate numbers.",
+    "q": "Are the 20% beat and 12% drop mechanically linked, per Donald?"
+   },
+   {
+    "a": [
+     "20% below",
+     "30% below",
+     "12% below",
+     "50% below"
+    ],
+    "d": 2,
+    "e": "$1.20 is $0.30 short of $1.50, which is 20% below expectations.",
+    "h": "0.30 ÷ 1.50.",
+    "q": "Next quarter, analysts expected $1.50 EPS but management projects $1.20. How far below expectations is that?"
+   },
+   {
+    "a": [
+     "Expectations about future earnings and cash flows",
+     "Only last quarter's headline result",
+     "The company's office size",
+     "The number of analysts covering it"
+    ],
+    "d": 1,
+    "e": "Prices are forward-looking, reflecting expected future earnings and cash flows, not just today's headline.",
+    "h": "Look ahead.",
+    "q": "According to the episode, what do stock prices reflect?"
+   },
+   {
+    "a": [
+     "The company's stock ticker symbol",
+     "The reported results",
+     "The difference from expectations",
+     "What management says about the road ahead"
+    ],
+    "d": 2,
+    "e": "The three keys are reported results, the gap versus expectations, and management's outlook.",
+    "h": "Results, expectations, outlook.",
+    "q": "Which is NOT one of Donald's three keys to the disconnect?"
+   },
+   {
+    "a": [
+     "Results already priced in, crowded positioning, sentiment, and interest rates",
+     "Only the CEO's salary",
+     "The weather on report day",
+     "The company's logo color"
+    ],
+    "d": 2,
+    "e": "Donald lists a bigger-than-published 'whisper' expectation, priced-in results, positioning, sentiment and rates.",
+    "h": "Expectations and positioning.",
+    "q": "Besides guidance, what else can drive the reaction, per the episode?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec26-gap",
+  "series": "Special",
+  "ep": "Dec 26",
+  "title": "The Weekend Gap",
+  "order": 460,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "The stock opens below the last regular session close",
+     "The stock closes below its opening price",
+     "The stock trades sideways all day",
+     "The stock's volume falls below average"
+    ],
+    "d": 1,
+    "e": "A gap down happens when the opening price lands below the prior regular-session close, with no gradual slide in between.",
+    "h": "Compare the open to the prior close.",
+    "q": "In the episode, what is a 'gap down'?"
+   },
+   {
+    "a": [
+     "1:00 p.m. Eastern",
+     "4:00 p.m. Eastern",
+     "Noon Eastern",
+     "2:30 p.m. Eastern"
+    ],
+    "d": 1,
+    "e": "The NYSE and Nasdaq closed early at 1:00 p.m. ET on Christmas Eve, then stayed closed until Monday.",
+    "h": "Three hours early.",
+    "q": "What time did Wall Street close its regular session on Christmas Eve, per the episode?"
+   },
+   {
+    "a": [
+     "News, global events, and futures or extended-hours trading can move prices while the regular session is closed",
+     "Exchanges reset every stock to a random price",
+     "Brokers set the opening price themselves",
+     "The opening price always matches the prior close"
+    ],
+    "d": 1,
+    "e": "Companies release news, events unfold, and futures and extended-hours markets react before the opening bell.",
+    "h": "What happens between sessions?",
+    "q": "Why can a stock's opening price differ from the prior close, according to Donald?"
+   },
+   {
+    "a": [
+     "$1,500",
+     "$850",
+     "$150",
+     "$8,500"
+    ],
+    "d": 1,
+    "e": "$10,000 falls to $8,500, a $1,500 unrealized loss.",
+    "h": "$15 times 100 shares.",
+    "q": "In the example, 100 shares close at $100 and open at $85. What's the unrealized loss?"
+   },
+   {
+    "a": [
+     "A market order",
+     "A limit order at $95",
+     "A canceled order",
+     "A guaranteed fill at $95"
+    ],
+    "d": 2,
+    "e": "A triggered sell stop becomes a market order, so it executes at the next available price.",
+    "h": "Trigger, then market.",
+    "q": "When a sell stop at $95 is triggered, what does it become?"
+   },
+   {
+    "a": [
+     "Around $85 or another price entirely, not necessarily $95",
+     "Exactly $95, guaranteed",
+     "At $100, the prior close",
+     "It can never execute after a gap"
+    ],
+    "d": 2,
+    "e": "A stop price is a trigger, not a guaranteed fill, so the execution can be far below the stop.",
+    "h": "A trigger, not a promise.",
+    "q": "If the stock gaps from $100 to $85, where might that $95 stop order execute?"
+   },
+   {
+    "a": [
+     "It sets a minimum selling price, but you may not get filled if the price drops below the limit",
+     "It guarantees both price and execution",
+     "It always fills at the opening price",
+     "It removes all gap risk"
+    ],
+    "d": 2,
+    "e": "A stop-limit protects your minimum price but can leave you holding the shares if the market moves past the limit.",
+    "h": "Price control vs. getting filled.",
+    "q": "What's the trade-off of a stop-limit order, per the episode?"
+   },
+   {
+    "a": [
+     "Reveals how the market is pricing it",
+     "Creates the news",
+     "Erases the news",
+     "Delays the news until Tuesday"
+    ],
+    "d": 1,
+    "e": "The opening bell doesn't create the news; it reveals how buyers and sellers are pricing it.",
+    "h": "It reveals, it doesn't create.",
+    "q": "What does Donald say the opening bell does with the news?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec24-washsale",
   "series": "Special",
   "ep": "Dec 24",
