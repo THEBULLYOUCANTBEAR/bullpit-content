@@ -1,16 +1,16 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "q": {
   "a": [
-   "Michael Keaton",
-   "Tom Hanks",
-   "Kevin Costner",
-   "Bill Murray"
+   "Share price",
+   "Market cap",
+   "Revenue",
+   "Number of employees"
   ],
-  "c": "V",
+  "c": "M",
   "d": 2,
-  "e": "Kroc turned McDonald's into a real estate business too, owning the land under many restaurants and collecting rent from franchisees.",
-  "h": "He also played Batman in 1989.",
-  "q": "In \"The Founder\" (2016), who plays McDonald's businessman Ray Kroc?"
+  "e": "The Dow is price-weighted, so a $500 stock moves it more than a $50 stock regardless of company size.",
+  "h": "An unusual, old-fashioned method.",
+  "q": "The Dow Jones Industrial Average is weighted by..."
  }
 }
