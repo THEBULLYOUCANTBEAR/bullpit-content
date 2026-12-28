@@ -1,5 +1,217 @@
 [
  {
+  "id": "ep-sp-dec27-treasury",
+  "series": "Special",
+  "ep": "Dec 27",
+  "title": "Who Buys America's Debt? Inside the Treasury Auction",
+  "order": 461,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "2-year, 5-year and 7-year notes",
+     "10-year, 20-year and 30-year bonds",
+     "13-week, 26-week and 52-week bills",
+     "3-year, 10-year and 30-year securities"
+    ],
+    "d": 1,
+    "e": "Treasury scheduled $69B in 2-year and $70B in 5-year notes on Dec 28, and $44B in 7-year notes on Dec 29.",
+    "h": "All under ten years.",
+    "q": "Which three Treasury notes were set for auction on Dec 28–29, per the episode?"
+   },
+   {
+    "a": [
+     "Gross issuance, not net new borrowing",
+     "The entire annual federal deficit",
+     "Net new borrowing only",
+     "Interest owed on the national debt"
+    ],
+    "d": 2,
+    "e": "Donald notes the total is gross issuance; much of it can replace maturing debt rather than add new borrowing.",
+    "h": "Not 'net new.'",
+    "q": "The roughly $183 billion in these auctions is described as what kind of figure?"
+   },
+   {
+    "a": [
+     "They accept the auction yield and are filled first",
+     "They set the highest accepted yield",
+     "They are filled only if competitive bids fall short",
+     "They pay a fixed yield chosen by the bidder"
+    ],
+    "d": 1,
+    "e": "Noncompetitive bidders accept whatever yield the auction sets, and Treasury fills eligible ones first.",
+    "h": "They don't name a yield.",
+    "q": "In a Treasury auction, how are noncompetitive bids handled?"
+   },
+   {
+    "a": [
+     "From lowest yield to highest until filled",
+     "From highest yield to lowest",
+     "In the order the bids arrived",
+     "Randomly by lottery"
+    ],
+    "d": 2,
+    "e": "Competitive bids are accepted from the lowest yield upward until the offering is filled.",
+    "h": "Cheapest borrowing cost first.",
+    "q": "After noncompetitive bids, in what order does Treasury accept competitive bids?"
+   },
+   {
+    "a": [
+     "The same price, tied to the highest accepted yield",
+     "Each pays the price matching their own bid",
+     "A price set by the Federal Reserve",
+     "The previous auction's price"
+    ],
+    "d": 2,
+    "e": "Successful bidders all pay the single auction price corresponding to the highest accepted yield.",
+    "h": "One price for everyone.",
+    "q": "What price do successful bidders pay, according to the episode?"
+   },
+   {
+    "a": [
+     "2.5",
+     "1.75",
+     "3.0",
+     "0.4"
+    ],
+    "d": 1,
+    "e": "Bid-to-cover is bids divided by amount awarded: 175 ÷ 70 = 2.5.",
+    "h": "Divide bids by awarded.",
+    "q": "In the hypothetical, $175 billion in bids for $70 billion awarded gives what bid-to-cover ratio?"
+   },
+   {
+    "a": [
+     "3 basis points",
+     "0.3 basis points",
+     "30 basis points",
+     "83 basis points"
+    ],
+    "d": 2,
+    "e": "4.83% minus 4.80% is 0.03 percentage point, or a 3-basis-point tail.",
+    "h": "Subtract, then convert to basis points.",
+    "q": "If the when-issued yield is 4.80% and the high auction yield is 4.83%, what's the tail?"
+   },
+   {
+    "a": [
+     "Weaker-than-expected demand",
+     "Guaranteed lower yields ahead",
+     "That the auction was canceled",
+     "Stronger-than-expected demand"
+    ],
+    "d": 2,
+    "e": "A tail, where the auction clears above the pre-auction yield, can signal weaker-than-expected demand.",
+    "h": "Buyers needed a higher yield.",
+    "q": "According to the episode, what can a tail at a Treasury auction signal?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec27-fed",
+  "series": "Special",
+  "ep": "Dec 27",
+  "title": "Inside the Fed's Black Box",
+  "order": 461,
+  "cat": "E",
+  "questions": [
+   {
+    "a": [
+     "The Federal Open Market Committee (FOMC)",
+     "The Financial Stability Oversight Council",
+     "The Senate Banking Committee",
+     "The Treasury Borrowing Advisory Committee"
+    ],
+    "d": 1,
+    "e": "Donald places the FOMC at the center of the Fed's black box; it sets the federal funds target range.",
+    "h": "Four letters, starts with F.",
+    "q": "Which Federal Reserve committee sits at the center of U.S. monetary policy decisions, according to the episode?"
+   },
+   {
+    "a": [
+     "Maximum employment and stable prices",
+     "Balanced budgets and low taxes",
+     "A strong dollar and high stock prices",
+     "Low mortgage rates and rising home values"
+    ],
+    "d": 1,
+    "e": "The dual mandate is maximum employment and stable prices.",
+    "h": "Jobs and inflation.",
+    "q": "The Fed's 'dual mandate' refers to which two goals?"
+   },
+   {
+    "a": [
+     "3.75%–4%",
+     "3.5%–3.75%",
+     "4.25%–4.5%",
+     "3%–3.25%"
+    ],
+    "d": 1,
+    "e": "Cutting 0.25 percentage point from both ends of 4%–4.25% gives 3.75%–4%.",
+    "h": "Subtract 0.25 from each end.",
+    "q": "In the episode's hypothetical, a quarter-point cut from a 4%–4.25% target range moves it to what?"
+   },
+   {
+    "a": [
+     "25",
+     "2.5",
+     "250",
+     "0.25"
+    ],
+    "d": 1,
+    "e": "One basis point is 0.01 percentage point, so a quarter point is 25 basis points.",
+    "h": "100 basis points = 1%.",
+    "q": "A quarter of a percentage point equals how many basis points?"
+   },
+   {
+    "a": [
+     "The interest paid on reserve balances",
+     "Setting the 30-year mortgage rate directly",
+     "Changing federal income tax rates",
+     "Issuing new Treasury notes"
+    ],
+    "d": 2,
+    "e": "Donald cites the interest the Fed pays on reserve balances as a tool for steering the overnight rate into the range.",
+    "h": "What banks earn on money parked at the Fed.",
+    "q": "Which tool does the episode name as helping keep the overnight federal funds rate within its target range?"
+   },
+   {
+    "a": [
+     "No, they also depend on their own market factors",
+     "Yes, the Fed sets mortgage rates directly",
+     "Yes, but only for adjustable-rate loans",
+     "No, mortgage rates never respond to policy"
+    ],
+    "d": 2,
+    "e": "The Fed doesn't directly set every borrowing rate; mortgage rates and other costs also reflect their own market factors.",
+    "h": "The Fed doesn't set every rate in America.",
+    "q": "According to the episode, do mortgage rates simply move one-for-one with the Fed's policy rate?"
+   },
+   {
+    "a": [
+     "Investors may have expected more easing",
+     "Rate cuts always cause stocks to fall",
+     "The Fed keeps its decisions secret",
+     "Cuts automatically raise inflation the same day"
+    ],
+    "d": 2,
+    "e": "Markets trade on expectations, so a cut smaller than anticipated can disappoint.",
+    "h": "Markets trade on expectations.",
+    "q": "Why can a Fed rate cut still disappoint markets, according to the episode?"
+   },
+   {
+    "a": [
+     "They help shape expectations but aren't promises",
+     "They are binding commitments for future rates",
+     "They are never released to the public",
+     "They replace the FOMC's policy statement"
+    ],
+    "d": 2,
+    "e": "The statement, press conference and projections shape expectations, but Donald stresses projections aren't promises.",
+    "h": "\"Projections aren't ___.\"",
+    "q": "What does the episode say about the Fed's economic projections?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec26-pricetag",
   "series": "Special",
   "ep": "Dec 26",
