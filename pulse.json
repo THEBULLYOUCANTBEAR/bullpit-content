@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-25",
+ "asOf": "2026-12-24",
  "id": "2026-12-24",
  "label": "Thu, Dec 24",
  "questions": [
   {
    "a": [
-    "7,400",
-    "6,400",
-    "8,400",
-    "5,400"
+    "Above 50,500",
+    "Below 48,000",
+    "Below 45,000",
+    "Above 55,000"
    ],
    "d": 1,
-   "e": "The S&P 500 rose about 0.7% to close near 7,431, its highest close since mid-November. The Dow gained about 433 points to roughly 50,539 and the Nasdaq rose about 0.6%.",
-   "h": "Think back to the 7,000s.",
-   "q": "In the shortened Christmas Eve session on Thursday, Dec 24, 2026, the S&P 500 closed above which level?"
+   "e": "The Dow rose about 433 points, or 0.86%, to finish near 50,539 in a holiday-shortened session.",
+   "h": "It stayed above a big round-number milestone it first cleared the day before.",
+   "q": "In the shortened Christmas Eve session on Dec 24, 2026, where did the Dow Jones Industrial Average close?"
+  },
+  {
+   "a": [
+    "About 0.7%",
+    "About 3%",
+    "It fell about 1%",
+    "About 5%"
+   ],
+   "d": 1,
+   "e": "The S&P 500 rose roughly 0.7% to close just above 7,430, its highest close since mid-November.",
+   "h": "A modest gain in thin holiday trading.",
+   "q": "About how much did the S&P 500 gain on Dec 24, 2026?"
   },
   {
    "a": [
     "The U.S. and China agreed to extend their trade truce by six months",
-    "The Fed made an emergency rate cut",
-    "Oil prices doubled overnight",
-    "The NYSE added a weekend trading session"
+    "The U.S. and China ended all trade talks",
+    "Canada left the USMCA trade agreement",
+    "The EU banned all U.S. imports"
    ],
    "d": 1,
-   "e": "Reports from Reuters and Kitco said sentiment improved after the U.S. and China agreed to extend their trade truce by six months, and megacap tech stocks led the gains.",
-   "h": "A deal between the world's two largest economies.",
-   "q": "Which headline was widely cited for lifting stocks on Dec 24, 2026?"
+   "e": "U.S. officials announced a six-month extension of the U.S.-China trade truce, which eased tariff uncertainty for investors.",
+   "h": "It involves the world's two largest economies.",
+   "q": "Which trade news helped lift stocks heading into Christmas Eve 2026?"
   },
   {
    "a": [
-    "$11.00 per common unit in cash",
-    "$110 per unit in Ares stock",
-    "$1.10 per unit in cash",
-    "$50 per unit in cash and stock"
+    "25,000",
+    "30,000",
+    "35,000",
+    "20,000 but below 21,000"
    ],
    "d": 2,
-   "e": "XPLR Infrastructure and Ares announced a definitive merger agreement under which an Ares infrastructure fund will buy all publicly traded XPLR common units for $11.00 each in cash. XPLR owns a stake in about 10 GW of U.S. renewable energy assets.",
-   "h": "An all-cash offer a little above ten dollars.",
-   "q": "On Dec 24, 2026, Ares Management announced a deal to buy XPLR Infrastructure (XIFR). What is the offer?"
-  },
-  {
-   "a": [
-    "Just above 5%",
-    "Below 3%",
-    "Around 1%",
-    "Above 8%"
-   ],
-   "d": 2,
-   "e": "The 10-year yield held around 5.03%. Higher yields mean higher borrowing costs, and markets were pricing a strong chance of another Fed rate hike in January.",
-   "h": "A round number many bond watchers track closely.",
-   "q": "Heading into the Christmas holiday on Dec 24, 2026, the 10-year U.S. Treasury yield was trading around what level?"
+   "e": "The Nasdaq Composite added about 0.6% (158 points) to close near 25,187.",
+   "h": "Think a quarter of 100,000.",
+   "q": "On Dec 24, 2026, the Nasdaq Composite closed above which level?"
   },
   {
    "a": [
     "The last five trading days of December plus the first two of January",
-    "The entire month of December",
-    "The week of Thanksgiving",
-    "The first 30 trading days of the new year"
+    "Every trading day in December",
+    "Thanksgiving through New Year's Day",
+    "The first two weeks of January"
    ],
-   "d": 1,
-   "e": "The Santa Claus rally window covers the last five trading days of December and the first two of January, a stretch that has historically tended to be positive for stocks. This year it runs through Jan 5, 2027.",
-   "h": "It straddles New Year's Day.",
-   "q": "Dec 24, 2026 was the first day of the 'Santa Claus rally' window. What period does that term usually cover?"
+   "d": 2,
+   "e": "As tracked by the Stock Trader's Almanac, the Santa Claus rally window spans the final five trading sessions of the year and the first two of the new year; this year it runs through Jan 5, 2027.",
+   "h": "It straddles New Year's: five days before, two after.",
+   "q": "Dec 24, 2026 kicked off the 'Santa Claus rally' window. What period does that seasonal pattern cover?"
   }
  ]
 }

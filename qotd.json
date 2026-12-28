@@ -1,16 +1,16 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "q": {
   "a": [
-   "Share price",
-   "Market cap",
-   "Revenue",
-   "Number of employees"
+   "The dot-com boom",
+   "The 1987 crash",
+   "The rise of index funds",
+   "The 2008 housing bubble"
   ],
-  "c": "M",
-  "d": 2,
-  "e": "The Dow is price-weighted, so a $500 stock moves it more than a $50 stock regardless of company size.",
-  "h": "An unusual, old-fashioned method.",
-  "q": "The Dow Jones Industrial Average is weighted by..."
+  "c": "H",
+  "d": 1,
+  "e": "The web browser maker's shares soared on day one despite little profit, showing investors' appetite for internet stocks in the late 1990s.",
+  "h": "Netscape made a web browser.",
+  "q": "Netscape's August 1995 IPO is often credited with kicking off..."
  }
 }
