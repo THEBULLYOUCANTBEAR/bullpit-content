@@ -1,16 +1,16 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "q": {
   "a": [
-   "The dot-com boom",
-   "The 1987 crash",
-   "The rise of index funds",
-   "The 2008 housing bubble"
+   "Citigroup",
+   "JPMorgan Chase",
+   "Bank of America",
+   "Wells Fargo"
   ],
-  "c": "H",
+  "c": "W",
   "d": 1,
-  "e": "The web browser maker's shares soared on day one despite little profit, showing investors' appetite for internet stocks in the late 1990s.",
-  "h": "Netscape made a web browser.",
-  "q": "Netscape's August 1995 IPO is often credited with kicking off..."
+  "e": "Fraser took over as CEO on March 1, 2021. The bank's stock trades under the single-letter ticker C.",
+  "h": "Its ticker is just one letter.",
+  "q": "In 2021, Jane Fraser became the first woman to lead a major U.S. bank. Which bank?"
  }
 }
