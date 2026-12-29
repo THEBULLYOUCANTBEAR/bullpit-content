@@ -1,5 +1,323 @@
 [
  {
+  "id": "ep-sp-dec28-trade",
+  "series": "Special",
+  "ep": "Dec 28",
+  "title": "Follow the Cargo: The $13 Billion Trade Gap Jump",
+  "order": 462,
+  "cat": "E",
+  "questions": [
+   {
+    "a": [
+     "$162.7 billion",
+     "$149.7 billion",
+     "$120.3 billion",
+     "$210.9 billion"
+    ],
+    "d": 1,
+    "e": "The Census Bureau's advance estimate put November's goods deficit at $162.7 billion.",
+    "h": "A record high.",
+    "q": "What was the advance U.S. goods trade deficit for November reported on December 28?"
+   },
+   {
+    "a": [
+     "Subtract exports from imports",
+     "Add exports and imports",
+     "Subtract imports from GDP",
+     "Divide imports by exports"
+    ],
+    "d": 1,
+    "e": "Imports of $373.6B minus exports of $210.9B gives the $162.7B deficit.",
+    "h": "Bought minus sold.",
+    "q": "How do you calculate the goods deficit, per the episode?"
+   },
+   {
+    "a": [
+     "Imports rose $6.5B and exports fell $6.6B",
+     "Both rose",
+     "Imports fell and exports rose",
+     "Both fell by $13B"
+    ],
+    "d": 2,
+    "e": "Both moves widened the gap, adding about $13 billion to the deficit.",
+    "h": "Both pushed the same way.",
+    "q": "What happened to imports and exports in November?"
+   },
+   {
+    "a": [
+     "$13 billion",
+     "$1.3 billion",
+     "$50 billion",
+     "$130 billion"
+    ],
+    "d": 1,
+    "e": "The gap went from $149.7B in October to $162.7B in November.",
+    "h": "From the episode's opening line.",
+    "q": "Roughly how much did the goods deficit widen from October to November?"
+   },
+   {
+    "a": [
+     "Services, like software and travel",
+     "All imports from Canada",
+     "Seasonal adjustment",
+     "Exports of food"
+    ],
+    "d": 2,
+    "e": "The advance report covers goods only, and it can be revised.",
+    "h": "Not physical cargo.",
+    "q": "What does this advance figure leave out?"
+   },
+   {
+    "a": [
+     "Changes in prices and the timing of shipments",
+     "Only changes in tariffs",
+     "Only weather",
+     "Nothing else; it measures volume only"
+    ],
+    "d": 2,
+    "e": "Price changes and shipment timing can move the numbers along with actual volume.",
+    "h": "Not just how much.",
+    "q": "Besides volume, what can still show up in the seasonally adjusted data?"
+   },
+   {
+    "a": [
+     "GDP measures production inside the United States",
+     "Imports are never counted in spending",
+     "Imports are taxed at 100%",
+     "Consumption excludes imported goods"
+    ],
+    "d": 3,
+    "e": "Spending shows up in consumption, then the import is subtracted, because it wasn't produced domestically.",
+    "h": "Where was it made?",
+    "q": "In the $100 imported item example, why do the GDP entries cancel?"
+   },
+   {
+    "a": [
+     "Stronger imports, weaker exports, or both",
+     "Only stronger exports",
+     "Only a stronger dollar",
+     "Only higher services spending"
+    ],
+    "d": 1,
+    "e": "Donald notes November had both: imports up and exports down.",
+    "h": "Two sides of the ledger.",
+    "q": "What does the episode say a wider trade gap can come from?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec28-oil",
+  "series": "Special",
+  "ep": "Dec 28",
+  "title": "Headline vs. Barrels: Why Oil's Cuba Spike Faded",
+  "order": 462,
+  "cat": "R",
+  "questions": [
+   {
+    "a": [
+     "A brief spike fully reversed, and both benchmarks traded lower",
+     "Prices surged and kept climbing all day",
+     "Prices were unchanged all session",
+     "Only WTI moved; Brent was closed"
+    ],
+    "d": 1,
+    "e": "Oil jumped briefly, then by late morning both Brent and WTI were lower on the day.",
+    "h": "Up, then given back.",
+    "q": "What happened to oil prices after the U.S. strikes on Cuba on December 28?"
+   },
+   {
+    "a": [
+     "$89.73",
+     "$99.73",
+     "$79.56",
+     "$85.10"
+    ],
+    "d": 2,
+    "e": "Reuters put Brent at $89.73 a barrel at 11:30 a.m., down on the day.",
+    "h": "Just under $90.",
+    "q": "Per Reuters as cited in the episode, where was Brent at 11:30 a.m. Eastern?"
+   },
+   {
+    "a": [
+     "How many barrels could actually be affected",
+     "Which politician made the announcement",
+     "How many news stories mention oil",
+     "Whether stocks opened higher"
+    ],
+    "d": 1,
+    "e": "Supply impact depends on how much oil is actually at risk; Cuba is not a major supplier.",
+    "h": "Count the barrels.",
+    "q": "What key question does the episode say to ask after a geopolitical headline?"
+   },
+   {
+    "a": [
+     "They act as a buffer when shipments run late",
+     "They set the daily futures price by law",
+     "They only matter for natural gas",
+     "They guarantee prices can't rise"
+    ],
+    "d": 1,
+    "e": "Available stocks can cover some demand during delays; tight inventories make disruptions hit harder.",
+    "h": "A cushion.",
+    "q": "What role do inventories play, according to the episode?"
+   },
+   {
+    "a": [
+     "It can have a bigger effect, with less oil to draw on",
+     "It has no effect at all",
+     "It always lowers prices",
+     "It only affects next year's contracts"
+    ],
+    "d": 2,
+    "e": "With a thin buffer, delayed or lost barrels matter more.",
+    "h": "Smaller cushion.",
+    "q": "If inventories are already tight, how might the same disruption affect prices?"
+   },
+   {
+    "a": [
+     "Extra price traders may pay when they fear a future supply squeeze",
+     "A tax on oil from conflict zones",
+     "An insurance fee paid by tanker owners only",
+     "A fixed surcharge set by OPEC"
+    ],
+    "d": 2,
+    "e": "It can build before any barrels are lost and fade if the risk looks contained.",
+    "h": "Paying up for fear.",
+    "q": "What is a geopolitical risk premium?"
+   },
+   {
+    "a": [
+     "Tighter immediate supply",
+     "A guaranteed long-term price drop",
+     "Weak demand right now",
+     "Rising interest rates"
+    ],
+    "d": 3,
+    "e": "Near contracts gaining on later ones can signal tight supply now; confirm with shipment and inventory data.",
+    "h": "Now vs. later.",
+    "q": "If the near-delivery contract rises relative to a later one, what can that point to?"
+   },
+   {
+    "a": [
+     "Export flows, shipping routes and inventories",
+     "Social media trending topics",
+     "Celebrity endorsements",
+     "Last year's holiday sales"
+    ],
+    "d": 1,
+    "e": "Proof that barrels are actually delayed or lost explains whether a spike fades or becomes a longer move.",
+    "h": "Follow the physical oil.",
+    "q": "What evidence does the episode say to look for after the headline?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec28-compounding",
+  "series": "Special",
+  "ep": "Dec 28",
+  "title": "The Compounding Time Machine",
+  "order": 462,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "$700",
+     "$70",
+     "$1,000",
+     "$749"
+    ],
+    "d": 1,
+    "e": "7% of $10,000 is $700, which is added to the balance for year two.",
+    "h": "Seven percent of ten thousand.",
+    "q": "In the episode's time machine, how much does $10,000 earn in year one at an assumed 7% return?"
+   },
+   {
+    "a": [
+     "7% applies to the new $10,700 balance, including year one's gains",
+     "The rate rises to 7.5% in year two",
+     "An extra $49 deposit is added",
+     "Fees are refunded in year two"
+    ],
+    "d": 2,
+    "e": "Reinvested gains earn returns too; the extra $49 came from the first year's $700.",
+    "h": "Gains earning gains.",
+    "q": "Why does year two earn $749 instead of $700?"
+   },
+   {
+    "a": [
+     "Steady 7% return, reinvest every gain, zero additional deposits",
+     "10% return, withdraw gains, monthly deposits",
+     "7% return, spend gains, yearly deposits",
+     "Variable returns, no reinvesting, one extra deposit"
+    ],
+    "d": 1,
+    "e": "Donald sets a steady 7% annual return, reinvests every gain and adds no new money.",
+    "h": "No new money added.",
+    "q": "Which three assumptions does the time machine use?"
+   },
+   {
+    "a": [
+     "Nearly $150,000",
+     "About $38,000",
+     "About $76,000",
+     "Nearly $280,000"
+    ],
+    "d": 2,
+    "e": "At 7% compounded for 40 years, $10,000 grows to about $149,700.",
+    "h": "Close to fifteen times the start.",
+    "q": "Under the episode's assumptions, roughly what does $10,000 grow to after 40 years?"
+   },
+   {
+    "a": [
+     "Over seven times larger, about $73,600 vs. about $9,700",
+     "About the same each decade",
+     "Twice as large",
+     "Smaller, because returns slow over time"
+    ],
+    "d": 2,
+    "e": "Same rate, same 10 years, but 7% had a much bigger balance to work on by decade four.",
+    "h": "Bigger balance, bigger gains.",
+    "q": "How did growth in the fourth decade compare with the first decade?"
+   },
+   {
+    "a": [
+     "Nearly twice as much",
+     "About 10% more",
+     "Exactly the same",
+     "About five times as much"
+    ],
+    "d": 1,
+    "e": "The one extra decade of compounding roughly doubles the ending balance under the episode's assumptions.",
+    "h": "One extra decade.",
+    "q": "Two investors each put in $10,000, one at 25 and one at 35. At 65, the earlier starter has about how much more?"
+   },
+   {
+    "a": [
+     "25%",
+     "20%",
+     "15%",
+     "40%"
+    ],
+    "d": 2,
+    "e": "$20 is 25% of the smaller $80 balance, so recovery takes a bigger percentage than the loss.",
+    "h": "Divide 20 by 80.",
+    "q": "After a 20% loss takes $100 down to $80, what gain is needed to get back to $100?"
+   },
+   {
+    "a": [
+     "Fees, taxes and inflation",
+     "Only the starting amount",
+     "The day of the week you invest",
+     "The number of accounts you hold"
+    ],
+    "d": 1,
+    "e": "Donald reminds listeners that fees, taxes and inflation reduce real results, and actual returns vary.",
+    "h": "Three costs that nibble away.",
+    "q": "Besides losses, what does the episode say also affects what you keep and what it can buy?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec27-treasury",
   "series": "Special",
   "ep": "Dec 27",
