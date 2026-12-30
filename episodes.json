@@ -1,5 +1,217 @@
 [
  {
+  "id": "ep-sp-dec29-buyback",
+  "series": "Special",
+  "ep": "Dec 29",
+  "title": "The Buyback Machine: When EPS Rises Without More Profit",
+  "order": 463,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "$1.00",
+     "$10.00",
+     "$0.10",
+     "$1 billion"
+    ],
+    "d": 1,
+    "e": "EPS is net income divided by shares outstanding: $1B / 1B shares = $1.",
+    "h": "Profit divided by shares.",
+    "q": "A company earns $1 billion with 1 billion shares outstanding. What is its earnings per share?"
+   },
+   {
+    "a": [
+     "Gives the company room to buy up to that amount; it may spend less",
+     "Requires the company to spend the full $1 billion immediately",
+     "Pays $1 billion in dividends to shareholders",
+     "Issues $1 billion of new shares"
+    ],
+    "d": 2,
+    "e": "An authorization sets a ceiling. The example simply assumes the company spends the full amount.",
+    "h": "Permission, not an obligation.",
+    "q": "According to the episode, what does a board authorizing a $1 billion buyback actually do?"
+   },
+   {
+    "a": [
+     "$1 billion",
+     "$100 million",
+     "$10 billion",
+     "$10 million"
+    ],
+    "d": 1,
+    "e": "100 million shares × $10 = $1 billion.",
+    "h": "Shares times price.",
+    "q": "In the example, the company buys back 100 million shares at $10 each. How much does that cost?"
+   },
+   {
+    "a": [
+     "It rises to about $1.11",
+     "It stays at $1.00",
+     "It falls to about $0.90",
+     "It rises to $2.00"
+    ],
+    "d": 2,
+    "e": "$1B / 900M shares ≈ $1.11. EPS rose without another dollar of profit.",
+    "h": "Same profit, fewer slices.",
+    "q": "If net income stays flat at $1 billion and 900 million shares remain, what happens to EPS?"
+   },
+   {
+    "a": [
+     "EPS can rise from a smaller share count even when total profit is flat",
+     "Buybacks always mean a company is growing",
+     "Higher EPS always means higher profit",
+     "Buybacks increase a company's revenue"
+    ],
+    "d": 1,
+    "e": "A shrinking share count can lift per-share earnings purely through the math.",
+    "h": "Open the buyback machine.",
+    "q": "What's the main point of the episode's opening question?"
+   },
+   {
+    "a": [
+     "Paying down debt or funding a new project",
+     "Only paying executive bonuses",
+     "Nothing; cash can only buy back stock",
+     "Raising the share count"
+    ],
+    "d": 2,
+    "e": "Whether a buyback makes sense depends on the price paid and those alternatives.",
+    "h": "Opportunity cost.",
+    "q": "Per the episode, what other uses could the buyback cash have had?"
+   },
+   {
+    "a": [
+     "Whether the net share count actually fell",
+     "Whether the CEO owns more shares",
+     "Only the buyback authorization amount",
+     "The dividend yield"
+    ],
+    "d": 2,
+    "e": "New shares issued can offset repurchases, shrinking the EPS boost.",
+    "h": "Bought back minus handed out.",
+    "q": "If a company also issues lots of new shares as compensation, what should you check?"
+   },
+   {
+    "a": [
+     "Total profit and the share count",
+     "Stock price and trading volume",
+     "Revenue and dividend yield",
+     "The P/E ratio and analyst ratings"
+    ],
+    "d": 1,
+    "e": "Together they show how much of the change came from the business versus the math.",
+    "h": "Numerator and denominator.",
+    "q": "When you see an EPS headline, what does Donald say to look at together?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec29-yield",
+  "series": "Special",
+  "ep": "Dec 29",
+  "title": "When the Yield Doubles: Dividend Yield vs. Total Return",
+  "order": 463,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "4%",
+     "40%",
+     "0.4%",
+     "25%"
+    ],
+    "d": 1,
+    "e": "Yield is the annual dividend divided by the share price: $4 / $100 = 4%.",
+    "h": "Dividend divided by price.",
+    "q": "A $100 stock pays a $4 annual dividend. What is its dividend yield?"
+   },
+   {
+    "a": [
+     "It rises to 8%",
+     "It falls to 2%",
+     "It stays at 4%",
+     "It rises to 50%"
+    ],
+    "d": 1,
+    "e": "$4 / $50 = 8%. The yield doubled even though the cash payout didn't change.",
+    "h": "Same dividend, half the price.",
+    "q": "If that stock falls to $50 and the $4 payout stays the same, what happens to the yield?"
+   },
+   {
+    "a": [
+     "The share price fell; the cash payout stayed the same",
+     "The company doubled its dividend",
+     "The company issued new shares",
+     "Taxes on dividends dropped"
+    ],
+    "d": 2,
+    "e": "The bigger percentage came entirely from a lower share price, not more cash to shareholders.",
+    "h": "The bear wants to see the price.",
+    "q": "According to the episode, what actually changed when the yield jumped from 4% to 8%?"
+   },
+   {
+    "a": [
+     "4%",
+     "8%",
+     "2%",
+     "6%"
+    ],
+    "d": 1,
+    "e": "$2 / $50 = 4%, so the 8% yield drops right back to 4%.",
+    "h": "Half the payout at the same price.",
+    "q": "With the stock at $50, the company cuts its annual dividend from $4 to $2. What is the new yield?"
+   },
+   {
+    "a": [
+     "It adjusts down to about $49",
+     "It rises to $51",
+     "It stays at $50",
+     "It drops to $40"
+    ],
+    "d": 2,
+    "e": "The share price theoretically adjusts by the dividend, while eligible holders get the $1 in cash. Real prices can move more or less.",
+    "h": "The cash leaves the company.",
+    "q": "All else equal, what happens to a $50 stock's theoretical price when it goes ex-dividend with a $1 cash dividend?"
+   },
+   {
+    "a": [
+     "A 6% loss: $47 of value",
+     "A 2% gain thanks to the dividend",
+     "Break-even, because the yield covers it",
+     "An 8% loss: $46 of value"
+    ],
+    "d": 2,
+    "e": "$46 in stock plus $1 in cash is $47, down $3 from $50, or 6%.",
+    "h": "Add the cash to the share price.",
+    "q": "You buy at $50, collect a $1 dividend, and the stock later trades at $46. What's your result before taxes and fees?"
+   },
+   {
+    "a": [
+     "How it funds the $1 gap and whether the shortfall keeps happening",
+     "Nothing; a higher payout is always better",
+     "Only whether the yield is above 5%",
+     "Whether the stock is in an index"
+    ],
+    "d": 2,
+    "e": "Paying out more than the business generates leaves a gap that has to be funded somehow, which can signal a cut ahead.",
+    "h": "Mind the gap.",
+    "q": "A business generates $3 of free cash flow per share but pays a $4 dividend. What does the episode say to check?"
+   },
+   {
+    "a": [
+     "The dividend and the change in share price together",
+     "The yield compared to last year's yield",
+     "The number of dividends paid per year",
+     "The company's stock ticker popularity"
+    ],
+    "d": 1,
+    "e": "Total return combines income received with the change in the share price.",
+    "h": "Two pieces, looked at together.",
+    "q": "What does Donald say gives a better picture of an investment's total return than the yield alone?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec28-trade",
   "series": "Special",
   "ep": "Dec 28",
