@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-28",
- "id": "2026-12-28",
- "label": "Mon, Dec 28",
+ "asOf": "2026-12-29",
+ "id": "2026-12-29",
+ "label": "Tue, Dec 29",
  "questions": [
   {
    "a": [
-    "Above 50,000, after a small dip of about 57 points",
-    "Below 45,000, after a 2,000-point plunge",
-    "Above 55,000, after a record rally",
-    "Below 40,000, after a 10% crash"
+    "Just under 7,400, down about 0.3%",
+    "Above 8,000, up 3%",
+    "Below 6,500, down 5%",
+    "Exactly 7,000, unchanged"
    ],
    "d": 1,
-   "e": "The Dow slipped 57.23 points, or about 0.1%, to 50,481.92, holding above the 50,000 milestone.",
-   "h": "It was a quiet, slightly negative day.",
-   "q": "On Monday, Dec 28, 2026, where did the Dow Jones Industrial Average close?"
+   "e": "The S&P 500 fell 25.57 points, or about 0.3%, to 7,393.40, its second straight down day in the holiday-shortened final week of 2026.",
+   "h": "A small dip, just shy of a round number.",
+   "q": "On Tuesday, Dec 29, 2026, where did the S&P 500 close?"
   },
   {
    "a": [
     "The Nasdaq Composite",
     "The Dow Jones Industrial Average",
     "The S&P 500",
-    "None of them fell; all three rose"
+    "The Russell 2000"
    ],
    "d": 1,
-   "e": "The tech-heavy Nasdaq fell about 0.4% as Big Tech stocks weighed on the market, versus about 0.2% for the S&P 500 and 0.1% for the Dow.",
-   "h": "Big Tech stocks led the way down.",
-   "q": "Which major U.S. index posted the largest percentage decline on Dec 28, 2026?"
+   "e": "The tech-heavy Nasdaq fell about 0.6% to 24,936.33 as big technology stocks pulled back, versus about 0.3% for the S&P 500 and roughly 0.05% for the Dow.",
+   "h": "Think tech-heavy.",
+   "q": "Which major U.S. index had the biggest percentage drop on Dec 29, 2026?"
   },
   {
    "a": [
-    "U.S. military strikes on Cuba",
-    "A new U.S. trade deal with Canada",
-    "A surprise Fed rate cut",
-    "A record jobs report"
-   ],
-   "d": 1,
-   "e": "Travel-related stocks declined after U.S. strikes on Cuba's drone and missile program, adding geopolitical uncertainty to the session.",
-   "h": "It happened in the Caribbean.",
-   "q": "Which weekend event weighed on stocks, especially travel shares like cruise lines, on Dec 28, 2026?"
-  },
-  {
-   "a": [
-    "Just above 5%",
-    "Below 2%",
-    "About 3%",
-    "Above 8%"
+    "Micron Technology",
+    "Moderna",
+    "Cisco",
+    "Okta"
    ],
    "d": 2,
-   "e": "The 10-year yield finished about 5.04%, little changed on the day. Higher yields raise borrowing costs and make bonds more competitive with stocks.",
-   "h": "It sat just over a big round number.",
-   "q": "Around what level did the 10-year U.S. Treasury yield end on Dec 28, 2026?"
+   "e": "Micron dropped about 4.5% as semiconductor stocks weakened. Chipmakers have slipped recently ahead of a new U.S. law limiting China's access to advanced chips that starts Friday.",
+   "h": "Its ticker is MU.",
+   "q": "Which memory-chip maker fell about 4.5% on Dec 29, 2026, as chip stocks weighed on the Nasdaq?"
   },
   {
    "a": [
-    "They fell about 1% to roughly $3,600 an ounce",
-    "They jumped 10% to a record above $5,000",
-    "They were unchanged at $2,000",
-    "They doubled to $7,200"
+    "Moderna",
+    "Netflix",
+    "Alphabet",
+    "Nvidia"
    ],
    "d": 2,
-   "e": "Gold dropped roughly 1.1% to about $3,607 an ounce. Gold pays no interest, so yields above 5% make it relatively less attractive to hold.",
-   "h": "A modest drop, staying in the mid-$3,000s.",
-   "q": "What happened to gold futures on Dec 28, 2026?"
+   "e": "Moderna climbed about 6.9%, the top gain in the S&P 500, while big names like Alphabet, Netflix and Nvidia fell.",
+   "h": "A vaccine maker.",
+   "q": "Which stock posted the biggest gain in the S&P 500 on Dec 29, 2026, rising nearly 7%?"
+  },
+  {
+   "a": [
+    "About 5.06%, just above 5%",
+    "About 2%",
+    "About 3.5%",
+    "About 8%"
+   ],
+   "d": 2,
+   "e": "The 10-year yield rose to about 5.06% from 5.04%, after briefly touching 5.10%. Higher long-term yields raise borrowing costs and can weigh on richly valued tech stocks.",
+   "h": "Just over a big round number.",
+   "q": "Around what level did the 10-year U.S. Treasury yield finish on Dec 29, 2026?"
   }
  ]
 }

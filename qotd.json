@@ -1,16 +1,16 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "q": {
   "a": [
-   "Citigroup",
-   "JPMorgan Chase",
-   "Bank of America",
-   "Wells Fargo"
+   "The Bank of England",
+   "The European Central Bank",
+   "The Bank of Japan",
+   "The Swiss National Bank"
   ],
-  "c": "W",
-  "d": 1,
-  "e": "Fraser took over as CEO on March 1, 2021. The bank's stock trades under the single-letter ticker C.",
-  "h": "Its ticker is just one letter.",
-  "q": "In 2021, Jane Fraser became the first woman to lead a major U.S. bank. Which bank?"
+  "c": "G",
+  "d": 2,
+  "e": "The Bank of England, founded in 1694, sits on Threadneedle Street in London. The nickname dates back to the late 1700s.",
+  "h": "Threadneedle Street is in London.",
+  "q": "Which central bank is nicknamed 'The Old Lady of Threadneedle Street'?"
  }
 }
