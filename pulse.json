@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-29",
- "id": "2026-12-29",
- "label": "Tue, Dec 29",
+ "asOf": "2026-12-30",
+ "id": "2026-12-30",
+ "label": "Wed, Dec 30",
  "questions": [
   {
    "a": [
-    "Just under 7,400, down about 0.3%",
-    "Above 8,000, up 3%",
-    "Below 6,500, down 5%",
-    "Exactly 7,000, unchanged"
+    "Near 7,330, down about 0.8%",
+    "Above 8,000, up 2%",
+    "Below 6,500, down 6%",
+    "Exactly 7,500, unchanged"
    ],
    "d": 1,
-   "e": "The S&P 500 fell 25.57 points, or about 0.3%, to 7,393.40, its second straight down day in the holiday-shortened final week of 2026.",
-   "h": "A small dip, just shy of a round number.",
-   "q": "On Tuesday, Dec 29, 2026, where did the S&P 500 close?"
+   "e": "The S&P 500 fell 61.96 points, or about 0.8%, to 7,331.44, its third straight losing day and enough to leave it slightly down for December with one session left in 2026.",
+   "h": "A third straight dip, in the low 7,300s.",
+   "q": "On Wednesday, Dec 30, 2026, where did the S&P 500 close?"
   },
   {
    "a": [
+    "50,000",
+    "40,000",
+    "60,000",
+    "30,000"
+   ],
+   "d": 1,
+   "e": "The Dow dropped 493 points, or about 1%, to 49,962.51, slipping back under the 50,000 mark.",
+   "h": "Half of 100,000.",
+   "q": "Which round-number level did the Dow Jones Industrial Average close back below on Dec 30, 2026?"
+  },
+  {
+   "a": [
+    "The Russell 2000",
     "The Nasdaq Composite",
-    "The Dow Jones Industrial Average",
     "The S&P 500",
-    "The Russell 2000"
+    "The Dow Jones Industrial Average"
    ],
-   "d": 1,
-   "e": "The tech-heavy Nasdaq fell about 0.6% to 24,936.33 as big technology stocks pulled back, versus about 0.3% for the S&P 500 and roughly 0.05% for the Dow.",
-   "h": "Think tech-heavy.",
-   "q": "Which major U.S. index had the biggest percentage drop on Dec 29, 2026?"
+   "d": 2,
+   "e": "The small-company Russell 2000 fell about 1.5%, more than the Dow (about 1%) and the S&P 500 and Nasdaq (about 0.8% each).",
+   "h": "Think small-cap stocks.",
+   "q": "Which major U.S. index had the largest percentage drop on Dec 30, 2026?"
   },
   {
    "a": [
-    "Micron Technology",
-    "Moderna",
-    "Cisco",
-    "Okta"
+    "Further increases in the federal funds rate",
+    "Cutting rates at the next meeting",
+    "Holding rates unchanged for all of 2027",
+    "Ending the Fed's inflation target"
    ],
    "d": 2,
-   "e": "Micron dropped about 4.5% as semiconductor stocks weakened. Chipmakers have slipped recently ahead of a new U.S. law limiting China's access to advanced chips that starts Friday.",
-   "h": "Its ticker is MU.",
-   "q": "Which memory-chip maker fell about 4.5% on Dec 29, 2026, as chip stocks weighed on the Nasdaq?"
+   "e": "The minutes of the Dec 8-9 meeting, where the Fed unanimously raised its target range a quarter point to 4% to 4.25%, said almost all participants saw further rate increases as likely appropriate, without saying when.",
+   "h": "The Fed has been tightening to fight inflation.",
+   "q": "According to the Fed minutes released Dec 30, 2026, what did almost all participants judge would likely be appropriate under their baseline outlooks?"
   },
   {
    "a": [
-    "Moderna",
-    "Netflix",
-    "Alphabet",
-    "Nvidia"
+    "Nvidia",
+    "Intel",
+    "Texas Instruments",
+    "Qualcomm"
    ],
    "d": 2,
-   "e": "Moderna climbed about 6.9%, the top gain in the S&P 500, while big names like Alphabet, Netflix and Nvidia fell.",
-   "h": "A vaccine maker.",
-   "q": "Which stock posted the biggest gain in the S&P 500 on Dec 29, 2026, rising nearly 7%?"
-  },
-  {
-   "a": [
-    "About 5.06%, just above 5%",
-    "About 2%",
-    "About 3.5%",
-    "About 8%"
-   ],
-   "d": 2,
-   "e": "The 10-year yield rose to about 5.06% from 5.04%, after briefly touching 5.10%. Higher long-term yields raise borrowing costs and can weigh on richly valued tech stocks.",
-   "h": "Just over a big round number.",
-   "q": "Around what level did the 10-year U.S. Treasury yield finish on Dec 29, 2026?"
+   "e": "Nvidia slid about 2.5% as selling spread across technology stocks. Chip stocks have slipped recently ahead of a new U.S. law limiting China's access to advanced chips that takes effect Friday, Jan 1.",
+   "h": "Ticker NVDA.",
+   "q": "Which AI chipmaker fell about 2.5% on Dec 30, 2026, helping lead the tech-driven selloff?"
   }
  ]
 }
