@@ -1,5 +1,323 @@
 [
  {
+  "id": "ep-sp-dec30-housing",
+  "series": "Special",
+  "ep": "Dec 30",
+  "title": "Two Price Tags: When Your Home Rises in Price but Buys Less",
+  "order": 464,
+  "cat": "E",
+  "questions": [
+   {
+    "a": [
+     "1.9%",
+     "3.7%",
+     "6.5%",
+     "0.9%"
+    ],
+    "d": 1,
+    "e": "The October 2026 national index posted a 1.9% annual gain.",
+    "h": "Just under 2%.",
+    "q": "How much did the national Case-Shiller home price index rise from a year earlier in the report Donald cited?"
+   },
+   {
+    "a": [
+     "3.7%",
+     "1.9%",
+     "2.0%",
+     "6.5%"
+    ],
+    "d": 1,
+    "e": "Inflation of 3.7% outpaced the 1.9% home price gain.",
+    "h": "Nearly double the home gain.",
+    "q": "What consumer inflation rate did Donald compare that home price gain to?"
+   },
+   {
+    "a": [
+     "$305,700",
+     "$311,100",
+     "$300,000",
+     "$294,300"
+    ],
+    "d": 1,
+    "e": "A 1.9% gain on $300,000 is $5,700, for $305,700.",
+    "h": "Add 1.9%.",
+    "q": "A $300,000 home that tracks the national gain carries what price tag a year later?"
+   },
+   {
+    "a": [
+     "1.037",
+     "1.019",
+     "0.963",
+     "3.7"
+    ],
+    "d": 2,
+    "e": "Dividing by 1.037 removes 3.7% inflation, leaving about $295,000.",
+    "h": "One plus the inflation rate.",
+    "q": "To put the new price in last year's dollars, what does Donald divide it by?"
+   },
+   {
+    "a": [
+     "It fell almost 1.7%",
+     "It rose 1.9%",
+     "It rose 5.6%",
+     "It stayed exactly the same"
+    ],
+    "d": 2,
+    "e": "$305,700 / 1.037 is about $294,800, a real drop of roughly 1.7%.",
+    "h": "Real, not nominal.",
+    "q": "After adjusting for inflation, what happened to that home's value?"
+   },
+   {
+    "a": [
+     "Payments also depend on the rate, loan size, term, taxes and insurance",
+     "Real prices are never reported",
+     "Inflation lowers mortgage rates",
+     "Sellers ignore inflation"
+    ],
+    "d": 2,
+    "e": "A national price index can't tell you your monthly payment; financing and carrying costs matter too.",
+    "h": "Think monthly cost.",
+    "q": "Why doesn't a real price decline automatically make buying more affordable?"
+   },
+   {
+    "a": [
+     "Seattle",
+     "Miami",
+     "New York",
+     "Cleveland"
+    ],
+    "d": 2,
+    "e": "Seattle posted the weakest result, down 2.8%, while Chicago led at +6.5% and Miami rose 4.7%.",
+    "h": "Pacific Northwest.",
+    "q": "Which metro did the episode cite as falling 2.8% while Chicago rose 6.5%?"
+   },
+   {
+    "a": [
+     "17",
+     "7",
+     "3",
+     "24"
+    ],
+    "d": 2,
+    "e": "Inflation-adjusted home prices have declined for 17 consecutive months.",
+    "h": "Nearly a year and a half.",
+    "q": "For how many months in a row had national home prices fallen in real terms, per the report?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec30-fedminutes",
+  "series": "Special",
+  "ep": "Dec 30",
+  "title": "12–0, So Where's the Debate? Reading the December Fed Minutes",
+  "order": 464,
+  "cat": "E",
+  "questions": [
+   {
+    "a": [
+     "Raised its target range a quarter point to 4%–4.25%",
+     "Cut rates a quarter point to 3.75%–4%",
+     "Held rates at 3.75%–4%",
+     "Raised rates a half point to 4.25%–4.5%"
+    ],
+    "d": 1,
+    "e": "The FOMC raised the federal funds target range by 1/4 point to 4 to 4-1/4 percent.",
+    "h": "A quarter-point hike.",
+    "q": "What did the Fed do on December 9, 2026?"
+   },
+   {
+    "a": [
+     "12–0",
+     "10–2",
+     "9–3",
+     "7–5"
+    ],
+    "d": 1,
+    "e": "Every voter backed the hike, a unanimous 12–0 vote.",
+    "h": "No dissents.",
+    "q": "What was the vote on the December rate decision?"
+   },
+   {
+    "a": [
+     "Individual officials' forecasts",
+     "Promises the Fed must keep",
+     "Market traders' bets",
+     "Averages of past rate moves"
+    ],
+    "d": 1,
+    "e": "Each dot is one official's forecast based on how they see the economy evolving, and the path can change with the data.",
+    "h": "One per official.",
+    "q": "According to the episode, how should you think of the dots in the Fed's projections?"
+   },
+   {
+    "a": [
+     "Two or three",
+     "Zero or one",
+     "Four or five",
+     "One or two cuts"
+    ],
+    "d": 2,
+    "e": "Nine officials penciled in two more hikes and eight penciled in three.",
+    "h": "More than one, fewer than four.",
+    "q": "The December projections showed a near-even split over how many more hikes by the end of 2027?"
+   },
+   {
+    "a": [
+     "Spending resilient, inflation elevated",
+     "Spending weak, inflation falling",
+     "Spending slowing, inflation at target",
+     "Spending collapsing, inflation low"
+    ],
+    "d": 2,
+    "e": "The statement called domestic spending resilient and said inflation remains elevated.",
+    "h": "Strong demand, sticky prices.",
+    "q": "How did the December statement describe spending and inflation?"
+   },
+   {
+    "a": [
+     "They kept pace with growth in the workforce",
+     "They turned negative",
+     "They doubled from last year",
+     "They were not mentioned"
+    ],
+    "d": 2,
+    "e": "The statement said job gains have kept pace with the workforce, with unemployment little changed.",
+    "h": "Keeping pace.",
+    "q": "What did the December statement say about job gains?"
+   },
+   {
+    "a": [
+     "The two-year Treasury yield",
+     "The 30-year mortgage rate",
+     "The dividend yield on the S&P 500",
+     "The yield on gold"
+    ],
+    "d": 1,
+    "e": "The two-year yield is sensitive to expectations about near-term Fed policy.",
+    "h": "Short-term Treasury.",
+    "q": "Which market yield does Donald suggest watching when the minutes land?"
+   },
+   {
+    "a": [
+     "What would make officials change their minds?",
+     "Who wrote the minutes?",
+     "How long was the meeting?",
+     "Which stocks will rise next?"
+    ],
+    "d": 1,
+    "e": "Compare what officials discussed with later inflation and jobs reports to see whether the debate is moving.",
+    "h": "Look for what could shift views.",
+    "q": "What one question should you keep in mind while reading the minutes?"
+   }
+  ]
+ },
+ {
+  "id": "ep-sp-dec30-equalweight",
+  "series": "Special",
+  "ep": "Dec 30",
+  "title": "Same Companies, Two Scoreboards: Equal Weight vs. the S&P 500",
+  "order": 464,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "The value of its publicly tradable shares",
+     "Its number of employees",
+     "Its annual revenue",
+     "The date it joined the index"
+    ],
+    "d": 1,
+    "e": "The standard S&P 500 is cap-weighted: bigger companies, by the market value of their tradable shares, carry more weight.",
+    "h": "Think market value.",
+    "q": "In the standard S&P 500, what decides how much weight each company carries?"
+   },
+   {
+    "a": [
+     "About 0.2% each",
+     "About 2% each",
+     "About 5% each",
+     "About 20% each"
+    ],
+    "d": 1,
+    "e": "With roughly 500 companies, equal weighting gives each about two-tenths of 1%.",
+    "h": "Divide 100% by about 500.",
+    "q": "According to the episode, the equal-weight S&P 500 resets each company to roughly what weight?"
+   },
+   {
+    "a": [
+     "Every quarter",
+     "Every day",
+     "Once a year",
+     "Only when a company leaves the index"
+    ],
+    "d": 1,
+    "e": "Donald says the index resets every quarter; between resets the weights drift as prices move.",
+    "h": "Four times a year.",
+    "q": "How often does the equal-weight index reset its companies back to the same weight?"
+   },
+   {
+    "a": [
+     "Lose 6%",
+     "Lose 10%",
+     "Gain 2%",
+     "Break even"
+    ],
+    "d": 2,
+    "e": "0.8 x -10% plus 0.2 x +10% equals -8% + 2% = -6%.",
+    "h": "Weight each move, then add.",
+    "q": "Two stocks weigh 80% and 20%. The big one falls 10%, the small one gains 10%. What does the cap-weighted example return?"
+   },
+   {
+    "a": [
+     "The moves cancel out",
+     "The portfolio loses 6%",
+     "The portfolio gains 10%",
+     "The portfolio loses 10%"
+    ],
+    "d": 2,
+    "e": "Half of -10% plus half of +10% nets to zero.",
+    "h": "Equal halves.",
+    "q": "Same moves, but each stock weighs 50%. What happens?"
+   },
+   {
+    "a": [
+     "The equal-weight index",
+     "The standard cap-weighted index",
+     "Neither, they were tied",
+     "Neither was up for the year"
+    ],
+    "d": 1,
+    "e": "Equal weight led the headline S&P 500 by several percentage points for the year.",
+    "h": "The average stock did better than the giants.",
+    "q": "Through Tuesday's close (Dec 29), which version of the S&P 500 was ahead for 2026?"
+   },
+   {
+    "a": [
+     "About 7.1%",
+     "About 13.5%",
+     "About 0.8%",
+     "About 20%"
+    ],
+    "d": 2,
+    "e": "The Dec 30 close left the S&P 500 up roughly 7.1% for the year.",
+    "h": "A bit above 7.",
+    "q": "After Wednesday's 0.8% drop to 7,331.44, the headline S&P 500 was up about how much for 2026?"
+   },
+   {
+    "a": [
+     "Who carried the move?",
+     "Which day of the week was it?",
+     "What did the futures do overnight?",
+     "How many shares traded?"
+    ],
+    "d": 1,
+    "e": "Pair the headline index with equal weight to see whether a few heavyweights drove the move.",
+    "h": "Think about weight.",
+    "q": "Next time you hear the market rose or fell, what question does Donald want you to ask?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec29-buyback",
   "series": "Special",
   "ep": "Dec 29",
