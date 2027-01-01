@@ -1,16 +1,16 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "q": {
   "a": [
-   "Martin Scorsese",
-   "Oliver Stone",
-   "Steven Spielberg",
-   "Adam McKay"
+   "Apple",
+   "Microsoft",
+   "Amazon",
+   "Alphabet"
   ],
-  "c": "V",
-  "d": 1,
-  "e": "It was Scorsese's fifth feature with Leonardo DiCaprio and earned five Oscar nominations, including Best Picture.",
-  "h": "He also directed \"Goodfellas\" and \"Taxi Driver.\"",
-  "q": "Who directed \"The Wolf of Wall Street\" (2013)?"
+  "c": "H",
+  "d": 2,
+  "e": "Apple crossed $1 trillion on August 2, 2018, and later became the first to $2 trillion and $3 trillion as well.",
+  "h": "Think iPhone.",
+  "q": "Which company became the first U.S. public company valued at $1 trillion, in August 2018?"
  }
 }

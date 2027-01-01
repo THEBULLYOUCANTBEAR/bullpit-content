@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-30",
- "id": "2026-12-30",
- "label": "Wed, Dec 30",
+ "asOf": "2026-12-31",
+ "id": "2026-12-31",
+ "label": "Thu, Dec 31",
  "questions": [
   {
    "a": [
-    "Near 7,330, down about 0.8%",
-    "Above 8,000, up 2%",
-    "Below 6,500, down 6%",
+    "Near 7,266, down about 0.9%",
+    "Above 8,000, up about 3%",
+    "Below 6,500, down about 8%",
     "Exactly 7,500, unchanged"
    ],
    "d": 1,
-   "e": "The S&P 500 fell 61.96 points, or about 0.8%, to 7,331.44, its third straight losing day and enough to leave it slightly down for December with one session left in 2026.",
-   "h": "A third straight dip, in the low 7,300s.",
-   "q": "On Wednesday, Dec 30, 2026, where did the S&P 500 close?"
+   "e": "The S&P 500 fell about 0.9% to roughly 7,266, its fourth straight daily loss. Stocks fell broadly, with about 88% of S&P 500 members lower and tech the biggest drag.",
+   "h": "A fourth straight dip, in the mid 7,200s.",
+   "q": "On Thursday, Dec 31, 2026, the last trading day of the year, where did the S&P 500 close?"
   },
   {
    "a": [
-    "50,000",
-    "40,000",
-    "60,000",
-    "30,000"
+    "About 6%",
+    "About 25%",
+    "About 15%",
+    "It fell about 10%"
    ],
    "d": 1,
-   "e": "The Dow dropped 493 points, or about 1%, to 49,962.51, slipping back under the 50,000 mark.",
-   "h": "Half of 100,000.",
-   "q": "Which round-number level did the Dow Jones Industrial Average close back below on Dec 30, 2026?"
+   "e": "Even after the late-December slide, the S&P 500 finished 2026 up about 6.1%, its weakest annual gain since 2022, when it fell more than 19%.",
+   "h": "A single-digit gain.",
+   "q": "Roughly how much did the S&P 500 gain for the full year 2026?"
   },
   {
    "a": [
-    "The Russell 2000",
-    "The Nasdaq Composite",
-    "The S&P 500",
-    "The Dow Jones Industrial Average"
+    "5%",
+    "7%",
+    "3%",
+    "1%"
    ],
    "d": 2,
-   "e": "The small-company Russell 2000 fell about 1.5%, more than the Dow (about 1%) and the S&P 500 and Nasdaq (about 0.8% each).",
-   "h": "Think small-cap stocks.",
-   "q": "Which major U.S. index had the largest percentage drop on Dec 30, 2026?"
+   "e": "The 10-year yield rose about 0.12 to 0.15 percentage points to roughly 5.2%. Rising yields mean falling bond prices and make borrowing costlier across the economy.",
+   "h": "The Fed has been raising rates this fall.",
+   "q": "On Dec 31, 2026, the 10-year U.S. Treasury yield closed the year above which level?"
   },
   {
    "a": [
-    "Further increases in the federal funds rate",
-    "Cutting rates at the next meeting",
-    "Holding rates unchanged for all of 2027",
-    "Ending the Fed's inflation target"
+    "They jumped more than 5%",
+    "They fell more than 5%",
+    "They were unchanged",
+    "They dropped below $20 a barrel"
    ],
-   "d": 2,
-   "e": "The minutes of the Dec 8-9 meeting, where the Fed unanimously raised its target range a quarter point to 4% to 4.25%, said almost all participants saw further rate increases as likely appropriate, without saying when.",
-   "h": "The Fed has been tightening to fight inflation.",
-   "q": "According to the Fed minutes released Dec 30, 2026, what did almost all participants judge would likely be appropriate under their baseline outlooks?"
+   "d": 1,
+   "e": "Oil surged on the year's final day: U.S. benchmark WTI settled up about 5.9% near $81, and international benchmark Brent rose about 7% to just above $90 a barrel.",
+   "h": "Energy was the only S&P 500 sector to rise that day.",
+   "q": "How did crude oil prices move on Dec 31, 2026?"
   },
   {
    "a": [
-    "Nvidia",
-    "Intel",
-    "Texas Instruments",
-    "Qualcomm"
+    "Freeport-McMoRan",
+    "Ford",
+    "United Airlines",
+    "Micron"
    ],
    "d": 2,
-   "e": "Nvidia slid about 2.5% as selling spread across technology stocks. Chip stocks have slipped recently ahead of a new U.S. law limiting China's access to advanced chips that takes effect Friday, Jan 1.",
-   "h": "Ticker NVDA.",
-   "q": "Which AI chipmaker fell about 2.5% on Dec 30, 2026, helping lead the tech-driven selloff?"
+   "e": "Copper prices jumped about 10% after tariffs on refined copper imports were announced, starting at 15% on Jan 1, 2027. Freeport-McMoRan, a major copper producer, rose about 12.5%.",
+   "h": "Ticker FCX.",
+   "q": "Which copper miner jumped about 12.5% on Dec 31, 2026 as copper prices soared on news of U.S. tariffs on refined copper imports?"
   }
  ]
 }
