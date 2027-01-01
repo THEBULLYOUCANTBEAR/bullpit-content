@@ -1,5 +1,111 @@
 [
  {
+  "id": "ep-sp-dec31-twoclocks",
+  "series": "Special",
+  "ep": "Dec 31",
+  "title": "Two Markets, Two Closing Times: New Year's Eve Bond vs. Stock Hours",
+  "order": 465,
+  "cat": "M",
+  "questions": [
+   {
+    "a": [
+     "2 p.m. Eastern",
+     "4 p.m. Eastern",
+     "Noon Eastern",
+     "1 p.m. Eastern"
+    ],
+    "d": 1,
+    "e": "SIFMA recommended an early 2 p.m. ET close on December 31 for U.S. dollar fixed income trading.",
+    "h": "Two hours before the stock bell.",
+    "q": "According to the episode, what time is SIFMA's recommended New Year's Eve close for much of the U.S. dollar bond market?"
+   },
+   {
+    "a": [
+     "4 p.m. Eastern",
+     "2 p.m. Eastern",
+     "1 p.m. Eastern",
+     "It doesn't open"
+    ],
+    "d": 1,
+    "e": "The NYSE core session runs its normal 9:30 a.m. to 4 p.m. ET on New Year's Eve.",
+    "h": "A normal full session.",
+    "q": "On December 31, when does the NYSE's regular (core) stock session end?"
+   },
+   {
+    "a": [
+     "A securities industry trade group",
+     "A stock exchange",
+     "A federal bank regulator",
+     "A bond rating agency"
+    ],
+    "d": 1,
+    "e": "Donald describes SIFMA as a securities industry trade group that issues holiday close recommendations for bond markets.",
+    "h": "It represents the industry; it isn't a venue.",
+    "q": "What is SIFMA, as described in the episode?"
+   },
+   {
+    "a": [
+     "Government, municipal and OTC corporate bonds",
+     "Only NYSE-listed stocks",
+     "Stock options and futures",
+     "Cryptocurrencies"
+    ],
+    "d": 2,
+    "e": "The recommendation covers U.S. dollar government securities, municipal bonds and over-the-counter corporate bonds, among others.",
+    "h": "Think fixed income.",
+    "q": "Which markets does SIFMA's holiday recommendation cover, per the episode?"
+   },
+   {
+    "a": [
+     "Many bonds trade through dealers, so firms coordinate when desks wrap up",
+     "Bonds legally can't trade after noon",
+     "The NYSE sets bond hours",
+     "Bond prices never change on holidays"
+    ],
+    "d": 2,
+    "e": "Many bonds trade through dealers and electronic venues, so the recommendation helps firms coordinate closing their desks.",
+    "h": "It's about dealer desks.",
+    "q": "According to the episode, why does the bond market have its own holiday clock?"
+   },
+   {
+    "a": [
+     "It may reflect an earlier trade or an estimate",
+     "Bond quotes update faster than stocks",
+     "It shows tomorrow's price",
+     "Quotes are frozen by law"
+    ],
+    "d": 2,
+    "e": "After the bond early close, a displayed quote may be stale or estimated, so check its time stamp and whether it's actually tradable.",
+    "h": "Check the time stamp.",
+    "q": "If news breaks at 3 p.m. on New Year's Eve, why might a bond quote on your screen be misleading?"
+   },
+   {
+    "a": [
+     "They can widen",
+     "They always shrink to zero",
+     "They stay fixed by rule",
+     "They disappear entirely"
+    ],
+    "d": 2,
+    "e": "Fewer active firms quoting can widen the gap between what buyers bid and sellers ask.",
+    "h": "Less competition among quoters.",
+    "q": "What can happen to bid-ask spreads when fewer dealers are quoting on a holiday session?"
+   },
+   {
+    "a": [
+     "Which market?",
+     "Which stock?",
+     "Who said so?",
+     "What time zone?"
+    ],
+    "d": 1,
+    "e": "Asking \"which market?\" tells you which clock to watch — bonds and stocks can close at different times.",
+    "h": "Two markets, two clocks.",
+    "q": "What question does Donald suggest asking when someone says \"the market closes early\"?"
+   }
+  ]
+ },
+ {
   "id": "ep-sp-dec30-housing",
   "series": "Special",
   "ep": "Dec 30",
